@@ -1,0 +1,1090 @@
+{
+  "records": [
+    {
+      "id": "BLD-006",
+      "law": "혈액관리법",
+      "case": "혈액원이 보건복지부장관의 변경허가 없이 허가사항 중 법정 중요사항을 변경했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제18조 제3호",
+      "authority": null,
+      "limit": "5년 이하 또는 5천만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001784",
+        "https://law.go.kr/lsInfoP.do?lsiSeq=238113"
+      ],
+      "institution_ids": [
+        "ORG-038"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "하위법령의 구체적인 구성요건 또는 행정처분 기준 추가 대조 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=238113"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "BLD-010",
+      "law": "혈액관리법",
+      "case": "혈액원이 법정 시설·장비 기준을 충족하지 않았다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제19조 제1호",
+      "authority": null,
+      "limit": "2년 이하 또는 2천만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001784",
+        "https://law.go.kr/lsInfoP.do?lsiSeq=238113"
+      ],
+      "institution_ids": [
+        "ORG-038"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "하위법령의 구체적인 구성요건 또는 행정처분 기준 추가 대조 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=238113"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "BLD-029",
+      "law": "혈액관리법",
+      "case": "혈액원이 법정 채혈량 기준을 위반했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제19조 제10호",
+      "authority": null,
+      "limit": "2년 이하 또는 2천만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 2,
+      "importance_status": "heuristic_provisional",
+      "review_flags": [
+        "context_check"
+      ],
+      "institution_ids": [
+        "ORG-038"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "하위법령의 구체적인 구성요건 또는 행정처분 기준 추가 대조 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=238113"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "BLD-030",
+      "law": "혈액관리법",
+      "case": "혈액원이 법정 혈액관리 온도 기준을 위반했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제19조 제10호",
+      "authority": null,
+      "limit": "2년 이하 또는 2천만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 2,
+      "importance_status": "heuristic_provisional",
+      "review_flags": [
+        "context_check"
+      ],
+      "institution_ids": [
+        "ORG-038"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "하위법령의 구체적인 구성요건 또는 행정처분 기준 추가 대조 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=238113"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "BLD-039",
+      "law": "혈액관리법",
+      "case": "혈액제제 제조관리자가 법정 제조관리 준수사항을 위반했다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제21조 제1호",
+      "authority": null,
+      "limit": "100만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001784",
+        "https://law.go.kr/lsInfoP.do?lsiSeq=238113"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "하위법령의 구체적인 구성요건 또는 행정처분 기준 추가 대조 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=238113"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "EMR-029",
+      "law": "응급의료법",
+      "case": "응급구조사가 법정 준수사항을 위반했다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제62조 제1항 제4호",
+      "authority": "보건복지부장관·시도지사·시장군수구청장 중 법정 권한자",
+      "limit": "300만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "context_check"
+      ],
+      "institution_ids": [],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "EMR-035",
+      "law": "응급의료법",
+      "case": "구급차 운용자가 법정 운행거리 제한을 넘긴 구급차를 계속 운용했다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제62조 제1항 제4의4호",
+      "authority": "보건복지부장관·시도지사·시장군수구청장 중 법정 권한자",
+      "limit": "300만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "duty_and_sanction_checked_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round11",
+      "review_flags": [
+        "context_check"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "review_round": 11,
+      "review_sources": [
+        "https://www.law.go.kr/lsInfoP.do?efYd=20261210&lsiSeq=286763"
+      ],
+      "duty_reference": "제46조의2",
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "EMR-048",
+      "law": "응급의료법",
+      "case": "응급구조사가 법정 준수사항을 위반했다.",
+      "category": "administrative",
+      "answer": "면허·자격 취소 또는 정지",
+      "reference": "제55조 제1항 제1호",
+      "authority": "보건복지부장관",
+      "limit": "정지 6개월 이내",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "법률상 가능한 면허·자격 관련 처분 범위는?",
+      "question_ready": false,
+      "answer_original": "면허·자격 취소 또는 정지",
+      "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "context_check"
+      ],
+      "institution_ids": [],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "HIV-003",
+      "law": "에이즈예방법",
+      "case": "HIV 감염인이 감염 가능성이 있는 자신의 혈액을 다른 사람에게 전달하는 전파매개행위를 했다.",
+      "category": "penalty",
+      "answer": "징역",
+      "reference": "제25조 제2호",
+      "authority": null,
+      "limit": "3년 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?efYd=20200912&lsiSeq=220905",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역",
+      "answer_code": "PRISON",
+      "mandatory": null,
+      "review_status": "duty_context_revised_sanction_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round11",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 11,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=220905",
+        "https://law.go.kr/LSW/detcInfoP.do?detcSeq=186239"
+      ],
+      "qa_flags_v7": [
+        "context_reference_candidate"
+      ],
+      "institution_ids": [],
+      "duty_reference": "제19조",
+      "round11_note": "헌재 2019헌가30: 실제 감염 가능성이 있는 행위로 한정하여 해석.",
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "INF-059",
+      "law": "감염병예방법",
+      "case": "소독업자가 보건복지부령에서 정하는 소독 기준과 방법을 지키지 않고 소독했다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제80조 제9호",
+      "authority": null,
+      "limit": "300만원 이하",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "both_checked_version_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_sources_v3": [
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "round12_disposition": "hold_pending_duty_penalty_or_version_check",
+      "round12_note": "이번 회차에서 의무조문과 벌칙을 함께 충분히 확보하지 못함. 기존 정답 미확정.",
+      "review_round": 13,
+      "review_note_v13": "제54조 제1항과 제80조 제9호 대조. 구체적 별표 위반 사례 및 12월 시행본 확인 필요.",
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031721633",
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280445"
+      ],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "INF-062",
+      "law": "감염병예방법",
+      "case": "중대한 공중보건 위협이 되는 감염병 사망 의심 사례에서 원인 규명에 해부가 필요하여 질병관리청장이 적법하게 해부를 명했으나 이를 거부했다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제81조 제6호",
+      "authority": null,
+      "limit": "200만원 이하",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "partial_source_check_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round12",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_sources_v3": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1019147773"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "review_round": 12,
+      "round12_note": "연고자 동의 또는 법정 예외를 충족한 적법한 명령으로 한정. 거부 주체 구체화는 추가 확인.",
+      "review_sources": [
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000547370"
+      ],
+      "round12_disposition": "hold_pending_duty_penalty_or_version_check",
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "INF-071",
+      "law": "감염병예방법",
+      "case": "고위험병원체 취급시설의 법정 변경신고를 하지 않았다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제83조 제1항 제1호",
+      "authority": null,
+      "limit": "1천만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 3,
+      "importance_status": "heuristic_provisional",
+      "review_flags": [
+        "recipient_check",
+        "deadline_check_if_applicable",
+        "context_check"
+      ],
+      "institution_ids": [],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "NHI-008",
+      "law": "국민건강보험법",
+      "case": "공동이용 전산정보자료를 법정 목적 외로 활용했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제115조 제3항",
+      "authority": null,
+      "limit": "3년 이하 또는 1천만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "structure_reviewed_legal_pending",
+      "importance": 2,
+      "importance_status": "heuristic_provisional",
+      "review_flags": [
+        "context_check"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "공동이용 자료의 법정 목적과 사용 주체 구체화 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NHI-011",
+      "law": "국민건강보험법",
+      "case": "요양기관 개설자가 선별급여 제공에 관한 법정 조건을 위반하여 선별급여를 제공했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제115조 제5항 제1호",
+      "authority": null,
+      "limit": "1년 이하 또는 1천만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 3,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "선별급여 실시 조건의 구체적인 위반행위 확인 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NHI-029",
+      "law": "국민건강보험법",
+      "case": "보험급여를 받은 사람이 정당한 사유 없이 보건복지부장관의 해당 급여 내용 보고 요구에 불응했다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제119조 제3항 제3호",
+      "authority": "보건복지부장관",
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [
+        "recipient_check",
+        "deadline_check_if_applicable"
+      ],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "제97조제3항 등의 정확한 요구 대상 확인 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032088951"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-014",
+      "law": "마약류관리법",
+      "case": "마약류제조업자가 자신의 허가 업무 범위를 벗어나 품질관리 목적으로 마약을 취급하면서 식품의약품안전처장의 별도 승인을 받지 않았다.",
+      "category": "penalty",
+      "answer": "징역",
+      "reference": "제59조 제1항 제12호",
+      "authority": null,
+      "limit": "1년 이상의 유기징역",
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1030421999",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역",
+      "answer_code": "PRISON",
+      "mandatory": null,
+      "review_status": "duty_and_penalty_checked_target_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round12",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 12,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1030421999",
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261112&lsiSeq=291673"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "round12_note": "제4조 제3항은 마약류취급자의 업무 외 취급 규정. 기존 비취급자 사례는 부정확.",
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "업무 외 취급과 별도 승인 대상의 정확한 구분 필요",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-064",
+      "law": "마약류관리법",
+      "case": "대마재배자가 사용기한이 지난 대마을 법정 폐기 절차를 거치지 않고 임의로 폐기했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제64조 제6호",
+      "authority": null,
+      "limit": "1년 이하 또는 1천만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "duty_context_revised_sanction_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round11",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 11,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21857&ancYd=20260804&efYd=20261002&lsiSeq=290787",
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261112&lsiSeq=291867"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "duty_reference": "제12조 제2항",
+      "round11_note": "폐기 절차 세부 조문 및 벌칙의 시험일 시행본 확인 필요.",
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "대마 폐기 사유 및 절차 확인 필요",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-070",
+      "law": "마약류관리법",
+      "case": "허가받은 대마 취급자가 대마를 다른 의약품과 구별하지 않고 함께 저장했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제64조 제11호",
+      "authority": null,
+      "limit": "1년 이하 또는 1천만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "context_revised_sanction_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round10",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 10,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261002&lsiSeq=290787",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286167"
+      ],
+      "qa_flags_v7": [],
+      "institution_ids": [],
+      "review_note_v10": "의무조문 기반 지문 구체화; 벌칙 및 목표 시행본 최종 대조 필요",
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "다른 의약품과 함께 보관했다는 사실만으로 위반 확정 곤란",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-091",
+      "law": "마약류관리법",
+      "case": "대마재배자가 법정 장부를 보존하지 않았다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제69조 제1항 제9호",
+      "authority": null,
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "penalty_clause_checked_context_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round6",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 6,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031996803",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261112&lsiSeq=291867"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "대마재배자와 학술연구자의 장부 보존 의무 구분 필요",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-092",
+      "law": "마약류관리법",
+      "case": "예고임시마약류에 관한 법정 취급 금지를 위반했다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제69조 제1항 제10호",
+      "authority": null,
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "penalty_clause_checked_context_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round6",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 6,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031996803",
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+        "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261112&lsiSeq=291867"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "예고임시마약류의 구체적인 금지행위 명시 필요",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "NAR-097",
+      "law": "마약류관리법",
+      "case": "마약류취급자가 법정 양도 절차를 위반했다.",
+      "category": "administrative",
+      "answer": "업무·취급정지",
+      "reference": "제44조 제1항 제1호 바목",
+      "authority": "해당 허가관청",
+      "limit": null,
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "법률상 행정처분은?",
+      "question_ready": false,
+      "answer_original": "업무·취급정지",
+      "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+      "mandatory": null,
+      "review_status": "manual_triage_legal_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round6",
+      "review_flags": [
+        "administrative_schedule_or_scope_check",
+        "context_check"
+      ],
+      "review_round": 6,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031761731"
+      ],
+      "institution_ids": [],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "NAR-112",
+      "law": "마약류관리법",
+      "case": "마약류취급 허가 대상자가 법정 결격사유에 해당하게 되었다.",
+      "category": "administrative",
+      "answer": "허가·지정·승인 취소",
+      "reference": "제44조 제1항 제2호 가목",
+      "authority": "해당 허가관청",
+      "limit": null,
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "법률상 행정처분은?",
+      "question_ready": false,
+      "answer_original": "허가·지정·승인 취소 가능",
+      "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+      "mandatory": false,
+      "review_status": "manual_triage_legal_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round6",
+      "review_flags": [
+        "administrative_schedule_or_scope_check",
+        "context_check"
+      ],
+      "review_round": 6,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031761731"
+      ],
+      "institution_ids": [],
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "NAR-120",
+      "law": "마약류관리법",
+      "case": "연구자가 마약류 연구 목적 취급에 필요한 식품의약품안전처장의 법정 승인을 거짓 자료로 받았다.",
+      "category": "administrative",
+      "answer": "허가·지정·승인 취소",
+      "reference": "제44조 제1항 제2호 아목",
+      "authority": "해당 허가관청",
+      "limit": null,
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "법률상 행정처분은?",
+      "question_ready": false,
+      "answer_original": "허가·지정·승인 취소 가능",
+      "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+      "mandatory": false,
+      "review_status": "sanction_checked_duty_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round6",
+      "review_flags": [
+        "administrative_schedule_or_scope_check",
+        "context_check"
+      ],
+      "review_round": 13,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031761731"
+      ],
+      "qa_flags_v7": [
+        "actor_context_candidate"
+      ],
+      "institution_ids": [],
+      "round12_disposition": "hold_pending_duty_penalty_or_version_check",
+      "round12_note": "이번 회차에서 의무조문과 벌칙을 함께 충분히 확보하지 못함. 기존 정답 미확정.",
+      "review_note_v13": "제44조 제1항 제2호 아목 확인. 구체적 승인 유형 및 제3·4조 요건 추가 대조 필요.",
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "승인 대상 연구자 자격과 근거 확인 필요",
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "PRO-010",
+      "law": "국민건강증진법",
+      "case": "담배 광고자가 국민건강증진법에서 금지하는 담배 광고를 했다.",
+      "category": "penalty",
+      "answer": "징역 또는 벌금",
+      "reference": "제31조의2 제4호",
+      "authority": null,
+      "limit": "1년 이하 또는 1천만원 이하",
+      "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "징역 또는 벌금",
+      "answer_code": "PRISON_OR_FINE",
+      "mandatory": null,
+      "review_status": "targeted_clause_checked_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round5",
+      "review_flags": [],
+      "review_round": 5,
+      "review_sources": [
+        "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028305475"
+      ],
+      "institution_ids": [],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "금지 광고의 구체적 유형 및 법정 허용 예외 확인 필요",
+        "sources": [
+          "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033025319",
+          "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032457531",
+          "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=05&joNo=0012&lsiSeq=285763&urlMode=lsScJoRltInfoR"
+        ]
+      }
+    },
+    {
+      "id": "QUA-013",
+      "law": "검역법",
+      "case": "운송수단의 장이 제15조 제4항에 따른 이동 지시를 거부했다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제39조 제2항 제2호",
+      "authority": null,
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281917",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "prior_version_penalty_checked_target_version_pending",
+      "importance": 1,
+      "importance_status": "manual_role_based_round4",
+      "review_flags": [
+        "context_check"
+      ],
+      "review_round": 4,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286293",
+        "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029510139"
+      ],
+      "qa_flags_v7": [
+        "context_reference_candidate"
+      ],
+      "institution_ids": [],
+      "round12_disposition": "hold_pending_duty_penalty_or_version_check",
+      "round12_note": "이번 회차에서 의무조문과 벌칙을 함께 충분히 확보하지 못함. 기존 정답 미확정.",
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "조문 번호만 제시하여 이동 지시의 구체적 요건 확인 필요",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286293",
+          "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029510139",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1023631127",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1023633025"
+        ]
+      }
+    },
+    {
+      "id": "QUA-024",
+      "law": "검역법",
+      "case": "중점검역관리지역을 경유해 입국한 신고 대상자가 감염병 전파 우려로 검역소장이 요구한 예방접종 증명서 제출을 거부했다.",
+      "category": "penalty",
+      "answer": "과태료",
+      "reference": "제41조 제2항 제2의2호",
+      "authority": "검역소장",
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281917",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "answer_original": "과태료",
+      "answer_code": "ADMIN_FINE",
+      "mandatory": null,
+      "review_status": "duty_and_sanction_checked_version_pending",
+      "importance": 2,
+      "importance_status": "manual_role_based_round11",
+      "review_flags": [
+        "recipient_check",
+        "deadline_check_if_applicable",
+        "context_check"
+      ],
+      "review_round": 11,
+      "review_sources": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286293",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1023631127"
+      ],
+      "qa_flags_v7": [
+        "context_reference_candidate"
+      ],
+      "institution_ids": [],
+      "duty_reference": "제12조의2 제3항",
+      "approval_status": "PENDING"
+    },
+    {
+      "id": "INF-106",
+      "law": "감염병예방법",
+      "case": "군의관으로부터 보고받은 소속 부대장이 제1급감염병 발생 사실을 관할 보건소장에게 즉시 신고하지 않았다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제79조의4 제1호",
+      "authority": null,
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "recipient": "관할 보건소장",
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "partial_source_recheck_v3_target_version_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "target_version_check"
+      ],
+      "review_sources_v3": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=280445&urlMode=lsInfoP",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0006&lsiSeq=282387&urlMode=lsScJoRltInfoR"
+      ],
+      "deadline": "즉시",
+      "obligation_reference": "제11조",
+      "institution_ids": [
+        "ORG-001"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "부대장은 제11조 제4항 의무자이나 벌칙 열거 대상에 명시되지 않음; 기존 정답 승인 금지",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261008&lsiSeq=285325",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035363569",
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261210&lsiSeq=286759&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "INF-110",
+      "law": "감염병예방법",
+      "case": "군의관으로부터 보고받은 소속 부대장이 제2급감염병 발생 사실을 관할 보건소장에게 24시간 이내 신고하지 않았다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제79조의4 제1호",
+      "authority": null,
+      "limit": "500만원 이하",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "recipient": "관할 보건소장",
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "partial_source_recheck_v3_target_version_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "target_version_check"
+      ],
+      "review_sources_v3": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=280445&urlMode=lsInfoP",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0006&lsiSeq=282387&urlMode=lsScJoRltInfoR"
+      ],
+      "deadline": "24시간 이내",
+      "obligation_reference": "제11조",
+      "institution_ids": [
+        "ORG-001"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "부대장은 제11조 제4항 의무자이나 벌칙 열거 대상에 명시되지 않음; 기존 정답 승인 금지",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261008&lsiSeq=285325",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035363569",
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261210&lsiSeq=286759&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
+        ],
+        "scope_checked": false
+      }
+    },
+    {
+      "id": "INF-114",
+      "law": "감염병예방법",
+      "case": "군의관으로부터 보고받은 소속 부대장이 제3급감염병 발생 사실을 관할 보건소장에게 24시간 이내 신고하지 않았다.",
+      "category": "penalty",
+      "answer": "벌금",
+      "reference": "제80조 제1호",
+      "authority": null,
+      "limit": "300만원 이하",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+      "status": "source_checked_exam_version_pending",
+      "question_scope": "형사처벌 또는 과태료는?",
+      "question_ready": false,
+      "recipient": "관할 보건소장",
+      "answer_original": "벌금",
+      "answer_code": "FINE",
+      "mandatory": null,
+      "review_status": "partial_source_recheck_v3_target_version_pending",
+      "importance": 1,
+      "importance_status": "manual_v3",
+      "review_flags": [
+        "target_version_check"
+      ],
+      "review_sources_v3": [
+        "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=280445&urlMode=lsInfoP",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0006&lsiSeq=282387&urlMode=lsScJoRltInfoR"
+      ],
+      "deadline": "24시간 이내",
+      "obligation_reference": "제11조",
+      "institution_ids": [
+        "ORG-001"
+      ],
+      "approval_status": "HOLD",
+      "approval": {
+        "reviewed_on": "2026-12-10",
+        "target_date": "2027-01-08",
+        "basis": "부대장은 제11조 제4항 의무자이나 벌칙 열거 대상에 명시되지 않음; 기존 정답 승인 금지",
+        "sources": [
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261008&lsiSeq=285325",
+          "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035363569",
+          "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261210&lsiSeq=286759&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
+        ],
+        "scope_checked": false
+      }
+    }
+  ]
+}
