@@ -103,6 +103,41 @@ function choices(q,records,codes,mode,r=Math.random){
  return shuffle(selected,r);
 }
 function pick(records,mode,recent,r=Math.random){let pool=records.filter(q=>!recent.includes(q.id));if(!pool.length)pool=records;if(mode==='EASY'){let t=r(),s=t<.7?3:t<.95?2:1;let sub=pool.filter(q=>q.importance===s);if(sub.length)pool=sub}return pool[Math.floor(r()*pool.length)]}
-function outcome(energy,correct,remaining,total){return {energy:correct?Math.min(150,energy+2):Math.max(0,energy-Math.max(10,Math.ceil(energy*.25))),points:correct?100+Math.round(100*Math.max(0,Math.min(1,remaining/total))):0}}
-const api={choices,pick,outcome,mercy,atoms,norm,components,canonical,displayAtoms};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
+// Mini-game core study prioritizes importance without repeating the last few items.
+function pickStudy(records,mode,recent,r=Math.random){
+ if(!records.length)throw Error('Empty study pool');
+ if(mode!=='EASY'&&recent.length>=records.length)recent.length=0;
+ let pool=records.filter(q=>!recent.includes(q.id));
+ if(!pool.length)pool=records;
+ if(mode==='EASY'){
+  const tiers=[{n:3,w:70},{n:2,w:25},{n:1,w:5}].map(t=>({...t,pool:pool.filter(q=>q.importance===t.n)})).filter(t=>t.pool.length);
+  if(tiers.length){let x=r()*tiers.reduce((a,t)=>a+t.w,0);for(const t of tiers){x-=t.w;if(x<0){pool=t.pool;break}}}
+ }
+ const q=pool[Math.floor(r()*pool.length)];recent.push(q.id);
+ if(mode==='EASY'){const keep=Math.min(6,Math.floor(records.length/3),records.length-1);while(recent.length>keep)recent.shift()}
+ return q;
+}
+function outcome(energy,correct,remaining,total,importance=2){const rate=({1:90,2:80,3:70})[importance]??80;return {energy:correct?Math.min(150,energy+2):Math.max(0,Math.floor(energy*rate/100)),points:correct?100+Math.round(100*Math.max(0,Math.min(1,remaining/total))):0}}
+function extraInfectionChoices(q,r=Math.random){const g=q.grade;if(![0,1,2,3,4].includes(g))throw Error("Invalid EXTRA grade "+q.id);const b=g===0||(g!==1&&r()<({2:.15,3:.7,4:.7}[g]));return (b?[2,3,4,0]:[1,2,3,4]).map(n=>({code:n===0?"NOT_STATUTORY":"GRADE_"+n,label:n===0?"아님":n+"급",correct:n===g}))}
+function pickInfectionExtra(records,mode,recent,r=Math.random){if(mode!=="EASY")return pickStudy(records,mode,recent,r);let available=records.filter(q=>!recent.includes(q.id));if(!available.length)available=records;const grades=[...new Set(available.map(q=>q.grade))];const weights=grades.map(g=>g===0?.25:1);let ticket=r()*weights.reduce((a,b)=>a+b,0),grade=grades[grades.length-1];for(let i=0;i<grades.length;i++){ticket-=weights[i];if(ticket<0){grade=grades[i];break}}const subset=available.filter(q=>q.grade===grade);const local=[];const q=pickStudy(subset,mode,local,r);recent.push(q.id);while(recent.length>Math.min(6,Math.floor(records.length/3),records.length-1))recent.shift();return q;}
+function infectionChoices(q){if(![1,2,3,4].includes(q.grade))throw Error("Invalid infection grade "+q.id);return [1,2,3,4].map(n=>({code:"GRADE_"+n,label:n+"급",correct:n===q.grade}))}
+// Curated per-question alternatives only; similarity ranks, never authorizes.
+function similarity(a,b){
+ const grams=s=>{s=String(s).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');return new Set([...s].slice(0,-1).map((c,i)=>c+[...s][i+1]))};
+ const A=grams(a),B=grams(b);let overlap=0;for(const x of A)if(B.has(x))overlap++;return (A.size+B.size)?2*overlap/(A.size+B.size):0;
+}
+function factChoices(q,r=Math.random){
+ if(!Array.isArray(q.options)||q.options.length!==4||new Set(q.options).size!==4||!q.options.includes(q.answer))throw Error("Invalid fact choices "+q.id);
+ let labels=[...q.options];
+ const extra=Array.isArray(q.confusion_options)?[...new Set(q.confusion_options)].filter(x=>typeof x==='string'&&x.trim()&&!labels.includes(x)&&norm(x)!==norm(q.answer)):[];
+ if(extra.length&&r()<.65){
+  // Preserve two original distractors. Replace the least similar original (random ties).
+  const old=shuffle(labels.filter(x=>x!==q.answer),r).sort((a,b)=>similarity(a,q.answer)-similarity(b,q.answer))[0];
+  const weighted=extra.map(x=>({x,w:1+4*similarity(x,q.answer)}));let t=r()*weighted.reduce((a,b)=>a+b.w,0),chosen=weighted[weighted.length-1].x;
+  for(const e of weighted){t-=e.w;if(t<0){chosen=e.x;break}}
+  labels[labels.indexOf(old)]=chosen;
+ }
+ return shuffle(labels.map((label,i)=>({code:q.id+"-"+i,label,correct:label===q.answer})),r);
+}
+const api={choices,infectionChoices,extraInfectionChoices,pickInfectionExtra,factChoices,pick,pickStudy,outcome,mercy,atoms,norm,components,canonical,displayAtoms};if(typeof module!=='undefined')module.exports=api;else root.Engine=api;
 })(typeof window!=='undefined'?window:globalThis);

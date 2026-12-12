@@ -1,0 +1,2253 @@
+{
+  "target_date": "2027-01-08",
+  "source_version": "1.35",
+  "status": "review_only",
+  "publish": false,
+  "note": "기존 정답/법적 검증 상태 변경 없음. 기출 소재 매핑 및 편집적 우선순위 초안. 신규 사실은 검증 전이며 출제 금지.",
+  "annotations": [
+    {
+      "id": "ANN-001",
+      "title": "진단서·검안서 교부의 예외",
+      "question_ids": [
+        "MED-034",
+        "MED-153"
+      ],
+      "exam_refs": [
+        "2026-05",
+        "2024-20"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 제17조 제1항",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033566261",
+        "effective_date": "2026-12-10",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-001-F01",
+          "subject": "직접 진찰·검안",
+          "predicate": "발급자",
+          "object": "의사·치과의사·한의사",
+          "conditions": "검안서는 국가기관에서 검시업무를 맡는 의사도 포함",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-001-F02",
+          "subject": "진료 중이던 환자 사망",
+          "predicate": "재진찰 생략 가능",
+          "object": "최종 진료 후 48시간 이내",
+          "conditions": "진단서·증명서",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-001-F03",
+          "subject": "직접 진찰·검안한 의료인이 부득이하게 발급 불가",
+          "predicate": "대체 발급",
+          "object": "같은 의료기관의 다른 의사·치과의사·한의사",
+          "conditions": "기존 진료기록에 근거",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-001-F04",
+          "subject": "환자 사망 또는 의식 없음",
+          "predicate": "교부 대상",
+          "object": "직계존속·직계비속·배우자·배우자의 직계존속",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-001-F05",
+          "subject": "위 친족이 모두 없음",
+          "predicate": "교부 대상",
+          "object": "형제자매",
+          "conditions": "환자 사망 또는 의식 없음",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "48시간은 최종 진료 시점 기준이며 모든 사망에 적용되는 면제 규정은 아니다."
+    },
+    {
+      "id": "ANN-002",
+      "title": "의료법상 기록 보존기간",
+      "question_ids": [
+        "MED-089",
+        "MED-131"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 제15조",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030743783",
+        "effective_date": "2026-06-12",
+        "checked_on": "2026-12-12"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-002-F01",
+          "subject": "처방전",
+          "predicate": "보존기간",
+          "object": "2년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F02",
+          "subject": "진단서·사망진단서·시체검안서 등 부본",
+          "predicate": "보존기간",
+          "object": "3년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F03",
+          "subject": "환자명부",
+          "predicate": "보존기간",
+          "object": "5년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F04",
+          "subject": "검사내용 및 검사소견",
+          "predicate": "보존기간",
+          "object": "5년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F05",
+          "subject": "방사선 영상 및 소견서",
+          "predicate": "보존기간",
+          "object": "5년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F06",
+          "subject": "간호기록부",
+          "predicate": "보존기간",
+          "object": "5년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F07",
+          "subject": "조산기록부",
+          "predicate": "보존기간",
+          "object": "5년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F08",
+          "subject": "진료기록부",
+          "predicate": "보존기간",
+          "object": "10년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-002-F09",
+          "subject": "수술기록",
+          "predicate": "보존기간",
+          "object": "10년",
+          "conditions": "의료법상 기록",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2026-20"
+      ],
+      "extra": "계속 진료에 필요한 경우 법정 기간 범위에서 1회 연장 가능. 진단서 등의 부본은 종류별로 구분 보존."
+    },
+    {
+      "id": "ANN-003",
+      "title": "보수교육 면제와 유예",
+      "question_ids": [
+        "MED-139",
+        "MED-140"
+      ],
+      "exam_refs": [],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 시행규칙 제20조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=&lspttninfSeq=61694",
+        "effective_date": "2026-06-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-003-F01",
+          "subject": "의사·치과의사·한의사·조산사",
+          "predicate": "연간 이수시간",
+          "object": "8시간 이상",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F02",
+          "subject": "전공의",
+          "predicate": "해당 연도",
+          "object": "면제",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F03",
+          "subject": "의·치·한의과대학 대학원 재학생",
+          "predicate": "해당 연도",
+          "object": "면제",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F04",
+          "subject": "신규 면허취득자",
+          "predicate": "해당 연도",
+          "object": "면제",
+          "conditions": "면허증 발급",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F05",
+          "subject": "장관이 교육 필요 없다고 인정",
+          "predicate": "해당 연도",
+          "object": "면제",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F06",
+          "subject": "환자진료 미종사 6개월 이상",
+          "predicate": "해당 연도",
+          "object": "유예 가능",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F07",
+          "subject": "장관이 교육 곤란하다고 인정",
+          "predicate": "해당 연도",
+          "object": "유예 가능",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-003-F08",
+          "subject": "면제·유예 신청",
+          "predicate": "제출처",
+          "object": "각 중앙회장",
+          "conditions": "교육 실시 전 증빙 첨부",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "간호사 보수교육은 간호법 체계로 별도 확인해야 한다. 경영대학원은 이 조문의 면제 대상 대학원 목록에 없다."
+    },
+    {
+      "id": "ANN-004",
+      "title": "품위손상 행위",
+      "question_ids": [
+        "MED-032",
+        "MED-145",
+        "MED-149",
+        "MED-150",
+        "MED-151",
+        "MED-136"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          6
+        ],
+        "legal_reference_candidate": "의료법 시행령 제32조"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-004-F01",
+          "subject": "학문적으로 인정되지 않는 진료",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F02",
+          "subject": "비도덕적 진료",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F03",
+          "subject": "거짓·과대광고",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F04",
+          "subject": "과잉진료 또는 부당하게 많은 진료비 요구",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F05",
+          "subject": "전공의 선발 관련 부당 금품수수",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F06",
+          "subject": "영리 목적 환자 유인",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "다른 의료기관 이용 예정 환자 등 법문 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-004-F07",
+          "subject": "특정 약국과의 담합",
+          "predicate": "분류",
+          "object": "품위손상행위",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2026-01"
+      ]
+    },
+    {
+      "id": "ANN-005",
+      "title": "개설·폐업 행정 주체",
+      "question_ids": [
+        "MED-013",
+        "MED-093",
+        "MED-099",
+        "MED-015",
+        "MED-157",
+        "MED-158",
+        "MED-016",
+        "MED-159"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          10
+        ],
+        "legal_reference_candidate": "의료법 제33조·제40조"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-005-F01",
+          "subject": "의원·치과의원·한의원·조산원 개설신고",
+          "predicate": "권한자 또는 수신자",
+          "object": "시장·군수·구청장",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-005-F02",
+          "subject": "병원급 개설허가",
+          "predicate": "권한자 또는 수신자",
+          "object": "시·도지사",
+          "conditions": "기관 종류 전체 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-005-F03",
+          "subject": "의료기관 휴폐업 신고",
+          "predicate": "권한자 또는 수신자",
+          "object": "시장·군수·구청장",
+          "conditions": "병원급 포함",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-005-F04",
+          "subject": "폐업 시 진료기록 이관",
+          "predicate": "권한자 또는 수신자",
+          "object": "관할 보건소장",
+          "conditions": "직접 보관 허가 예외",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-005-F05",
+          "subject": "폐업 후 기록 직접 보관 허가",
+          "predicate": "권한자 또는 수신자",
+          "object": "관할 보건소장",
+          "conditions": "보관계획서 제출",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2024-19",
+        "2025-05"
+      ]
+    },
+    {
+      "id": "ANN-006",
+      "title": "의료기관 명칭 표시",
+      "question_ids": [
+        "MED-095",
+        "MED-096",
+        "MED-144",
+        "MED-161",
+        "MED-162"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          12
+        ],
+        "legal_reference_candidate": "의료법 제42조·제43조 및 시행규칙"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-006-F01",
+          "subject": "고유명칭",
+          "predicate": "글자 크기",
+          "object": "의료기관 종류 명칭과 동일",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-006-F02",
+          "subject": "진료과목 표시",
+          "predicate": "글자 크기",
+          "object": "의료기관 명칭의 2분의 1 이내",
+          "conditions": "정확한 적용 범위 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-006-F03",
+          "subject": "전문의 개설 의료기관",
+          "predicate": "전문과목 표시 위치",
+          "object": "고유명칭과 의료기관 종류 사이",
+          "conditions": "인정받은 전문과목",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-006-F04",
+          "subject": "종합병원",
+          "predicate": "사용 가능한 종류 명칭",
+          "object": "병원",
+          "conditions": "법정 예외",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2026-04"
+      ]
+    },
+    {
+      "id": "ANN-007",
+      "title": "수술실 CCTV 촬영 거부 사유",
+      "question_ids": [
+        "MED-054",
+        "MED-046",
+        "MED-047",
+        "MED-048"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          11
+        ],
+        "legal_reference_candidate": "의료법 제38조의2 및 시행규칙"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-007-F01",
+          "subject": "응급수술",
+          "predicate": "촬영 거부 정당 사유 후보",
+          "object": true,
+          "conditions": "지체 시 위험",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-007-F02",
+          "subject": "생명 구하기 위한 고위험 수술",
+          "predicate": "촬영 거부 정당 사유 후보",
+          "object": true,
+          "conditions": "법정 구체 요건 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-007-F03",
+          "subject": "수련병원 전공의 수련",
+          "predicate": "촬영 거부 정당 사유 후보",
+          "object": true,
+          "conditions": "목적 달성 현저한 저해 우려",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": []
+    },
+    {
+      "id": "ANN-008",
+      "title": "의료광고 사전심의",
+      "question_ids": [
+        "MED-059",
+        "MED-076",
+        "MED-077"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          13,
+          14
+        ],
+        "legal_reference_candidate": "의료법 제56조·제57조 및 시행령"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-008-F01",
+          "subject": "신문·인터넷신문·정기간행물",
+          "predicate": "사전심의 대상 후보",
+          "object": true,
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-008-F02",
+          "subject": "현수막·벽보·전단·교통시설 및 수단",
+          "predicate": "사전심의 대상 후보",
+          "object": true,
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-008-F03",
+          "subject": "전광판",
+          "predicate": "사전심의 대상 후보",
+          "object": true,
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-008-F04",
+          "subject": "대통령령 지정 인터넷 매체",
+          "predicate": "사전심의 대상 후보",
+          "object": true,
+          "conditions": "구체 기준 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-008-F05",
+          "subject": "원내 비치용 소책자",
+          "predicate": "사전심의 대상 후보",
+          "object": false,
+          "conditions": "자료상 기출; 배포 범위 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-008-F06",
+          "subject": "의료광고 심의",
+          "predicate": "사전심의 대상 후보",
+          "object": "유효기간 3년",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2026-02"
+      ]
+    },
+    {
+      "id": "ANN-009",
+      "title": "구급차의 법정 용도",
+      "question_ids": [
+        "EMR-017"
+      ],
+      "exam_refs": [],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "응급의료법 제45조 및 시행규칙 제37조",
+        "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0045&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+        "effective_date": "2026-06-24",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-009-F01",
+          "subject": "응급환자 이송",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F02",
+          "subject": "혈액·진단 검체·진료장비 운반",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "응급의료 목적",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F03",
+          "subject": "응급의료종사자 운송",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "응급의료 목적",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F04",
+          "subject": "현장 또는 진료 중 사망자 이송",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "의료기관 등으로 이송",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F05",
+          "subject": "지역보건의료기관 보건사업 업무",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "시행규칙",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F06",
+          "subject": "척추장애·거동불편 환자 이송",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "구급차 이용 불가피",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-009-F07",
+          "subject": "다수인 행사에서 응급환자 이송 대기",
+          "predicate": "구급차 사용",
+          "object": "허용",
+          "conditions": "시행규칙",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "용도 위반 시 운용정지 또는 등록기관에 말소등록 요청 가능. 일반적인 운구는 사망자 의료기관 이송과 구별.",
+      "sources": [
+        {
+          "legal_reference": "시행규칙 제37조",
+          "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=79735",
+          "effective_date": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "id": "ANN-010",
+      "title": "응급의료기관 지정권자",
+      "question_ids": [
+        "EMR-040",
+        "EMR-039",
+        "EMR-058",
+        "EMR-059"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          32
+        ],
+        "legal_reference_candidate": "응급의료법 지정 관련 조문"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-010-F01",
+          "subject": "중앙응급의료센터",
+          "predicate": "지정권자",
+          "object": "보건복지부장관",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-010-F02",
+          "subject": "권역응급의료센터",
+          "predicate": "지정권자",
+          "object": "보건복지부장관",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-010-F03",
+          "subject": "전문응급의료센터",
+          "predicate": "지정권자",
+          "object": "보건복지부장관",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-010-F04",
+          "subject": "지역응급의료센터",
+          "predicate": "지정권자",
+          "object": "시·도지사",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-010-F05",
+          "subject": "지역응급의료기관",
+          "predicate": "지정권자",
+          "object": "시장·군수·구청장",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": []
+    },
+    {
+      "id": "ANN-011",
+      "title": "채혈 전 건강진단·채혈금지 기준",
+      "question_ids": [
+        "BLD-012",
+        "BLD-013",
+        "BLD-014"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          33
+        ],
+        "legal_reference_candidate": "혈액관리법 시행규칙 별표"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-011-F01",
+          "subject": "남성 체중",
+          "predicate": "채혈금지 기준 후보",
+          "object": "50kg 미만",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F02",
+          "subject": "여성 체중",
+          "predicate": "채혈금지 기준 후보",
+          "object": "45kg 미만",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F03",
+          "subject": "체온",
+          "predicate": "채혈금지 기준 후보",
+          "object": "37.5℃ 초과",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F04",
+          "subject": "수축기혈압",
+          "predicate": "채혈금지 기준 후보",
+          "object": "90mmHg 미만 또는 180mmHg 이상",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F05",
+          "subject": "이완기혈압",
+          "predicate": "채혈금지 기준 후보",
+          "object": "100mmHg 이상",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F06",
+          "subject": "혈색소 전혈",
+          "predicate": "채혈금지 기준 후보",
+          "object": "12.5g/dL 미만",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F07",
+          "subject": "혈색소 성분채혈",
+          "predicate": "채혈금지 기준 후보",
+          "object": "12.0g/dL 미만",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-011-F08",
+          "subject": "분만",
+          "predicate": "채혈금지 기준 후보",
+          "object": "6개월 미경과",
+          "conditions": "",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2024-15",
+        "2026-17"
+      ]
+    },
+    {
+      "id": "ANN-012",
+      "title": "HIV 진단·검안·연구·사망 신고",
+      "question_ids": [
+        "HIV-009",
+        "HIV-010",
+        "HIV-011",
+        "HIV-012",
+        "HIV-013",
+        "HIV-014"
+      ],
+      "exam_refs": [
+        "2024-01",
+        "2025-09"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "후천성면역결핍증 예방법 제5조",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=220905",
+        "effective_date": "2020-09-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-012-F01",
+          "subject": "감염인 진단 또는 사체 검안",
+          "predicate": "신고처",
+          "object": "관할 보건소장",
+          "conditions": "의사 또는 의료기관; 24시간 이내",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-012-F02",
+          "subject": "감염인 사망 처리",
+          "predicate": "신고처",
+          "object": "관할 보건소장",
+          "conditions": "의사 또는 의료기관; 24시간 이내",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-012-F03",
+          "subject": "연구·혈액·혈액제제 검사에서 감염인 발견",
+          "predicate": "신고처",
+          "object": "질병관리청장",
+          "conditions": "발견자 또는 연구·검사기관장; 24시간 이내",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-012-F04",
+          "subject": "감염인·배우자(사실혼 포함)·성 접촉자",
+          "predicate": "지도 내용",
+          "object": "전파 방지",
+          "conditions": "가능하면 감염인 의사 참고",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "일반 감염병 신고와 달리 학술연구 및 혈액검사에서 발견하면 질병관리청장에게 신고한다."
+    },
+    {
+      "id": "ANN-013",
+      "title": "HIV 검진 결과 통보",
+      "question_ids": [
+        "HIV-017",
+        "HIV-018",
+        "HIV-019"
+      ],
+      "exam_refs": [],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "후천성면역결핍증 예방법 제8조의2",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=220905",
+        "effective_date": "2020-09-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-013-F01",
+          "subject": "검진 대상자",
+          "predicate": "원칙적 통보 대상",
+          "object": "본인",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-013-F02",
+          "subject": "군·교정시설 등 공동생활자",
+          "predicate": "통보 대상",
+          "object": "해당 기관장",
+          "conditions": "법정 예외",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-013-F03",
+          "subject": "미성년자·심신미약자·심신상실자",
+          "predicate": "통보 대상",
+          "object": "법정대리인",
+          "conditions": "법정 예외",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-013-F04",
+          "subject": "감염인 판정",
+          "predicate": "통보 방법",
+          "object": "비밀 유지 가능한 방법",
+          "conditions": "면접통보 등",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-013-F05",
+          "subject": "사업주",
+          "predicate": "근로자 검진결과서 요구",
+          "object": "금지",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": ""
+    },
+    {
+      "id": "ANN-014",
+      "title": "검역 격리 및 감시기간",
+      "question_ids": [
+        "QUA-008",
+        "QUA-009",
+        "QUA-026"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          18
+        ],
+        "legal_reference_candidate": "검역법 격리·감시 조문"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-014-F01",
+          "subject": "검역감염병 환자 등",
+          "predicate": "격리 종료 기준",
+          "object": "감염력 소멸",
+          "conditions": "환자·의사환자·병원체보유자",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-014-F02",
+          "subject": "접촉자·위험요인 노출자",
+          "predicate": "감시·격리 상한",
+          "object": "해당 감염병 최대 잠복기간",
+          "conditions": "법정 대상별 조치 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2024-07",
+        "2025-15",
+        "2026-13"
+      ]
+    },
+    {
+      "id": "ANN-015",
+      "title": "감염병관리시설 병상 기준",
+      "question_ids": [
+        "INF-051"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          17
+        ],
+        "legal_reference_candidate": "감염병예방법 시행규칙 시설기준"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-015-F01",
+          "subject": "300병상 이상 지정기관",
+          "predicate": "필요 시설 후보",
+          "object": "음압병실 1개 이상",
+          "conditions": "지정 및 시설 종류별 적용 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-015-F02",
+          "subject": "300병상 미만 지정기관",
+          "predicate": "필요 시설 후보",
+          "object": "외부와 격리된 진료실 또는 병실 1개 이상",
+          "conditions": "지정 및 시설 종류별 적용 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": []
+    },
+    {
+      "id": "ANN-016",
+      "title": "예방접종과 감염병 보고",
+      "question_ids": [
+        "INF-077",
+        "INF-078",
+        "INF-038",
+        "INF-041",
+        "INF-044"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          16,
+          17
+        ],
+        "legal_reference_candidate": "감염병예방법 제11조·제28조"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-016-F01",
+          "subject": "소속 의료인의 감염병 진단",
+          "predicate": "보고 상대",
+          "object": "소속 의료기관의 장",
+          "conditions": "감염병 종류별 의무 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-016-F02",
+          "subject": "의료기관 미소속 의사·치과의사·한의사",
+          "predicate": "신고 상대",
+          "object": "관할 보건소장",
+          "conditions": "정보시스템 신고 등 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-016-F03",
+          "subject": "의료기관의 장",
+          "predicate": "신고 상대",
+          "object": "질병관리청장 또는 관할 보건소장",
+          "conditions": "감염병 신고",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-016-F04",
+          "subject": "예방접종 실시자",
+          "predicate": "실시 보고 상대 후보",
+          "object": "시·도지사 또는 시장·군수·구청장",
+          "conditions": "현행 법령 정확한 열거 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2024-12",
+        "2024-16",
+        "2025-01",
+        "2025-11",
+        "2026-18"
+      ]
+    },
+    {
+      "id": "ANN-017",
+      "title": "사고마약류 보고와 증빙",
+      "question_ids": [
+        "NAR-081",
+        "NAR-082",
+        "NAR-083",
+        "NAR-084",
+        "NAR-085",
+        "NAR-100",
+        "NAR-117",
+        "NAR-047",
+        "NAR-060"
+      ],
+      "exam_refs": [
+        "2026-12"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "마약류관리법 제12조 및 시행규칙 제23조",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027039855",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-017-F01",
+          "subject": "재해로 인한 상실",
+          "predicate": "발생 보고",
+          "object": "필요",
+          "conditions": "증빙 첨부",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-017-F02",
+          "subject": "분실·도난",
+          "predicate": "발생 보고",
+          "object": "필요",
+          "conditions": "증빙 첨부",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-017-F03",
+          "subject": "변질·부패·파손",
+          "predicate": "발생 보고",
+          "object": "필요",
+          "conditions": "증빙 첨부 불필요",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-017-F04",
+          "subject": "사고 발생을 안 날",
+          "predicate": "보고서 제출기한",
+          "object": "5일 이내",
+          "conditions": "법률상 지체 없이 보고",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-017-F05",
+          "subject": "마약류취급의료업자",
+          "predicate": "허가관청",
+          "object": "의료기관 개설허가·신고관청",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-017-F06",
+          "subject": "마약류소매업자",
+          "predicate": "허가관청",
+          "object": "약국 개설 등록관청",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "유효기한 경과·재고관리 곤란은 제12조제2항 폐기 사유에 해당한다. 그 자체로 제1항의 사고 발생 보고 사유가 되는 것은 아니다.",
+      "sources": [
+        {
+          "legal_reference": "시행규칙 제23조",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291867",
+          "effective_date": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "ANN-018",
+      "title": "마약류 폐기 사유와 사고보고 구별",
+      "question_ids": [
+        "NAR-048",
+        "NAR-063",
+        "NAR-101",
+        "NAR-083",
+        "NAR-085"
+      ],
+      "exam_refs": [
+        "2024-10",
+        "2026-12"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "마약류관리법 제12조",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027039855",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-018-F01",
+          "subject": "변질·부패·파손",
+          "predicate": "폐기 사유",
+          "object": "해당",
+          "conditions": "사고 발생 보고도 필요",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-018-F02",
+          "subject": "유효기한·사용기한 경과",
+          "predicate": "폐기 사유",
+          "object": "해당",
+          "conditions": "그 사유만으로 발생 보고 대상은 아님",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-018-F03",
+          "subject": "기한 미경과 재고관리·보관 곤란",
+          "predicate": "폐기 사유",
+          "object": "해당",
+          "conditions": "그 사유만으로 발생 보고 대상은 아님",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "폐기 신청서와 공무원 입회 등 하위법령 절차는 별도 검증 대상이며 이 표는 법률상 사유를 정리한 것이다."
+    },
+    {
+      "id": "ANN-019",
+      "title": "연명의료 환자의사 확인과 가족 결정",
+      "question_ids": [
+        "EOL-003",
+        "EOL-004",
+        "EOL-005"
+      ],
+      "source": {
+        "document": "2023 KMLE 정리본 (후속 개정 메모 혼재)",
+        "pages": [
+          35
+        ],
+        "legal_reference_candidate": "연명의료결정법 제17조·제18조"
+      },
+      "status": "unverified_historical_draft",
+      "publish": false,
+      "facts": [
+        {
+          "id": "ANN-019-F01",
+          "subject": "환자 의사 확인 가능",
+          "predicate": "확인 수단",
+          "object": "연명의료계획서·사전연명의료의향서·가족 진술",
+          "conditions": "각 수단별 요건 구별",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-019-F02",
+          "subject": "환자가족 진술",
+          "predicate": "인원 후보",
+          "object": "2명 이상 일치",
+          "conditions": "법정 가족 범위 및 1인 예외 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-019-F03",
+          "subject": "환자 의사 확인 불가 미성년자",
+          "predicate": "결정 주체 후보",
+          "object": "법정대리인",
+          "conditions": "친권자 등 법문 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-019-F04",
+          "subject": "환자 의사 확인 불가 성인",
+          "predicate": "가족 합의 순서 후보",
+          "object": "배우자 및 1촌 직계존비속 → 2촌 직계존비속 → 형제자매",
+          "conditions": "전원 합의 및 가족 범위 제외 요건 확인",
+          "verification": "pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": []
+    },
+    {
+      "id": "ANN-020",
+      "title": "종합병원 필수 진료과목",
+      "question_ids": [
+        "MED-074"
+      ],
+      "exam_refs": [
+        "2025-19"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 제3조의3",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850419",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-020-F01",
+          "subject": "100~300병상",
+          "predicate": "필수 기준",
+          "object": "7개 이상",
+          "conditions": "내과·외과·소아청소년과·산부인과 중 3개 + 영상의학과 + 마취통증의학과 + 진단검사의학과 또는 병리과",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-020-F02",
+          "subject": "300병상 초과",
+          "predicate": "필수 기준",
+          "object": "9개 이상",
+          "conditions": "내과·외과·소아청소년과·산부인과 모두 + 영상의학과 + 마취통증의학과 + 진단검사의학과 또는 병리과 + 정신건강의학과 + 치과",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "필수 진료과목마다 전속 전문의 필요. 추가 진료과목은 비전속 전문의 가능."
+    },
+    {
+      "id": "ANN-021",
+      "title": "마약류관리자 설치 및 인계",
+      "question_ids": [
+        "NAR-042",
+        "NAR-109",
+        "NAR-118",
+        "NAR-090"
+      ],
+      "exam_refs": [
+        "2025-17"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "마약류관리법 제33조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031762107",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-021-F01",
+          "subject": "마약 취급 의료기관",
+          "predicate": "설치 기준",
+          "object": "마약류취급의료업자 4명 이상",
+          "conditions": "대표자가 관리자를 둠",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-021-F02",
+          "subject": "향정신성의약품만 취급",
+          "predicate": "설치 예외",
+          "object": "설치 의무 없음",
+          "conditions": "4명 이상이어도 예외",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-021-F03",
+          "subject": "관리자 지정 효력 상실·취소 또는 업무정지",
+          "predicate": "인계 대상",
+          "object": "다른 마약류관리자",
+          "conditions": "없으면 후임 결정까지 소속 마약류취급의료업자",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-021-F04",
+          "subject": "대표자",
+          "predicate": "인계 이유 신고처",
+          "object": "해당 허가관청",
+          "conditions": "위 인계 사유 발생",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": ""
+    },
+    {
+      "id": "ANN-022",
+      "title": "연명의료 이행 및 거부 절차",
+      "question_ids": [
+        "EOL-006",
+        "EOL-016",
+        "EOL-017"
+      ],
+      "exam_refs": [
+        "2024-11",
+        "2026-14"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "연명의료결정법 제19조",
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1015268253",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "ANN-022-F01",
+          "subject": "통증 완화 의료",
+          "predicate": "중단 가능 여부",
+          "object": "중단 금지",
+          "conditions": "연명의료중단 결정 이행 시",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-022-F02",
+          "subject": "영양분 공급",
+          "predicate": "중단 가능 여부",
+          "object": "중단 금지",
+          "conditions": "연명의료중단 결정 이행 시",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-022-F03",
+          "subject": "물 공급",
+          "predicate": "중단 가능 여부",
+          "object": "중단 금지",
+          "conditions": "연명의료중단 결정 이행 시",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-022-F04",
+          "subject": "산소 단순 공급",
+          "predicate": "중단 가능 여부",
+          "object": "중단 금지",
+          "conditions": "연명의료중단 결정 이행 시",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-022-F05",
+          "subject": "담당의사 이행 거부",
+          "predicate": "기관장 조치",
+          "object": "윤리위원회 심의 후 담당의사 교체",
+          "conditions": "거부를 이유로 해고 등 불리한 처우 금지",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-022-F06",
+          "subject": "이행 결과",
+          "predicate": "통보처",
+          "object": "관리기관의 장",
+          "conditions": "의료기관장이 지체 없이 통보",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "2024-11 제공 전사에는 복수 정답 가능성이 있어 공식 원문 확인 필요."
+    },
+    {
+      "id": "EXAM-2024-02",
+      "title": "전문병원 지정 요건",
+      "question_ids": [
+        "MED-075"
+      ],
+      "exam_refs": [
+        "2024-02"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-03",
+      "title": "의료기관 간 진료기록 송부",
+      "question_ids": [
+        "MED-128",
+        "MED-050"
+      ],
+      "exam_refs": [
+        "2024-03"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 제21조의2",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031171049",
+        "effective_date": "2026-11-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "EXAM-2024-03-F01",
+          "subject": "다른 의료인·의료기관장의 기록 요청",
+          "predicate": "원칙",
+          "object": "환자 또는 보호자 동의 후 응답",
+          "conditions": "기록 확인·사본·진료경과 소견",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-03-F02",
+          "subject": "환자 의식 없음",
+          "predicate": "동의 없는 송부",
+          "object": "가능",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-03-F03",
+          "subject": "응급환자",
+          "predicate": "동의 없는 송부",
+          "object": "가능",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-03-F04",
+          "subject": "보호자가 없어 동의를 얻을 수 없음",
+          "predicate": "동의 없는 송부",
+          "object": "가능",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-03-F05",
+          "subject": "응급환자 타 의료기관 이송",
+          "predicate": "내원 당시 기록 사본 등 이송",
+          "object": "지체 없이",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "제21조의 제3자 열람과 제21조의2의 의료기관 간 송부를 구별한다."
+    },
+    {
+      "id": "EXAM-2024-04",
+      "title": "처방전 질병분류기호 및 기재사항",
+      "question_ids": [
+        "MED-057",
+        "MED-154"
+      ],
+      "exam_refs": [
+        "2024-04"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 시행규칙 제12조 제1항",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292627",
+        "effective_date": "2026-12-10",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "EXAM-2024-04-F01",
+          "subject": "질병분류기호",
+          "predicate": "환자 요구 시",
+          "object": "기재하지 않음",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-04-F02",
+          "subject": "환자 성명·주민등록번호",
+          "predicate": "기재",
+          "object": "원칙적으로 필요",
+          "conditions": "가명·전산관리번호 부여 시 대체 가능",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-04-F03",
+          "subject": "의료기관",
+          "predicate": "기재",
+          "object": "명칭·전화번호·팩스번호",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-04-F04",
+          "subject": "의료인",
+          "predicate": "기재",
+          "object": "성명·면허종류·번호",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2024-04-F05",
+          "subject": "처방 약품",
+          "predicate": "기재",
+          "object": "명칭·분량·용법·용량",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "이 표는 확인된 제1~5호의 비교이며 전체 기재사항을 뜻하지 않는다."
+    },
+    {
+      "id": "EXAM-2024-05",
+      "title": "비급여 진료내역 보고처",
+      "question_ids": [
+        "MED-009",
+        "MED-010"
+      ],
+      "exam_refs": [
+        "2024-05"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-06",
+      "title": "국민의 건강권",
+      "question_ids": [],
+      "exam_refs": [
+        "2024-06"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-08",
+      "title": "국민건강증진종합계획",
+      "question_ids": [],
+      "exam_refs": [
+        "2024-08"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-09",
+      "title": "요양기관 최초 청구 현황 신고",
+      "question_ids": [],
+      "exam_refs": [
+        "2024-09"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-13",
+      "title": "원격의료 책임",
+      "question_ids": [],
+      "exam_refs": [
+        "2024-13"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-14",
+      "title": "기관 밖 건강검진 신고기한",
+      "question_ids": [
+        "REG-016",
+        "REG-015",
+        "REG-017"
+      ],
+      "exam_refs": [
+        "2024-14"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-17",
+      "title": "직접 투약 시 품명·수량 기록",
+      "question_ids": [
+        "NAR-106",
+        "NAR-040",
+        "NAR-065"
+      ],
+      "exam_refs": [
+        "2024-17"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2024-18",
+      "title": "응급실 보호자 출입 인원",
+      "question_ids": [
+        "EMR-019",
+        "EMR-020"
+      ],
+      "exam_refs": [
+        "2024-18"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-02",
+      "title": "응급환자 이송비 청구 대상",
+      "question_ids": [
+        "EMR-049",
+        "EMR-070"
+      ],
+      "exam_refs": [
+        "2025-02"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-03",
+      "title": "금고 이상 실형 면허취소",
+      "question_ids": [
+        "MED-124"
+      ],
+      "exam_refs": [
+        "2025-03"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-04",
+      "title": "방사선 종사자 피폭관리 제재",
+      "question_ids": [
+        "MED-008",
+        "MED-005",
+        "MED-006",
+        "MED-007"
+      ],
+      "exam_refs": [
+        "2025-04"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-06",
+      "title": "기후보건영향평가 주기",
+      "question_ids": [],
+      "exam_refs": [
+        "2025-06"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-07",
+      "title": "연명의료계획서 보존기간",
+      "question_ids": [
+        "EOL-012",
+        "EOL-013",
+        "EOL-014",
+        "EOL-015"
+      ],
+      "exam_refs": [
+        "2025-07"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-08",
+      "title": "감염관리실 전담 인력",
+      "question_ids": [
+        "MED-072"
+      ],
+      "exam_refs": [
+        "2025-08"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "의료법 시행규칙 제46조",
+        "url": "https://www.law.go.kr/법령/의료법시행규칙/제46조",
+        "effective_date": "2026-06-12",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "EXAM-2025-08-F01",
+          "subject": "종합병원",
+          "predicate": "감염관리실 전담인력",
+          "object": "1명 이상",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2025-08-F02",
+          "subject": "150병상 이상 병원·치과병원·한방병원",
+          "predicate": "감염관리실 전담인력",
+          "object": "1명 이상",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "전담근무 인원 기준과 감염관리실 설치 대상 및 전체 배치인력 기준은 서로 다르다."
+    },
+    {
+      "id": "EXAM-2025-10",
+      "title": "특정수혈부작용 사망 신고경로",
+      "question_ids": [
+        "BLD-062",
+        "BLD-042"
+      ],
+      "exam_refs": [
+        "2025-10"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-12",
+      "title": "심평원 처분 이의신청",
+      "question_ids": [],
+      "exam_refs": [
+        "2025-12"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-13",
+      "title": "국민건강증진기금 사용처",
+      "question_ids": [],
+      "exam_refs": [
+        "2025-13"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-14",
+      "title": "지역보건의료기관의 종류",
+      "question_ids": [
+        "REG-018"
+      ],
+      "exam_refs": [
+        "2025-14"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-16",
+      "title": "마약류 취급보고 수신자",
+      "question_ids": [
+        "NAR-039",
+        "NAR-057",
+        "NAR-098",
+        "NAR-099",
+        "NAR-043",
+        "NAR-058",
+        "NAR-116"
+      ],
+      "exam_refs": [
+        "2025-16"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-18",
+      "title": "병무청 진료기록 요청",
+      "question_ids": [
+        "MED-050",
+        "MED-064",
+        "MED-087"
+      ],
+      "exam_refs": [
+        "2025-18"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2025-20",
+      "title": "무자격자 의료기사 업무 지시 제재",
+      "question_ids": [
+        "MED-036",
+        "MED-045",
+        "MED-137"
+      ],
+      "exam_refs": [
+        "2025-20"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-03",
+      "title": "보건의료서비스 자기결정권",
+      "question_ids": [
+        "MED-003",
+        "MED-173"
+      ],
+      "exam_refs": [
+        "2026-03"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-06",
+      "title": "응급의료 설명 및 동의의 예외",
+      "question_ids": [
+        "EMR-008",
+        "EMR-045"
+      ],
+      "exam_refs": [
+        "2026-06"
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "source": {
+        "legal_reference": "응급의료법 제9조",
+        "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0009&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+        "effective_date": "2026-06-24",
+        "checked_on": "2026-12-12"
+      },
+      "facts": [
+        {
+          "id": "EXAM-2026-06-F01",
+          "subject": "응급환자",
+          "predicate": "원칙",
+          "object": "설명 및 동의",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2026-06-F02",
+          "subject": "의사결정능력 없음",
+          "predicate": "일반 설명·동의 원칙",
+          "object": "예외",
+          "conditions": "법정대리인 동행 여부에 따른 절차 별도",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2026-06-F03",
+          "subject": "설명·동의로 응급의료 지연",
+          "predicate": "예외",
+          "object": "생명 위험 또는 심신 중대한 장애 우려",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2026-06-F04",
+          "subject": "의사결정능력 없고 법정대리인 동행",
+          "predicate": "조치",
+          "object": "법정대리인에게 설명 및 동의",
+          "conditions": "",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "EXAM-2026-06-F05",
+          "subject": "법정대리인 없이 동행자만 있음",
+          "predicate": "조치",
+          "object": "동행자에게 설명 후 응급처치",
+          "conditions": "의학적 판단에 따라 응급진료 가능",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "extra": "동행자에게 법정대리인과 동일한 동의권이 있다고 간주하지 않는다. 제9조의 법률 수준 정리이며 시행규칙 세부절차는 별도 확인 필요."
+    },
+    {
+      "id": "EXAM-2026-07",
+      "title": "의료기관 분만 요양급여",
+      "question_ids": [],
+      "exam_refs": [
+        "2026-07"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-08",
+      "title": "감염병 사망 의심 시 해부명령",
+      "question_ids": [],
+      "exam_refs": [
+        "2026-08"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-09",
+      "title": "향정신성의약품 중독 면허취소",
+      "question_ids": [
+        "MED-124"
+      ],
+      "exam_refs": [
+        "2026-09"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-10",
+      "title": "금주구역 지정 주체",
+      "question_ids": [
+        "PRO-028"
+      ],
+      "exam_refs": [
+        "2026-10"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-11",
+      "title": "보건소 지역보건의료서비스",
+      "question_ids": [],
+      "exam_refs": [
+        "2026-11"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-15",
+      "title": "마약류 처방전 발급자",
+      "question_ids": [
+        "NAR-019",
+        "NAR-029",
+        "NAR-040",
+        "NAR-065"
+      ],
+      "exam_refs": [
+        "2026-15"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-16",
+      "title": "요양병원 입원 가능 대상",
+      "question_ids": [],
+      "exam_refs": [
+        "2026-16"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    },
+    {
+      "id": "EXAM-2026-19",
+      "title": "HIV 정기검진 주기",
+      "question_ids": [
+        "HIV-022"
+      ],
+      "exam_refs": [
+        "2026-19"
+      ],
+      "status": "research_pending",
+      "publish": false,
+      "facts": [],
+      "source": {
+        "kind": "user_supplied_exam_transcription"
+      }
+    }
+  ]
+}

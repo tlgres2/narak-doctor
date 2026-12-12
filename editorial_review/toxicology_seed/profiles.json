@@ -1,0 +1,2358 @@
+[
+  {
+    "id": "TOX-001",
+    "name": "납",
+    "category": "금속",
+    "exposure": "축전지·제련·납 도료",
+    "signature": "복부산통, 빈혈, 손목하수",
+    "marker": "전혈 납 농도",
+    "note": "ZPP는 효과 지표이며 철결핍에도 상승; 혈중 납은 현재·최근 노출 표준, 뼈 납은 장기 누적 부하 지표.",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "year": 2026,
+        "number": 72,
+        "status": "inferred_answer_from_user_image",
+        "exam": "2026년 7월 국시",
+        "session_corrected_from_user_summary": true
+      },
+      {
+        "source": "KMLE_summary",
+        "page": 47,
+        "topic": "방청도료·실내사격장 및 복부산통",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-001",
+        "exam": "26년 7월 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-007",
+        "exam": "23년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-015",
+        "exam": "25년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-016",
+        "exam": "24년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-022",
+        "exam": "22년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-034",
+        "exam": "19년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "WHO_LEAD"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-002",
+    "name": "카드뮴",
+    "category": "금속",
+    "exposure": "제련·니켈카드뮴 전지",
+    "signature": "근위세뇨관 장애, 골연화증",
+    "marker": "요중 카드뮴",
+    "note": "요중 β2-microglobulin은 세뇨관 손상 지표",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 48,
+        "topic": "제련소 인근 주민의 신장·골·폐 이상",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-003",
+        "exam": "26년 정규 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-012",
+        "exam": "20년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-003",
+    "name": "원소수은",
+    "category": "금속",
+    "exposure": "형광등 제조·수은 증기",
+    "signature": "진전, 정서불안, 치은염",
+    "marker": "요중 수은",
+    "note": "메틸수은과 검체 구별",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 48,
+        "topic": "어패류 노출과 수은 증상; 화학종별 검사는 별도",
+        "status": "reported_exam_topic_not_original_question"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-004",
+    "name": "메틸수은",
+    "category": "금속",
+    "exposure": "오염 어패류 섭취",
+    "signature": "감각장애, 운동실조, 시야협착",
+    "marker": "모발 수은",
+    "note": "혈중 수은도 사용; 태아 신경발달 독성",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 48,
+        "topic": "어패류 노출과 수은 증상; 화학종별 검사는 별도",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-023",
+        "exam": "22년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-005",
+    "name": "무기비소",
+    "category": "금속",
+    "exposure": "오염 지하수·제련",
+    "signature": "색소침착, 손발바닥 각화, 피부암",
+    "marker": "요중 비소 화학종 분석",
+    "note": "해산물 유래 유기비소는 총비소 해석 교란; 최근 노출은 요중 비소 화학종 우선. 혈중 비소는 급성 노출 직후 보조적.",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 49,
+        "topic": "무기비소 검체 소변",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-013",
+        "exam": "20년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-026",
+        "exam": "19년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "ATSDR_ARSLAB",
+      "ATSDR_ARS_MMG"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-006",
+    "name": "망간",
+    "category": "금속",
+    "exposure": "용접·제련",
+    "signature": "파킨슨증, 보행장애",
+    "marker": null,
+    "note": "혈중 망간은 개인의 누적노출과 증상 평가에 한계",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 49,
+        "topic": "용접작업과 파킨슨증",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-018",
+        "exam": "23년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-007",
+    "name": "6가 크롬",
+    "category": "금속",
+    "exposure": "크롬 도금·스테인리스 용접",
+    "signature": "비중격 천공, 피부궤양, 폐암",
+    "marker": "요중 크롬",
+    "note": "총크롬은 화학종 특이적이지 않음",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 48,
+        "topic": "도금작업과 비중격 천공",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-025",
+        "exam": "20년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-008",
+    "name": "니켈 화합물",
+    "category": "금속",
+    "exposure": "니켈 정련·도금",
+    "signature": "접촉피부염, 일부 화합물의 비강암·폐암",
+    "marker": null,
+    "note": "형태별 발암성 차이",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-009",
+    "name": "베릴륨",
+    "category": "금속",
+    "exposure": "항공우주·전자부품",
+    "signature": "비건락성 육아종성 폐질환",
+    "marker": "BeLPT",
+    "note": "감작 평가 검사이며 노출량 지표 아님",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 49,
+        "topic": "항공우주산업 노출",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-011",
+        "exam": "21년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-010",
+    "name": "코발트",
+    "category": "금속",
+    "exposure": "초경합금 가공",
+    "signature": "직업성 천식, 경금속 폐질환",
+    "marker": null,
+    "note": "텅스텐 카바이드와 혼합 노출 가능",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-011",
+    "name": "탈륨",
+    "category": "금속",
+    "exposure": "특수 전자·광학 산업",
+    "signature": "통증성 말초신경병증, 탈모",
+    "marker": "요중 탈륨",
+    "note": "임상 중독 평가",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-012",
+    "name": "알루미늄",
+    "category": "금속",
+    "exposure": "제련·분말 취급",
+    "signature": "분진 관련 폐질환",
+    "marker": null,
+    "note": "투석 관련 뇌병증과 직업적 흡입 노출은 별개",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-013",
+    "name": "일산화탄소",
+    "category": "가스",
+    "exposure": "불완전 연소·밀폐 공간",
+    "signature": "두통, 의식저하, 조직 저산소증",
+    "marker": "혈중 COHb",
+    "note": "일반 맥박산소측정기로 배제 불가",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 54,
+        "topic": "석탄연소 스모그 및 갈탄 작업 의식소실",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-004",
+        "exam": "25년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-009",
+        "exam": "23년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-014",
+    "name": "황화수소",
+    "category": "가스",
+    "exposure": "분뇨·하수 처리",
+    "signature": "급성 의식소실, 세포호흡 저해",
+    "marker": null,
+    "note": "후각 피로 때문에 냄새로 안전 판단 불가",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "year": 2026,
+        "number": 73,
+        "status": "inferred_answer_from_user_image",
+        "exam": "2026년 7월 국시",
+        "session_corrected_from_user_summary": true
+      },
+      {
+        "source": "KMLE_summary",
+        "page": 55,
+        "topic": "저수조 작업 중 급성 의식소실",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-002",
+        "exam": "26년 7월 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-020",
+        "exam": "23년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-015",
+    "name": "시안화수소",
+    "category": "가스",
+    "exposure": "화재 연기·일부 산업공정",
+    "signature": "세포호흡 저해, 심한 젖산산증",
+    "marker": null,
+    "note": "젖산은 비특이적 효과 지표",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-016",
+    "name": "아르신",
+    "category": "가스",
+    "exposure": "비소 관련 제련 공정",
+    "signature": "급성 혈관내 용혈, 혈색소뇨, 신손상",
+    "marker": null,
+    "note": "혈액검사·용혈 지표는 효과 평가",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "ARSINE",
+      "MOEL_ARSINE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-017",
+    "name": "암모니아",
+    "category": "가스",
+    "exposure": "냉동설비·비료산업",
+    "signature": "강한 상기도·눈 자극, 부식",
+    "marker": null,
+    "note": "수용성 높은 자극성 가스",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-018",
+    "name": "염소",
+    "category": "가스",
+    "exposure": "소독·화학산업",
+    "signature": "기도 자극, 기관지경련, 폐손상",
+    "marker": null,
+    "note": "상기도와 하기도 모두 손상 가능",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-019",
+    "name": "이산화질소",
+    "category": "가스",
+    "exposure": "사일로·용접·연소",
+    "signature": "지연성 폐부종, 세기관지염",
+    "marker": null,
+    "note": "사일로 충전 관련 폐질환",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-020",
+    "name": "포스겐",
+    "category": "가스",
+    "exposure": "화학산업·일부 열분해 노출",
+    "signature": "잠복기 후 폐부종",
+    "marker": null,
+    "note": "지연성 호흡기 손상",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-021",
+    "name": "이산화황(아황산가스, SO₂)",
+    "category": "가스",
+    "exposure": "황 함유 연료 연소",
+    "signature": "기관지 수축, 천식 악화",
+    "marker": null,
+    "note": "대기오염 지표",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 54,
+        "topic": "석탄연소 스모그 및 갈탄 작업 의식소실",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-031",
+        "exam": "24년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-039",
+        "exam": "24년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-022",
+    "name": "오존",
+    "category": "가스",
+    "exposure": "광화학 스모그",
+    "signature": "여름철 호흡기 증상, 천식 악화",
+    "marker": null,
+    "note": "2차 대기오염물질",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "year": 2026,
+        "number": 76,
+        "status": "inferred_answer_from_user_image",
+        "exam": "2026년 7월 국시",
+        "session_corrected_from_user_summary": true
+      },
+      {
+        "source": "KMLE_summary",
+        "page": 60,
+        "topic": "라돈·오존·포름알데히드",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-028",
+        "exam": "26년 7월 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-032",
+        "exam": "21년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-033",
+        "exam": "19년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-036",
+        "exam": "17년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-023",
+    "name": "질소",
+    "category": "가스",
+    "exposure": "불활성 가스 취급 밀폐공간",
+    "signature": "산소 치환에 의한 단순 질식",
+    "marker": null,
+    "note": "특이적 전신 독성보다 산소결핍",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-024",
+    "name": "메탄",
+    "category": "가스",
+    "exposure": "하수·광산·가스 산업",
+    "signature": "산소 치환에 의한 단순 질식",
+    "marker": null,
+    "note": "가연성도 있음",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-025",
+    "name": "포스핀",
+    "category": "가스",
+    "exposure": "곡물 훈증 관련 직업 노출",
+    "signature": "심혈관 허탈, 호흡기 손상",
+    "marker": null,
+    "note": "특이적 일상 생체지표 없음",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-026",
+    "name": "메트헤모글로빈 형성물질",
+    "category": "가스",
+    "exposure": "아닐린·아질산염 등 노출",
+    "signature": "청색증, 산소포화도 괴리",
+    "marker": "혈중 MetHb",
+    "note": "단일 물질이 아닌 기전군",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-027",
+    "name": "벤젠",
+    "category": "용제",
+    "exposure": "석유화학·화학제품 제조",
+    "signature": "골수억제, 급성 골수성 백혈병",
+    "marker": "요중 SPMA",
+    "note": "요중 phenol은 고전 지표로 저농도 특이성 낮음; CBC는 효과 지표",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 52,
+        "topic": "벤젠과 AML",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-024",
+        "exam": "21년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-028",
+    "name": "톨루엔",
+    "category": "용제",
+    "exposure": "도료·접착제",
+    "signature": "중추신경 억제, 고노출 시 신세뇨관성 산증",
+    "marker": "요중 o-cresol",
+    "note": "요중 hippuric acid는 고전 지표이며 식이 영향; 혈중 톨루엔도 활용; TDI는 별개의 감작성 물질이다.",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-029",
+    "name": "크실렌",
+    "category": "용제",
+    "exposure": "도료·인쇄",
+    "signature": "중추신경 억제, 점막 자극",
+    "marker": "요중 methylhippuric acid",
+    "note": "이성질체별 대사산물",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-030",
+    "name": "노말헥산",
+    "category": "용제",
+    "exposure": "접착제·인조가죽 제조",
+    "signature": "원위부 대칭성 축삭성 말초신경병증",
+    "marker": "요중 2,5-hexanedione",
+    "note": "대사산물 분석법별 차이",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 52,
+        "topic": "전자부품 작업과 말초신경병증",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-010",
+        "exam": "21년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-031",
+    "name": "이황화탄소",
+    "category": "용제",
+    "exposure": "인조견·셀로판 제조",
+    "signature": "신경계 및 심혈관 독성",
+    "marker": "요중 TTCA",
+    "note": "국내 원진레이온 사례",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-032",
+    "name": "트리클로로에틸렌(TCE)",
+    "category": "용제",
+    "exposure": "금속 탈지·세척",
+    "signature": "간·신장 독성, 중증 과민반응",
+    "marker": "요중 trichloroacetic acid",
+    "note": "trichloroethanol도 지표; 다른 염소계 용제와 공유 가능",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 52,
+        "topic": "금속 세척과 SJS·간장애",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-008",
+        "exam": "22년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-033",
+    "name": "디메틸포름아미드(DMF)",
+    "category": "용제",
+    "exposure": "합성피혁·제화",
+    "signature": "간독성, 피부 흡수",
+    "marker": "요중 N-methylformamide",
+    "note": "알코올 불내성 가능",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 52,
+        "topic": "합성피혁 코팅과 간독성",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-019",
+        "exam": "23년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-034",
+    "name": "메탄올",
+    "category": "용제",
+    "exposure": "전자부품 가공·산업용 용제",
+    "signature": "대사성산증, 시각장애",
+    "marker": "혈중 메탄올",
+    "note": "포름산은 독성 대사산물; 급성 진단과 직업노출 모니터링 구별",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 53,
+        "topic": "휴대전화 부품 절삭과 시각장애·포름산",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-014",
+        "exam": "20년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE",
+      "MOEL_MEOH"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-035",
+    "name": "디클로로메탄",
+    "category": "용제",
+    "exposure": "페인트 제거·부품 세척",
+    "signature": "중추신경 억제, COHb 증가",
+    "marker": "혈중 COHb",
+    "note": "COHb는 비특이적이며 연소 노출과 감별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-036",
+    "name": "트리클로로메탄(클로로포름)",
+    "category": "용제",
+    "exposure": "산업용 세척제",
+    "signature": "독성간염, 신독성",
+    "marker": null,
+    "note": "클로로포름; TCE와 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE",
+      "MOEL_CHCL3"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-037",
+    "name": "스티렌",
+    "category": "용제",
+    "exposure": "유리섬유 강화 플라스틱",
+    "signature": "신경독성, 점막 자극",
+    "marker": "요중 mandelic acid + phenylglyoxylic acid",
+    "note": "에틸벤젠도 유사 대사산물 생성",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-038",
+    "name": "에틸벤젠",
+    "category": "용제",
+    "exposure": "도료·석유화학",
+    "signature": "점막 자극, 중추신경 영향",
+    "marker": "요중 mandelic acid",
+    "note": "스티렌과 지표 중복",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-039",
+    "name": "테트라클로로에틸렌(PCE)",
+    "category": "용제",
+    "exposure": "드라이클리닝",
+    "signature": "중추신경 억제",
+    "marker": null,
+    "note": "PCE; TCE와 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-040",
+    "name": "사염화탄소",
+    "category": "용제",
+    "exposure": "과거 세척·소화 관련 용제",
+    "signature": "중심소엽성 간괴사, 신손상",
+    "marker": null,
+    "note": "강한 간독성",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-041",
+    "name": "아세톤",
+    "category": "용제",
+    "exposure": "세척·도료",
+    "signature": "점막 자극, 중추신경 억제",
+    "marker": "요중 아세톤",
+    "note": "케톤증 등 내인성 영향",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-042",
+    "name": "메틸에틸케톤",
+    "category": "용제",
+    "exposure": "접착제·도료",
+    "signature": "점막 자극, 중추신경 억제",
+    "marker": null,
+    "note": "혼합 용제 노출 고려",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-043",
+    "name": "에틸렌글리콜",
+    "category": "용제",
+    "exposure": "부동액",
+    "signature": "대사성산증, 옥살산칼슘 결정, 신손상",
+    "marker": "혈중 에틸렌글리콜",
+    "note": "급성 중독 진단",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "HSE"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-044",
+    "name": "염화비닐",
+    "category": "산업물질",
+    "exposure": "PVC 제조",
+    "signature": "간 혈관육종, 말단골 용해",
+    "marker": null,
+    "note": "단량체와 완제품 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-045",
+    "name": "아크릴아미드",
+    "category": "산업물질",
+    "exposure": "고분자·그라우팅 관련 작업",
+    "signature": "말초신경병증",
+    "marker": null,
+    "note": "신경독성",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-021",
+        "exam": "22년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-046",
+    "name": "이소시아네이트",
+    "category": "산업물질",
+    "exposure": "폴리우레탄·자동차 도장",
+    "signature": "직업성 천식",
+    "marker": null,
+    "note": "TDI·MDI 등; 특이 IgE 음성으로 배제 불가",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-047",
+    "name": "포름알데히드",
+    "category": "산업물질",
+    "exposure": "병리실·수지 제조",
+    "signature": "점막 자극, 비인두암",
+    "marker": null,
+    "note": "공기 중 농도 평가와 임상검사 구별",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 60,
+        "topic": "라돈·오존·포름알데히드",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-029",
+        "exam": "26년 정규 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      },
+      {
+        "id": "EXTOX-040",
+        "exam": "21년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-048",
+    "name": "에틸렌옥사이드",
+    "category": "산업물질",
+    "exposure": "의료기기 멸균",
+    "signature": "자극, 신경독성, 발암성",
+    "marker": null,
+    "note": "멸균제",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-049",
+    "name": "2-브로모프로판",
+    "category": "산업물질",
+    "exposure": "전자부품 세척",
+    "signature": "생식기능 장애, 골수억제",
+    "marker": null,
+    "note": "국내 1990년대 직업병 사례",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-050",
+    "name": "불화수소(HF)",
+    "category": "산업물질",
+    "exposure": "반도체·화학산업",
+    "signature": "조직 손상, 저칼슘혈증",
+    "marker": null,
+    "note": "전해질은 효과 지표; 국소 손상보다 전신독성 유의",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-051",
+    "name": "수산화테트라메틸암모늄(TMAH)",
+    "category": "산업물질",
+    "exposure": "반도체 현상·세정 공정",
+    "signature": "피부 부식과 전신 신경근 독성",
+    "marker": null,
+    "note": "수산화테트라메틸암모늄",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-052",
+    "name": "메틸브로마이드",
+    "category": "산업물질",
+    "exposure": "검역 훈증 관련 노출",
+    "signature": "신경계 독성, 폐손상",
+    "marker": null,
+    "note": "브롬화메틸",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-053",
+    "name": "석면",
+    "category": "분진",
+    "exposure": "건축물 해체·단열재",
+    "signature": "흉막반, 석면폐증, 중피종",
+    "marker": null,
+    "note": "흡연은 폐암 위험 상승, 중피종과 별개",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-054",
+    "name": "결정형 유리규산",
+    "category": "분진",
+    "exposure": "석재 절단·광산",
+    "signature": "규폐증, 결핵 위험 증가",
+    "marker": null,
+    "note": "흉부 영상은 질환 평가",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-055",
+    "name": "석탄분진",
+    "category": "분진",
+    "exposure": "탄광",
+    "signature": "석탄근로자 진폐증",
+    "marker": null,
+    "note": "진행성 거대섬유화 가능",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-056",
+    "name": "면분진",
+    "category": "분진",
+    "exposure": "면방직",
+    "signature": "면폐증, 작업주 첫날 흉부 압박",
+    "marker": null,
+    "note": "Byssinosis",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-057",
+    "name": "유기분진",
+    "category": "분진",
+    "exposure": "곰팡이 핀 건초·조류 항원",
+    "signature": "과민성 폐렴",
+    "marker": null,
+    "note": "항원별 노출력 중요",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-058",
+    "name": "용접흄",
+    "category": "분진",
+    "exposure": "금속 용접",
+    "signature": "금속흄열 또는 금속별 만성 독성",
+    "marker": null,
+    "note": "아연 산화물은 금속흄열의 대표 원인",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-059",
+    "name": "라돈",
+    "category": "환경",
+    "exposure": "지하공간·토양 유래 실내 공기",
+    "signature": "폐암",
+    "marker": null,
+    "note": "실내 공기 라돈 농도 측정; 혈액검사 아님",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "year": 2026,
+        "number": 74,
+        "status": "inferred_answer_from_user_image",
+        "exam": "2026년 7월 국시",
+        "session_corrected_from_user_summary": true
+      },
+      {
+        "source": "KMLE_summary",
+        "page": 60,
+        "topic": "라돈·오존·포름알데히드",
+        "status": "reported_exam_topic_not_original_question"
+      },
+      {
+        "id": "EXTOX-027",
+        "exam": "26년 7월 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "KITECH"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-060",
+    "name": "미세먼지",
+    "category": "환경",
+    "exposure": "연소·2차 생성 입자",
+    "signature": "호흡기·심혈관 질환 악화",
+    "marker": null,
+    "note": "PM2.5와 PM10은 입경 분류",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-035",
+        "exam": "17년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-061",
+    "name": "다이옥신",
+    "category": "환경",
+    "exposure": "연소 부산물·오염 식품",
+    "signature": "염소여드름, 내분비·생식·면역 영향",
+    "marker": null,
+    "note": "지용성 잔류성 유기오염물질",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "WHO_DIOXIN"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-062",
+    "name": "폴리염화비페닐(PCB)",
+    "category": "환경",
+    "exposure": "과거 변압기 절연유·오염 식품",
+    "signature": "피부·내분비·발달 영향",
+    "marker": null,
+    "note": "일부는 다이옥신 유사 작용",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-063",
+    "name": "과불화·폴리불화알킬물질(PFAS)",
+    "category": "환경",
+    "exposure": "불소계 코팅·소방 관련 오염",
+    "signature": "일부 물질의 면역·지질·발달 영향",
+    "marker": "혈청 PFAS",
+    "note": "물질별 근거 차이; 임상 질병 확진 검사 아님",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-064",
+    "name": "비스페놀 A(BPA)",
+    "category": "환경",
+    "exposure": "폴리카보네이트·에폭시 수지",
+    "signature": "내분비 교란 우려",
+    "marker": "요중 BPA",
+    "note": "단일 검체는 장기 노출 평가 한계",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-017",
+        "exam": "24년 임종평 1차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-065",
+    "name": "프탈레이트",
+    "category": "환경",
+    "exposure": "가소제·생활용품",
+    "signature": "일부 물질의 생식·발달 독성",
+    "marker": "요중 프탈레이트 대사산물",
+    "note": "개별 화합물별 독성 차이",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-066",
+    "name": "폴리헥사메틸렌구아니딘(PHMG) 계열",
+    "category": "환경",
+    "exposure": "가습기 살균제 흡입 노출",
+    "signature": "폐손상·섬유화",
+    "marker": null,
+    "note": "PGH 등 다른 성분도 관련",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 35,
+        "topic": "2011 가습기 살균제 폐손상",
+        "status": "reported_exam_topic_not_original_question"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "KITECH"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-067",
+    "name": "다환방향족탄화수소(PAH)",
+    "category": "환경",
+    "exposure": "불완전 연소·산업 배출",
+    "signature": "일부 물질의 발암성",
+    "marker": "요중 1-hydroxypyrene",
+    "note": "혼합 노출 지표이며 특정 암 진단 아님",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-006",
+        "exam": "24년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-068",
+    "name": "담배특이 니트로사민(TSNA)",
+    "category": "환경",
+    "exposure": "담배 관련 오염·연초박 가공",
+    "signature": "NNK·NNN의 발암성",
+    "marker": null,
+    "note": "장점마을 역학조사 연계",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC",
+      "NIER_JANG",
+      "MFDS"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-069",
+    "name": "유기인계 살충제",
+    "category": "농약",
+    "exposure": "농약 취급",
+    "signature": "콜린성 증후군",
+    "marker": "적혈구 AChE 활성",
+    "note": "혈장 BChE도 사용; 노출 전 기저치 고려",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "source": "KMLE_summary",
+        "page": 56,
+        "topic": "유기인계 농약",
+        "status": "reported_exam_topic_not_original_question"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-070",
+    "name": "카바메이트 살충제",
+    "category": "농약",
+    "exposure": "농약 취급",
+    "signature": "가역적 콜린에스터레이스 억제",
+    "marker": null,
+    "note": "유기인계와 증상 중복",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-071",
+    "name": "피레스로이드",
+    "category": "농약",
+    "exposure": "살충제 취급",
+    "signature": "피부 감각이상, 신경계 증상",
+    "marker": null,
+    "note": "나트륨통로 작용",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-072",
+    "name": "파라콰트",
+    "category": "농약",
+    "exposure": "과거 제초제 노출",
+    "signature": "폐손상 및 폐섬유화",
+    "marker": null,
+    "note": "급성 중독 평가; 국내 사용 금지 역사",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-073",
+    "name": "디클로로디페닐트리클로로에탄(DDT)",
+    "category": "농약",
+    "exposure": "잔류성 유기염소계 농약",
+    "signature": "생물농축, 내분비 영향",
+    "marker": null,
+    "note": "잔류성 오염물질",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-005",
+        "exam": "25년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO",
+      "CDC"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-074",
+    "name": "감압병",
+    "category": "물리",
+    "exposure": "잠수 후 감압",
+    "signature": "관절통, 신경학적 증상",
+    "marker": null,
+    "note": "불활성 기체 기포; 동맥가스색전증과 감별",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "year": 2026,
+        "number": 75,
+        "status": "inferred_answer_from_user_image",
+        "exam": "2026년 7월 국시",
+        "session_corrected_from_user_summary": true
+      }
+    ],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-075",
+    "name": "소음",
+    "category": "물리",
+    "exposure": "장기간 소음 작업",
+    "signature": "감각신경성 난청, 4 kHz 부근 notch",
+    "marker": "순음청력검사",
+    "note": "질환 평가이며 노출량은 소음 측정",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-076",
+    "name": "진동",
+    "category": "물리",
+    "exposure": "진동 공구",
+    "signature": "수완진동증후군, 백지증",
+    "marker": null,
+    "note": "혈관·신경·근골격계 영향",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-077",
+    "name": "열환경",
+    "category": "물리",
+    "exposure": "고온 작업",
+    "signature": "열탈진·열사병",
+    "marker": null,
+    "note": "열사병은 중추신경 이상 동반 가능",
+    "importance": 1,
+    "exam_evidence": [],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-078",
+    "name": "메틸이소시아네이트",
+    "category": "산업화학물질",
+    "exposure": "카바릴 농약 제조",
+    "signature": "급성 자극성 폐손상, 폐부종, 눈 자극",
+    "marker": "노출력 및 호흡기 평가",
+    "note": "보팔 사고의 원인; 시안화물과 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-079",
+    "name": "페놀",
+    "category": "산업화학물질",
+    "exposure": "페놀수지 제조, 산업폐수",
+    "signature": "부식성 피부손상, 전신독성",
+    "marker": "노출력 및 환경수질 검사",
+    "note": "낙동강 오염 사건과 연결",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-080",
+    "name": "아닐린",
+    "category": "산업화학물질",
+    "exposure": "염료 및 고무 화학제품 제조",
+    "signature": "메트헤모글로빈혈증, 청색증",
+    "marker": "co-oximetry MetHb",
+    "note": "산소투여에도 지속되는 청색증",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-081",
+    "name": "벤지딘",
+    "category": "산업화학물질",
+    "exposure": "과거 아조염료 제조",
+    "signature": "방광암",
+    "marker": "직업력, 혈뇨 평가",
+    "note": "방향족 아민",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-082",
+    "name": "2-나프틸아민",
+    "category": "산업화학물질",
+    "exposure": "과거 염료·고무 산업",
+    "signature": "방광암",
+    "marker": "직업력, 혈뇨 평가",
+    "note": "벤지딘과 동일 암종이므로 동시 선지 주의",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-083",
+    "name": "목재분진",
+    "category": "분진",
+    "exposure": "가구·목공 작업, 특히 경목 가공",
+    "signature": "비부비동 선암",
+    "marker": "비내시경 및 조직검사",
+    "note": "직업성 암",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-084",
+    "name": "디메틸아세트아미드(DMAc)",
+    "category": "유기용제",
+    "exposure": "합성섬유·수지 제조",
+    "signature": "간독성",
+    "marker": "요중 N-메틸아세트아미드",
+    "note": "DMF와 구별, 국내 기준 추가 확인",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-085",
+    "name": "니트로글리세린",
+    "category": "산업화학물질",
+    "exposure": "폭약 제조 관련 직업적 노출",
+    "signature": "두통, 혈관확장, 노출 중단 후 협심증",
+    "marker": "직업력 및 심장 평가",
+    "note": "휴일 흉통은 고전적 사례",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-086",
+    "name": "질산염",
+    "category": "환경오염물질",
+    "exposure": "농업지역 오염 지하수로 조제한 분유",
+    "signature": "영아 메트헤모글로빈혈증",
+    "marker": "혈중 MetHb 및 음용수 질산염",
+    "note": "질산염은 아질산염으로 환원되어 작용",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-087",
+    "name": "불소",
+    "category": "환경오염물질",
+    "exposure": "고농도 불소 함유 지하수 장기 섭취",
+    "signature": "반상치, 골불소증",
+    "marker": "음용수 불소, 임상·영상 평가",
+    "note": "불산의 급성 부식과 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-088",
+    "name": "마이크로시스틴",
+    "category": "환경오염물질",
+    "exposure": "남세균 대발생 오염수",
+    "signature": "간독성",
+    "marker": "환경수 독소 검사",
+    "note": "녹조 관련, 사람 생체검사 일상적이지 않음",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-089",
+    "name": "헥사클로로벤젠",
+    "category": "농약",
+    "exposure": "살균제 처리 종자 곡물 섭취",
+    "signature": "포르피린증, 광과민 피부병변",
+    "marker": "요중 포르피린",
+    "note": "1950년대 튀르키예 사건",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-090",
+    "name": "디에틸스틸베스트롤",
+    "category": "내분비계 교란물질",
+    "exposure": "임신 중 과거 합성 에스트로겐 투여",
+    "signature": "태내 노출 여성의 질·자궁경부 투명세포선암",
+    "marker": "태내 노출력, 조직검사",
+    "note": "환경호르몬 비교",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-091",
+    "name": "올리고(2-(2-에톡시)에톡시에틸) 구아니딘염(PGH)",
+    "category": "환경오염물질",
+    "exposure": "가습기 살균제 에어로졸 흡입",
+    "signature": "가습기 살균제 관련 폐손상",
+    "marker": "제품 사용력, 영상",
+    "note": "PHMG와 임상만으로 구별 불가",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-092",
+    "name": "클로로메틸이소티아졸리논·메틸이소티아졸리논(CMIT/MIT)",
+    "category": "환경오염물질",
+    "exposure": "보존제 및 일부 가습기 살균제 노출",
+    "signature": "접촉피부염, 가습기 살균제 관련 호흡기 손상",
+    "marker": "제품 성분 확인, 피부염의 경우 첩포검사",
+    "note": "PHMG와 증상만으로 구별 금지",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-093",
+    "name": "글리포세이트",
+    "category": "농약",
+    "exposure": "제초제 제품 노출",
+    "signature": "위장관 자극, 중증에서는 순환·신장 장애",
+    "marker": "노출력 및 장기기능 검사",
+    "note": "제형의 계면활성제 영향 고려",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-094",
+    "name": "글루포시네이트",
+    "category": "농약",
+    "exposure": "제초제 제품 노출",
+    "signature": "지연성 의식저하·경련",
+    "marker": "노출력 및 신경계 평가",
+    "note": "글리포세이트와 구별",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-095",
+    "name": "유리섬유",
+    "category": "분진",
+    "exposure": "단열재 제조 및 취급",
+    "signature": "피부·눈·상기도 기계적 자극",
+    "marker": "직업력 및 작업환경 평가",
+    "note": "석면과 동일한 발암 위험으로 간주하지 않음",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-096",
+    "name": "원유·석유 혼합물",
+    "category": "환경오염물질",
+    "exposure": "해양 원유 유출 방제작업",
+    "signature": "피부·눈·호흡기 자극, 두통",
+    "marker": "노출력 및 작업환경 평가",
+    "note": "단일 화학물질이 아님",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-097",
+    "name": "산업폐기물 혼합물",
+    "category": "환경오염물질",
+    "exposure": "폐기물 매립지 침출수",
+    "signature": "다양한 잠재적 건강영향",
+    "marker": "환경 매체별 분석",
+    "note": "러브캐널을 단일 독성물질로 단정하지 않음",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-098",
+    "name": "방사성 요오드-131",
+    "category": "물리적 유해인자",
+    "exposure": "원전 사고 후 오염 식품 섭취",
+    "signature": "갑상샘 피폭, 소아 갑상샘암 위험",
+    "marker": "갑상샘 방사능 측정",
+    "note": "체르노빌 연계",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-099",
+    "name": "세슘-137",
+    "category": "물리적 유해인자",
+    "exposure": "방사선원 및 원전 사고 오염",
+    "signature": "외부·내부 피폭",
+    "marker": "전신계측 등 방사선 평가",
+    "note": "고이아니아 사건",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-100",
+    "name": "톨루엔 디이소시아네이트(TDI)",
+    "category": "산업화학물질",
+    "exposure": "폴리우레탄 발포·도장",
+    "signature": "감작성 직업성 천식",
+    "marker": "작업 관련 연속 최대호기유속",
+    "note": "톨루엔과 별개 물질",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-101",
+    "name": "유기염소계 살충제",
+    "category": "농약",
+    "exposure": "과거 잔류성 살충제 노출",
+    "signature": "신경계 흥분, 물질별 잔류·내분비 영향",
+    "marker": "물질별 혈중 분석",
+    "note": "DDT 등 포함",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-102",
+    "name": "폴리염화디벤조푸란(PCDF)",
+    "category": "환경오염물질",
+    "exposure": "PCB 혼합물 열분해 부산물, 오염 식용유",
+    "signature": "염소여드름, 색소침착",
+    "marker": "혈중 동족체 분석",
+    "note": "유쇼·유청에서는 PCB와 동시 노출",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH",
+      "WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-103",
+    "name": "이산화탄소",
+    "category": "실내공기",
+    "exposure": "인체 호흡·연료 연소",
+    "signature": "환기 부족 지표",
+    "marker": "",
+    "note": "고농도에서는 자체 독성도 존재",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-038",
+        "exam": "24년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-104",
+    "name": "산성비",
+    "category": "환경오염",
+    "exposure": "황산화물·질소산화물",
+    "signature": "산림·수생태계·건축물 손상",
+    "marker": "",
+    "note": "오염 현상이며 단일 물질 아님",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-037",
+        "exam": "25년 임종평 2차",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-105",
+    "name": "질소산화물",
+    "category": "대기오염",
+    "exposure": "자동차 엔진 고온 연소",
+    "signature": "호흡기 자극·오존 전구물질",
+    "marker": "",
+    "note": "NO2와 NOx 구별",
+    "importance": 3,
+    "exam_evidence": [
+      {
+        "id": "EXTOX-030",
+        "exam": "25년 국시",
+        "status": "user_summary_not_official_key",
+        "match": "direct_topic"
+      }
+    ],
+    "reference_candidates": [],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-106",
+    "name": "산화아연 흄",
+    "category": "분진",
+    "exposure": "아연도금강 용접",
+    "signature": "금속흄열",
+    "marker": "직업력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "LUNG_REVIEW"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-107",
+    "name": "산화철 분진",
+    "category": "분진",
+    "exposure": "철강 용접·연마",
+    "signature": "용접공폐증",
+    "marker": "흉부영상",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "LUNG_REVIEW"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-108",
+    "name": "폴리테트라플루오로에틸렌(PTFE)",
+    "category": "산업물질",
+    "exposure": "불소수지 고온 가공",
+    "signature": "고분자흄열",
+    "marker": "직업력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "LUNG_REVIEW"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-109",
+    "name": "디젤 배기가스",
+    "category": "대기오염",
+    "exposure": "지하 광산·차량 정비",
+    "signature": "폐암",
+    "marker": "직업력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "OCC_CANCER"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-110",
+    "name": "가죽분진",
+    "category": "분진",
+    "exposure": "제화·가죽 연마",
+    "signature": "비부비동암",
+    "marker": "직업력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "OCC_CANCER"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-111",
+    "name": "트리할로메탄(THM)",
+    "category": "수질오염",
+    "exposure": "유기물 함유 원수 염소 소독",
+    "signature": "소독 부산물",
+    "marker": "수질 분석",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "WATER_WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-112",
+    "name": "생물화학적 산소요구량(BOD)",
+    "category": "수질지표",
+    "exposure": "유기물 오염 하천",
+    "signature": "미생물 분해 산소 요구",
+    "marker": "수질 분석",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "WATER_WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-113",
+    "name": "화학적 산소요구량(COD)",
+    "category": "수질지표",
+    "exposure": "산화 가능한 오염물질",
+    "signature": "화학적 산화 산소 상당량",
+    "marker": "수질 분석",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "WATER_WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-114",
+    "name": "용존산소(DO)",
+    "category": "수질지표",
+    "exposure": "하천·호수",
+    "signature": "수중 산소량",
+    "marker": "수질 분석",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "WATER_WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-115",
+    "name": "질소·인 영양염",
+    "category": "수질오염",
+    "exposure": "농경지 유출수·하수",
+    "signature": "부영양화",
+    "marker": "총질소·총인",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "CYANO_WHO"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-116",
+    "name": "전리방사선",
+    "category": "물리",
+    "exposure": "방사선 작업",
+    "signature": "조직반응·발암",
+    "marker": "개인선량계",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-117",
+    "name": "자외선",
+    "category": "물리",
+    "exposure": "옥외작업·용접",
+    "signature": "광각막염·피부암",
+    "marker": "노출력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "OCC_CANCER"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-118",
+    "name": "적외선",
+    "category": "물리",
+    "exposure": "용광로·유리 제조",
+    "signature": "열성 안구손상",
+    "marker": "노출력",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "NIOSH"
+    ],
+    "verification": "draft_requires_item_level_review"
+  },
+  {
+    "id": "TOX-119",
+    "name": "복합 산업오염",
+    "category": "환경",
+    "exposure": "산업단지 주변 거주",
+    "signature": "복합 노출",
+    "marker": "환경·역학 조사",
+    "note": "",
+    "importance": 2,
+    "exam_evidence": [],
+    "reference_candidates": [
+      "ONSAN"
+    ],
+    "verification": "draft_requires_item_level_review"
+  }
+]

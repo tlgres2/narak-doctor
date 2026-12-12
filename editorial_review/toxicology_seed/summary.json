@@ -1,0 +1,18 @@
+{
+  "profiles": 119,
+  "questions": 228,
+  "archive": 40,
+  "incidents": 22,
+  "importance_questions": {
+    "3": 85,
+    "2": 130,
+    "1": 13
+  },
+  "importance_profiles": {
+    "3": 30,
+    "2": 75,
+    "1": 14
+  },
+  "new_questions": 45,
+  "comparison_notes": 6
+}

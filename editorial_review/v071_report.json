@@ -1,0 +1,495 @@
+{
+  "before": {
+    "1": 206,
+    "2": 424,
+    "3": 90
+  },
+  "after": {
+    "2": 381,
+    "1": 206,
+    "3": 133
+  },
+  "promotions": [
+    {
+      "id": "HIV-013",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-01",
+        "topic": "HIV 사체 검안 신고처",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "REG-015",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-14",
+        "topic": "기관 밖 건강검진 신고기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "REG-017",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-14",
+        "topic": "기관 밖 건강검진 신고기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-044",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-16",
+        "topic": "제3급 감염병 신고처 및 기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-112",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-16",
+        "topic": "제3급 감염병 신고처 및 기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-113",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-16",
+        "topic": "제3급 감염병 신고처 및 기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-040",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-17",
+        "topic": "직접 투약 시 품명·수량 기록",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-065",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-17",
+        "topic": "직접 투약 시 품명·수량 기록",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-146",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2024-17",
+        "topic": "직접 투약 시 품명·수량 기록",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-038",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-01",
+        "topic": "즉시 신고 대상 제1급감염병",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-103",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-01",
+        "topic": "즉시 신고 대상 제1급감염병",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-104",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-01",
+        "topic": "즉시 신고 대상 제1급감염병",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-105",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-01",
+        "topic": "즉시 신고 대상 제1급감염병",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-006",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-04",
+        "topic": "방사선 종사자 피폭관리 제재",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-007",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-04",
+        "topic": "방사선 종사자 피폭관리 제재",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-068",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-04",
+        "topic": "방사선 종사자 피폭관리 제재",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-014",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-04",
+        "topic": "방사선 종사자 피폭관리 제재",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "EOL-013",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-07",
+        "topic": "연명의료계획서 보존기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "EOL-014",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-07",
+        "topic": "연명의료계획서 보존기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "EOL-015",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-07",
+        "topic": "연명의료계획서 보존기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-072",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-08",
+        "topic": "감염관리실 전담인력",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "HIV-014",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-09",
+        "topic": "HIV 진단 신고기한",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-116",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-16",
+        "topic": "마약류 취급보고 수신자",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-074",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2025-19",
+        "topic": "종합병원 필수 진료과목",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-153",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-05",
+        "topic": "최종 진료 후 48시간 이내 사망 진단서",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-047",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-12",
+        "topic": "사고마약류 보고 대상 파손",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-060",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-12",
+        "topic": "사고마약류 보고 대상 파손",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-117",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-12",
+        "topic": "사고마약류 보고 대상 파손",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-019",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-15",
+        "topic": "마약류 처방전 발급자",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "NAR-029",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-15",
+        "topic": "마약류 처방전 발급자",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "BLD-013",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-17",
+        "topic": "말라리아 치료 후 헌혈 제한기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "BLD-014",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-17",
+        "topic": "말라리아 치료 후 헌혈 제한기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "BLD-019",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-17",
+        "topic": "말라리아 치료 후 헌혈 제한기간",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-041",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-18",
+        "topic": "제2급 감염병 신고처",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-108",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-18",
+        "topic": "제2급 감염병 신고처",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "INF-109",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "recent_rule_family",
+        "exam_id": "2026-18",
+        "topic": "제2급 감염병 신고처",
+        "note": "동일 의무 또는 법정 목록·제도 내 실질 변형; 직접 출제 별표와 구별"
+      }
+    },
+    {
+      "id": "MED-149",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 6,
+        "topic": "품위손상 및 과잉진료 등 법정 열거",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "MED-150",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 6,
+        "topic": "품위손상 및 과잉진료 등 법정 열거",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "MED-151",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 6,
+        "topic": "품위손상 및 과잉진료 등 법정 열거",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "MED-099",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 10,
+        "topic": "의료기관 개설 및 변경 신고·허가",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "MED-021",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 12,
+        "topic": "의료기관 명칭·진료과목 표시",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "MED-077",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 14,
+        "topic": "금지 의료광고에 대한 의료업 정지",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    },
+    {
+      "id": "QUA-026",
+      "old": 2,
+      "new": 3,
+      "basis": {
+        "type": "historical_rule_family",
+        "page": 18,
+        "topic": "검역 격리 및 감시",
+        "note": "족 표시 규정군의 변형; 편집 판단"
+      }
+    }
+  ],
+  "active_annotations": 15,
+  "active_facts": 76,
+  "pending_annotations": 41,
+  "notes": [
+    "기출 별표 직접 매핑 유지. 중요도 3 확대는 규정군의 변형까지 포함하는 편집 판단.",
+    "신규 주석은 확인된 조문 수준이며 2027-01-08 시행본 전수 검증 및 원문 정답표 확인 미완료.",
+    "기존 4개 주석은 전 버전 상태 유지. 기존 문제 정답 미변경."
+  ]
+}

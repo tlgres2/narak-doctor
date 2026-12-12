@@ -1,0 +1,1914 @@
+{
+  "version": "0.8.4",
+  "target_date": "2027-01-08",
+  "checked_on": "2026-12-12",
+  "added_counts": {
+    "durations": 48,
+    "authorities": 38
+  },
+  "totals": {
+    "durations": 129,
+    "authorities": 108
+  },
+  "annotations_added": 6,
+  "facts_added": 109,
+  "new_question_ids": [
+    "TIME-084-PLAN-BASIC-T",
+    "AUTH-084-PLAN-BASIC-A",
+    "AUTH-084-PLAN-BASIC-C",
+    "AUTH-084-PLAN-BASIC-FINAL",
+    "TIME-084-PLAN-EMR-T",
+    "AUTH-084-PLAN-EMR-A",
+    "AUTH-084-PLAN-EMR-C",
+    "TIME-084-PLAN-EMR-Y-T",
+    "AUTH-084-PLAN-EMR-Y-A",
+    "TIME-084-PLAN-EMR-REG-T",
+    "AUTH-084-PLAN-EMR-REG-A",
+    "AUTH-084-PLAN-EMR-EVAL",
+    "TIME-084-PLAN-INF-T",
+    "AUTH-084-PLAN-INF-A",
+    "TIME-084-PLAN-QUA-T",
+    "AUTH-084-PLAN-QUA-A",
+    "AUTH-084-PLAN-QUA-C",
+    "TIME-084-PLAN-QUA-Y-T",
+    "AUTH-084-PLAN-QUA-Y-A",
+    "TIME-084-PLAN-NHI-T",
+    "AUTH-084-PLAN-NHI-A",
+    "AUTH-084-PLAN-NHI-C",
+    "TIME-084-PLAN-NHI-Y-T",
+    "AUTH-084-PLAN-NHI-Y-A",
+    "TIME-084-PLAN-NHI-EVAL",
+    "TIME-084-PLAN-EOL-T",
+    "AUTH-084-PLAN-EOL-A",
+    "AUTH-084-PLAN-EOL-C",
+    "TIME-084-PLAN-BLD-T",
+    "AUTH-084-PLAN-BLD-A",
+    "AUTH-084-PLAN-BLD-C",
+    "TIME-084-SUR-BASIC-T",
+    "AUTH-084-SUR-BASIC-A",
+    "TIME-084-SUR-BASIC-PUB",
+    "TIME-084-SUR-REG-T",
+    "AUTH-084-SUR-REG-A",
+    "AUTH-084-SUR-REG-RESULT",
+    "TIME-084-SUR-NUT-T",
+    "AUTH-084-SUR-NUT-A",
+    "TIME-084-UPPER-T",
+    "AUTH-084-UPPER-A",
+    "TIME-084-SPECIAL-T",
+    "AUTH-084-SPECIAL-A",
+    "TIME-084-SPECIAL-PREV",
+    "TIME-084-ACCREDIT-T",
+    "TIME-084-ACCREDIT-COND-T",
+    "AUTH-084-NAR-IMPORT",
+    "AUTH-084-NAR-MFG",
+    "AUTH-084-NAR-RAW",
+    "AUTH-084-NAR-WHOLE",
+    "AUTH-084-NAR-RESEARCH",
+    "AUTH-084-NAR-HEMP",
+    "AUTH-084-NAR-MGR",
+    "AUTH-084-NAR-RESEARCH-DELEG",
+    "AUTH-084-NAR-RAW-DELEG",
+    "AUTH-084-NAR-EVAL-DELEG",
+    "TIME-084-BLD-BRUC",
+    "TIME-084-BLD-SYPH",
+    "TIME-084-BLD-HBV",
+    "TIME-084-BLD-ACUTE",
+    "TIME-084-BLD-ASA",
+    "TIME-084-BLD-TICLO",
+    "TIME-084-BLD-ISO",
+    "TIME-084-BLD-FINA",
+    "TIME-084-BLD-DUTA",
+    "TIME-084-BLD-HBI",
+    "TIME-084-BLD-ACI",
+    "TIME-084-BLD-VAX-INJ-TYPH",
+    "TIME-084-BLD-VAX-ORAL-TYPH",
+    "TIME-084-BLD-VAX-INJ-POLIO",
+    "TIME-084-BLD-VAX-ORAL-POLIO",
+    "TIME-084-BLD-VAX-MEASLES",
+    "TIME-084-BLD-VAX-RUBELLA",
+    "TIME-084-BLD-VAX-BCG",
+    "TIME-084-BLD-VAX-VAR",
+    "TIME-084-BLD-VAX-FLU",
+    "TIME-084-BLD-PREG",
+    "TIME-084-BLD-TRANSF",
+    "TIME-084-BLD-WHOLE",
+    "TIME-084-BLD-PLASMA",
+    "TIME-084-BLD-PLT1",
+    "TIME-084-BLD-PLT2",
+    "TIME-084-BLD-RBC2",
+    "AUTH-084-BLD-REGISTER",
+    "AUTH-084-INF-APPOINT",
+    "AUTH-084-INF-REPORT"
+  ],
+  "new_annotations": [
+    {
+      "id": "ANN-084-PLANS",
+      "title": "법정 기본계획·연도별 시행계획 비교",
+      "question_ids": [],
+      "mini_question_ids": [
+        "TIME-PLAN-REG",
+        "TIME-PLAN-REG-Y",
+        "TIME-PLAN-HP",
+        "AUTH-PLAN-HP",
+        "TIME-084-PLAN-BASIC-T",
+        "AUTH-084-PLAN-BASIC-A",
+        "AUTH-084-PLAN-BASIC-C",
+        "AUTH-084-PLAN-BASIC-FINAL",
+        "TIME-084-PLAN-EMR-T",
+        "AUTH-084-PLAN-EMR-A",
+        "AUTH-084-PLAN-EMR-C",
+        "TIME-084-PLAN-EMR-Y-T",
+        "AUTH-084-PLAN-EMR-Y-A",
+        "TIME-084-PLAN-EMR-REG-T",
+        "AUTH-084-PLAN-EMR-REG-A",
+        "AUTH-084-PLAN-EMR-EVAL",
+        "TIME-084-PLAN-INF-T",
+        "AUTH-084-PLAN-INF-A",
+        "TIME-084-PLAN-QUA-T",
+        "AUTH-084-PLAN-QUA-A",
+        "AUTH-084-PLAN-QUA-C",
+        "TIME-084-PLAN-QUA-Y-T",
+        "AUTH-084-PLAN-QUA-Y-A",
+        "TIME-084-PLAN-NHI-T",
+        "AUTH-084-PLAN-NHI-A",
+        "AUTH-084-PLAN-NHI-C",
+        "TIME-084-PLAN-NHI-Y-T",
+        "AUTH-084-PLAN-NHI-Y-A",
+        "TIME-084-PLAN-NHI-EVAL",
+        "TIME-084-PLAN-EOL-T",
+        "AUTH-084-PLAN-EOL-A",
+        "AUTH-084-PLAN-EOL-C",
+        "TIME-084-PLAN-BLD-T",
+        "AUTH-084-PLAN-BLD-A",
+        "AUTH-084-PLAN-BLD-C"
+      ],
+      "source": {
+        "law": "보건의료기본법",
+        "legal_reference": "보건의료기본법 제15조",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+        "effective_date": "",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [
+        {
+          "law": "응급의료법",
+          "legal_reference": "응급의료법 제13조의2",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "effective_date": "2026-06-24",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "응급의료법",
+          "legal_reference": "응급의료법 제13조의3",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0013&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-06-24",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "감염병예방법",
+          "legal_reference": "감염병예방법 제7조",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0007&lsiSeq=280445&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-06-24",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "검역법",
+          "legal_reference": "검역법 제4조의2",
+          "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "국민건강보험법",
+          "legal_reference": "국민건강보험법 제3조의2",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "effective_date": "2026-11-27",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "연명의료결정법",
+          "legal_reference": "연명의료결정법 제7조",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21119&ancYd=20251111&efYd=20261112&lsiSeq=279765",
+          "effective_date": "2026-11-12",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "혈액관리법",
+          "legal_reference": "혈액관리법 제4조의5",
+          "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000300000&languageType=KO&lsNm=%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95&paras=1",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "지역보건법",
+          "legal_reference": "지역보건법 제7조",
+          "url": "https://www.law.go.kr/법령/지역보건법/제7조",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "국민건강증진법",
+          "legal_reference": "국민건강증진법 제4조",
+          "url": "https://www.law.go.kr/법령/국민건강증진법/제4조",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-PLANS-PLAN-BASIC-T",
+          "subject": "보건의료발전계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "관계 중앙행정기관장과 협의, 보건의료정책심의위원회 심의 후 국무회의 심의를 거쳐 확정.",
+          "reference": "보건의료기본법 제15조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BASIC-A",
+          "subject": "보건의료발전계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "관계 중앙행정기관장과 협의, 보건의료정책심의위원회 심의 후 국무회의 심의를 거쳐 확정.",
+          "reference": "보건의료기본법 제15조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BASIC-C",
+          "subject": "보건의료발전계획",
+          "predicate": "심의기관",
+          "object": "보건의료정책심의위원회",
+          "conditions": "관계 중앙행정기관장과 협의, 보건의료정책심의위원회 심의 후 국무회의 심의를 거쳐 확정.",
+          "reference": "보건의료기본법 제15조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BASIC-FINAL",
+          "subject": "보건의료발전계획",
+          "predicate": "최종 확정 전 심의",
+          "object": "국무회의",
+          "conditions": "제15조 제3항",
+          "reference": "보건의료기본법 제15조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-T",
+          "subject": "응급의료기본계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "중앙응급의료위원회 심의.",
+          "reference": "응급의료법 제13조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-A",
+          "subject": "응급의료기본계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "중앙응급의료위원회 심의.",
+          "reference": "응급의료법 제13조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-C",
+          "subject": "응급의료기본계획",
+          "predicate": "심의기관",
+          "object": "중앙응급의료위원회",
+          "conditions": "중앙응급의료위원회 심의.",
+          "reference": "응급의료법 제13조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-Y-T",
+          "subject": "응급의료기본계획에 따른 국가 연차별 시행계획",
+          "predicate": "수립 주기",
+          "object": "1년",
+          "conditions": "지역응급의료시행계획과 구별.",
+          "reference": "응급의료법 제13조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-Y-A",
+          "subject": "응급의료기본계획에 따른 국가 연차별 시행계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "지역응급의료시행계획과 구별.",
+          "reference": "응급의료법 제13조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-REG-T",
+          "subject": "지역응급의료시행계획",
+          "predicate": "수립 주기",
+          "object": "1년",
+          "conditions": "응급의료기본계획에 따른 지역 계획.",
+          "reference": "응급의료법 제13조의3",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0013&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-REG-A",
+          "subject": "지역응급의료시행계획",
+          "predicate": "수립 주체",
+          "object": "시·도지사",
+          "conditions": "응급의료기본계획에 따른 지역 계획.",
+          "reference": "응급의료법 제13조의3",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0013&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EMR-EVAL",
+          "subject": "지역응급의료시행계획",
+          "predicate": "시행결과 평가 주체",
+          "object": "보건복지부장관",
+          "conditions": "평가 결과에 따라 시·도지사에게 계획·사업 변경 또는 시정 요구 가능",
+          "reference": "응급의료법 제13조의3",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0013&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-INF-T",
+          "subject": "감염병 예방 및 관리 기본계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "보건복지부장관과 협의하여 수립·시행.",
+          "reference": "감염병예방법 제7조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0007&lsiSeq=280445&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-INF-A",
+          "subject": "감염병 예방 및 관리 기본계획",
+          "predicate": "수립 주체",
+          "object": "질병관리청장",
+          "conditions": "보건복지부장관과 협의하여 수립·시행.",
+          "reference": "감염병예방법 제7조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0007&lsiSeq=280445&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-QUA-T",
+          "subject": "검역관리 기본계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "검역 전문위원회의 심의를 거쳐 수립·시행.",
+          "reference": "검역법 제4조의2",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-QUA-A",
+          "subject": "검역관리 기본계획",
+          "predicate": "수립 주체",
+          "object": "질병관리청장",
+          "conditions": "검역 전문위원회의 심의를 거쳐 수립·시행.",
+          "reference": "검역법 제4조의2",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-QUA-C",
+          "subject": "검역관리 기본계획",
+          "predicate": "심의기관",
+          "object": "검역 전문위원회",
+          "conditions": "검역 전문위원회의 심의를 거쳐 수립·시행.",
+          "reference": "검역법 제4조의2",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-QUA-Y-T",
+          "subject": "검역관리 기본계획에 따른 소관별 연도별 시행계획",
+          "predicate": "수립 주기",
+          "object": "1년",
+          "conditions": "질병관리청장의 기본계획에 따라 검역소장이 수립·시행.",
+          "reference": "검역법 제4조의2",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-QUA-Y-A",
+          "subject": "검역관리 기본계획에 따른 소관별 연도별 시행계획",
+          "predicate": "수립 주체",
+          "object": "검역소장",
+          "conditions": "질병관리청장의 기본계획에 따라 검역소장이 수립·시행.",
+          "reference": "검역법 제4조의2",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-T",
+          "subject": "국민건강보험종합계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "건강보험정책심의위원회 심의(변경 시에도 동일).",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-A",
+          "subject": "국민건강보험종합계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "건강보험정책심의위원회 심의(변경 시에도 동일).",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-C",
+          "subject": "국민건강보험종합계획",
+          "predicate": "심의기관",
+          "object": "건강보험정책심의위원회",
+          "conditions": "건강보험정책심의위원회 심의(변경 시에도 동일).",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-Y-T",
+          "subject": "국민건강보험 연도별 시행계획",
+          "predicate": "수립 주기",
+          "object": "1년",
+          "conditions": "건강보험정책심의위원회 심의를 거쳐 수립·시행.",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-Y-A",
+          "subject": "국민건강보험 연도별 시행계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "건강보험정책심의위원회 심의를 거쳐 수립·시행.",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-NHI-EVAL",
+          "subject": "건강보험 연도별 시행계획 추진실적",
+          "predicate": "평가 주기",
+          "object": "1년",
+          "conditions": "제3조의2 제4항",
+          "reference": "국민건강보험법 제3조의2",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EOL-T",
+          "subject": "호스피스·연명의료 및 연명의료중단등결정 종합계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "관계 중앙행정기관장과 협의, 국가호스피스연명의료위원회 심의.",
+          "reference": "연명의료결정법 제7조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21119&ancYd=20251111&efYd=20261112&lsiSeq=279765",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EOL-A",
+          "subject": "호스피스·연명의료 및 연명의료중단등결정 종합계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "관계 중앙행정기관장과 협의, 국가호스피스연명의료위원회 심의.",
+          "reference": "연명의료결정법 제7조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21119&ancYd=20251111&efYd=20261112&lsiSeq=279765",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-EOL-C",
+          "subject": "호스피스·연명의료 및 연명의료중단등결정 종합계획",
+          "predicate": "심의기관",
+          "object": "국가호스피스연명의료위원회",
+          "conditions": "관계 중앙행정기관장과 협의, 국가호스피스연명의료위원회 심의.",
+          "reference": "연명의료결정법 제7조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21119&ancYd=20251111&efYd=20261112&lsiSeq=279765",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BLD-T",
+          "subject": "혈액관리기본계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "혈액관리위원회 심의 및 관계 중앙행정기관장과 사전 협의.",
+          "reference": "혈액관리법 제4조의5",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000300000&languageType=KO&lsNm=%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BLD-A",
+          "subject": "혈액관리기본계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "혈액관리위원회 심의 및 관계 중앙행정기관장과 사전 협의.",
+          "reference": "혈액관리법 제4조의5",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000300000&languageType=KO&lsNm=%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-PLAN-BLD-C",
+          "subject": "혈액관리기본계획",
+          "predicate": "심의기관",
+          "object": "혈액관리위원회",
+          "conditions": "혈액관리위원회 심의 및 관계 중앙행정기관장과 사전 협의.",
+          "reference": "혈액관리법 제4조의5",
+          "source": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000300000&languageType=KO&lsNm=%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95&paras=1",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-REG-EXIST",
+          "subject": "지역보건의료계획",
+          "predicate": "수립 주기",
+          "object": "4년",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "지역보건법 제7조",
+          "source": "https://www.law.go.kr/법령/지역보건법/제7조",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-REG-Y-EXIST",
+          "subject": "지역보건의료 연차별 시행계획",
+          "predicate": "수립 주기",
+          "object": "1년",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "지역보건법 제7조",
+          "source": "https://www.law.go.kr/법령/지역보건법/제7조",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-HP-EXIST",
+          "subject": "국민건강증진종합계획",
+          "predicate": "수립 주기",
+          "object": "5년",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "국민건강증진법 제4조",
+          "source": "https://www.law.go.kr/법령/국민건강증진법/제4조",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-PLANS-HP-A-EXIST",
+          "subject": "국민건강증진종합계획",
+          "predicate": "수립 주체",
+          "object": "보건복지부장관",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "국민건강증진법 제4조",
+          "source": "https://www.law.go.kr/법령/국민건강증진법/제4조",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [],
+      "extra": "기본계획과 연차별 시행계획은 별도 제도다. 수립권자와 심의기관도 서로 구분한다. 5년 주기가 흔하지만 지역보건의료계획은 4년이다."
+    },
+    {
+      "id": "ANN-084-SURVEYS",
+      "title": "보건의료 실태조사·건강영양조사·지역사회 건강실태조사",
+      "question_ids": [],
+      "mini_question_ids": [
+        "TIME-E-2025-06",
+        "AUTH-PLAN-CLIMATE",
+        "TIME-T012",
+        "TIME-084-SUR-BASIC-T",
+        "AUTH-084-SUR-BASIC-A",
+        "TIME-084-SUR-BASIC-PUB",
+        "TIME-084-SUR-REG-T",
+        "AUTH-084-SUR-REG-A",
+        "AUTH-084-SUR-REG-RESULT",
+        "TIME-084-SUR-NUT-T",
+        "AUTH-084-SUR-NUT-A"
+      ],
+      "source": {
+        "law": "보건의료기본법",
+        "legal_reference": "보건의료기본법 제55조",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=279701",
+        "effective_date": "",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [
+        {
+          "law": "보건의료기본법",
+          "legal_reference": "보건의료기본법 시행령 제14조",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283555",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "지역보건법",
+          "legal_reference": "지역보건법 제4조",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0004&lsiSeq=265479&urlMode=lsScJoRltInfoR",
+          "effective_date": "2025-06-21",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "지역보건법",
+          "legal_reference": "지역보건법 시행령 제2조",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=263585",
+          "effective_date": "2024-07-03",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "국민건강증진법",
+          "legal_reference": "국민건강증진법 시행령 제19조",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0019&lsiSeq=283973&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-03-19",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "국민건강증진법",
+          "legal_reference": "국민건강증진법 제16조",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0016&lsiSeq=285763&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-04-30",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "보건의료기본법",
+          "legal_reference": "보건의료기본법 제37조의3",
+          "url": "https://www.law.go.kr/법령/보건의료기본법/제37조의3",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "국민건강증진법",
+          "legal_reference": "제8조의3 제3항",
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-SURVEYS-SUR-BASIC-T",
+          "subject": "보건의료 실태조사",
+          "predicate": "실시 주기",
+          "object": "5년",
+          "conditions": "전국 조사. 필요시 임시 조사 가능.",
+          "reference": "보건의료기본법 제55조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=279701",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-BASIC-A",
+          "subject": "보건의료 실태조사",
+          "predicate": "실시 주체",
+          "object": "보건복지부장관",
+          "conditions": "전국 실태조사 및 결과 공표.",
+          "reference": "보건의료기본법 제55조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=279701",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-BASIC-PUB",
+          "subject": "보건의료 실태조사 결과",
+          "predicate": "홈페이지 공개 최소 기간",
+          "object": "60일",
+          "conditions": "복지부 홈페이지 공개",
+          "reference": "보건의료기본법 시행령 제14조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283555",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-REG-T",
+          "subject": "지역사회 건강실태조사",
+          "predicate": "실시 주기",
+          "object": "1년",
+          "conditions": "질병관리청장과 법정 지방자치단체장이 매년 실시.",
+          "reference": "지역보건법 제4조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0004&lsiSeq=265479&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-REG-A",
+          "subject": "지역사회 건강실태조사",
+          "predicate": "중앙 실시 주체",
+          "object": "질병관리청장",
+          "conditions": "특별자치시장·특별자치도지사·시장·군수·구청장도 실시 의무.",
+          "reference": "지역보건법 제4조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0004&lsiSeq=265479&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-REG-RESULT",
+          "subject": "지방자치단체장 지역사회 건강실태조사 결과",
+          "predicate": "통보 대상",
+          "object": "질병관리청장",
+          "conditions": "지자체장은 보건소를 통하여 조사 실시",
+          "reference": "지역보건법 시행령 제2조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=263585",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-NUT-T",
+          "subject": "국민건강영양조사",
+          "predicate": "실시 주기",
+          "object": "1년",
+          "conditions": "법률은 정기적으로 실시한다고 규정, 시행령은 매년.",
+          "reference": "국민건강증진법 시행령 제19조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0019&lsiSeq=283973&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-SUR-NUT-A",
+          "subject": "국민건강영양조사",
+          "predicate": "실시 주체",
+          "object": "질병관리청장",
+          "conditions": "보건복지부장관과 협의.",
+          "reference": "국민건강증진법 제16조",
+          "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0016&lsiSeq=285763&urlMode=lsScJoRltInfoR",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-CLIMATE-T",
+          "subject": "기후보건영향평가",
+          "predicate": "실시 주기",
+          "object": "5년",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "보건의료기본법 제37조의3",
+          "source": "https://www.law.go.kr/법령/보건의료기본법/제37조의3",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-CLIMATE-A",
+          "subject": "기후보건영향평가",
+          "predicate": "실시 주체",
+          "object": "질병관리청장",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "보건의료기본법 제37조의3",
+          "source": "https://www.law.go.kr/법령/보건의료기본법/제37조의3",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-SURVEYS-ALCOHOL-T",
+          "subject": "알코올 남용·의존 실태조사",
+          "predicate": "실시 주기",
+          "object": "5년",
+          "conditions": "기존 출제 데이터 승계 · 시험일 재확인",
+          "reference": "제8조의3 제3항",
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "verification": "existing_source_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [],
+      "extra": "국민건강영양조사와 지역사회 건강실태조사는 매년, 전국 보건의료 실태조사와 기후보건영향평가는 5년 주기이다. 지역사회 건강실태조사는 질병관리청 단독 업무가 아니라 법정 지방자치단체장도 실시한다."
+    },
+    {
+      "id": "ANN-084-HOSPITAL",
+      "title": "상급종합병원·전문병원 재평가 및 의료기관 인증",
+      "question_ids": [],
+      "mini_question_ids": [
+        "TIME-084-UPPER-T",
+        "AUTH-084-UPPER-A",
+        "TIME-084-SPECIAL-T",
+        "AUTH-084-SPECIAL-A",
+        "TIME-084-SPECIAL-PREV",
+        "TIME-084-ACCREDIT-T",
+        "TIME-084-ACCREDIT-COND-T"
+      ],
+      "source": {
+        "law": "의료법",
+        "legal_reference": "의료법 제3조의4",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033215949",
+        "effective_date": "",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [
+        {
+          "law": "의료법",
+          "legal_reference": "의료법 제3조의5",
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20250621&lsiSeq=267397",
+          "effective_date": "2025-06-21",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "의료법",
+          "legal_reference": "의료법 제58조의3",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028279559",
+          "effective_date": "2026-12-10",
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-HOSPITAL-UPPER-T",
+          "subject": "상급종합병원",
+          "predicate": "재지정 관련 평가 주기",
+          "object": "3년",
+          "conditions": "지정·재지정 평가와 의료기관 인증 유효기간은 별개.",
+          "reference": "의료법 제3조의4",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033215949",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-UPPER-A",
+          "subject": "상급종합병원",
+          "predicate": "지정권자",
+          "object": "보건복지부장관",
+          "conditions": "의료법상 지정권자",
+          "reference": "의료법 제3조의4",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033215949",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-SPECIAL-T",
+          "subject": "전문병원",
+          "predicate": "재지정 관련 평가 주기",
+          "object": "3년",
+          "conditions": "지정·재지정 평가와 의료기관 인증 유효기간은 별개.",
+          "reference": "의료법 제3조의5",
+          "source": "https://www.law.go.kr/lsInfoP.do?efYd=20250621&lsiSeq=267397",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-SPECIAL-A",
+          "subject": "전문병원",
+          "predicate": "지정권자",
+          "object": "보건복지부장관",
+          "conditions": "의료법상 지정권자",
+          "reference": "의료법 제3조의5",
+          "source": "https://www.law.go.kr/lsInfoP.do?efYd=20250621&lsiSeq=267397",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-SPECIAL-PREV",
+          "subject": "전문병원 지정 심사",
+          "predicate": "과거 행정처분 이력 심사기간",
+          "object": "3년",
+          "conditions": "3개월 이상 의료업 정지, 개설허가 취소 또는 폐쇄명령 이력이 없어야 함.",
+          "reference": "의료법 제3조의5",
+          "source": "https://www.law.go.kr/lsInfoP.do?efYd=20250621&lsiSeq=267397",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-ACCREDIT-T",
+          "subject": "의료기관 인증",
+          "predicate": "유효기간",
+          "object": "4년",
+          "conditions": "조건부인증 제외",
+          "reference": "의료법 제58조의3",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028279559",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-HOSPITAL-ACCREDIT-COND-T",
+          "subject": "의료기관 조건부인증",
+          "predicate": "유효기간",
+          "object": "1년",
+          "conditions": "유효기간 안에 재인증",
+          "reference": "의료법 제58조의3",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028279559",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2024-02"
+      ],
+      "extra": "지정·재지정 평가 주기와 인증 유효기간은 서로 다른 개념이다. 조건부인증은 유효기간 안에 재인증을 받아야 한다."
+    },
+    {
+      "id": "ANN-084-NAR-PERMIT",
+      "title": "마약류취급자 허가·지정 및 권한의 위임",
+      "question_ids": [
+        "NAR-042",
+        "NAR-090",
+        "NAR-109",
+        "NAR-118"
+      ],
+      "mini_question_ids": [
+        "AUTH-084-NAR-IMPORT",
+        "AUTH-084-NAR-MFG",
+        "AUTH-084-NAR-RAW",
+        "AUTH-084-NAR-WHOLE",
+        "AUTH-084-NAR-RESEARCH",
+        "AUTH-084-NAR-HEMP",
+        "AUTH-084-NAR-MGR",
+        "AUTH-084-NAR-RESEARCH-DELEG",
+        "AUTH-084-NAR-RAW-DELEG",
+        "AUTH-084-NAR-EVAL-DELEG"
+      ],
+      "source": {
+        "law": "마약류관리법",
+        "legal_reference": "마약류관리법 제6조",
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+        "effective_date": "",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [
+        {
+          "law": "마약류관리법",
+          "legal_reference": "마약류관리법 시행령 제28조",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003461",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-IMPORT",
+          "subject": "마약류수출입업자",
+          "predicate": "허가권자",
+          "object": "식품의약품안전처장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-MFG",
+          "subject": "마약류제조업자",
+          "predicate": "허가권자",
+          "object": "식품의약품안전처장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-RAW",
+          "subject": "마약류원료사용자",
+          "predicate": "허가권자",
+          "object": "식품의약품안전처장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-WHOLE",
+          "subject": "마약류도매업자",
+          "predicate": "허가권자",
+          "object": "특별자치시장·시장·군수·구청장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별. 과거 시·도지사 규정과 혼동 주의.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-RESEARCH",
+          "subject": "마약류취급학술연구자",
+          "predicate": "허가권자",
+          "object": "식품의약품안전처장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별. 실제 허가권한은 지방식품의약품안전청장에게 위임.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-HEMP",
+          "subject": "대마재배자",
+          "predicate": "허가권자",
+          "object": "특별자치시장·시장·군수·구청장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-MGR",
+          "subject": "마약류관리자",
+          "predicate": "지정권자",
+          "object": "특별자치시장·시장·군수·구청장",
+          "conditions": "법률 제6조의 원권한자 기준. 권한 위임과 구별. 과거 시·도지사 규정과 혼동 주의.",
+          "reference": "마약류관리법 제6조",
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-RESEARCH-DELEG",
+          "subject": "마약류취급학술연구자",
+          "predicate": "실제 허가·변경허가 위임 기관",
+          "object": "지방식품의약품안전청장",
+          "conditions": "시행령 제28조 제2항 제1호",
+          "reference": "마약류관리법 시행령 제28조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003461",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-RAW-DELEG",
+          "subject": "원료물질수출입업자등",
+          "predicate": "실제 허가·변경허가 위임 기관",
+          "object": "지방식품의약품안전청장",
+          "conditions": "법 제6조의2 제1항 원료물질 수출입업 또는 제조업(마약류원료사용자와 다른 제도).",
+          "reference": "마약류관리법 시행령 제28조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003461",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-NAR-PERMIT-NAR-EVAL-DELEG",
+          "subject": "임시마약류 등의 유해성 평가",
+          "predicate": "권한 위임 기관",
+          "object": "식품의약품안전평가원장",
+          "conditions": "법 제52조의2, 시행령 제28조 제1항",
+          "reference": "마약류관리법 시행령 제28조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003461",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2025-17",
+        "2026-M1-05"
+      ],
+      "extra": "법률 제6조의 원권한자와 시행령 제28조의 위임받은 실제 허가권자를 구별한다. 마약류도매업자와 관리자의 허가·지정 권한은 옛 교재의 시·도지사가 아니라 법정 특별자치시장·시장·군수·구청장이다."
+    },
+    {
+      "id": "ANN-084-DONOR",
+      "title": "채혈금지기간 — 질병·약물·접종·진료 및 처치",
+      "question_ids": [
+        "BLD-012",
+        "BLD-013",
+        "BLD-014",
+        "BLD-017",
+        "BLD-019",
+        "BLD-020",
+        "BLD-021"
+      ],
+      "mini_question_ids": [
+        "TIME-E-2026-17",
+        "TIME-084-BLD-BRUC",
+        "TIME-084-BLD-SYPH",
+        "TIME-084-BLD-HBV",
+        "TIME-084-BLD-ACUTE",
+        "TIME-084-BLD-ASA",
+        "TIME-084-BLD-TICLO",
+        "TIME-084-BLD-ISO",
+        "TIME-084-BLD-FINA",
+        "TIME-084-BLD-DUTA",
+        "TIME-084-BLD-HBI",
+        "TIME-084-BLD-ACI",
+        "TIME-084-BLD-VAX-INJ-TYPH",
+        "TIME-084-BLD-VAX-ORAL-TYPH",
+        "TIME-084-BLD-VAX-INJ-POLIO",
+        "TIME-084-BLD-VAX-ORAL-POLIO",
+        "TIME-084-BLD-VAX-MEASLES",
+        "TIME-084-BLD-VAX-RUBELLA",
+        "TIME-084-BLD-VAX-BCG",
+        "TIME-084-BLD-VAX-VAR",
+        "TIME-084-BLD-VAX-FLU",
+        "TIME-084-BLD-PREG",
+        "TIME-084-BLD-TRANSF",
+        "TIME-084-BLD-WHOLE",
+        "TIME-084-BLD-PLASMA",
+        "TIME-084-BLD-PLT1",
+        "TIME-084-BLD-PLT2",
+        "TIME-084-BLD-RBC2",
+        "AUTH-084-BLD-REGISTER"
+      ],
+      "source": {
+        "law": "혈액관리법",
+        "legal_reference": "혈액관리법 시행규칙 별표 1의2",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287857",
+        "effective_date": "2026-07-01",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [
+        {
+          "law": "혈액관리법",
+          "legal_reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "effective_date": "",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "law": "혈액관리법",
+          "legal_reference": "혈액관리법 시행규칙 제7조의2",
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=66223",
+          "effective_date": "2026-07-01",
+          "checked_on": "2026-12-12"
+        }
+      ],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-DONOR-BLD-MALARIA-EXIST",
+          "subject": "말라리아 병력",
+          "predicate": "치료 종료 후 채혈금지기간",
+          "object": "3년",
+          "conditions": "2026 정규 국시 17번 연계",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-BRUC",
+          "subject": "브루셀라증 병력",
+          "predicate": "채혈금지기간",
+          "object": "2년",
+          "conditions": "치료 종료 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-SYPH",
+          "subject": "매독 병력",
+          "predicate": "채혈금지기간",
+          "object": "1년",
+          "conditions": "치료 종료 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-HBV",
+          "subject": "급성 B형간염 병력",
+          "predicate": "채혈금지기간",
+          "object": "6개월",
+          "conditions": "완치 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-ACUTE",
+          "subject": "급성 감염성 질환 의심 증상",
+          "predicate": "채혈금지기간",
+          "object": "3일",
+          "conditions": "증상이 없어진 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-ASA",
+          "subject": "아스피린",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "3일",
+          "conditions": "혈소판 헌혈에 한정",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-TICLO",
+          "subject": "티클로피딘 등",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "2주",
+          "conditions": "혈소판 헌혈에 한정",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-ISO",
+          "subject": "이소트레티노인",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "4주",
+          "conditions": "투여 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-FINA",
+          "subject": "피나스테라이드",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "4주",
+          "conditions": "투여 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-DUTA",
+          "subject": "두타스테라이드",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "6개월",
+          "conditions": "투여 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-HBI",
+          "subject": "B형간염 면역글로불린",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "1년",
+          "conditions": "투여 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-ACI",
+          "subject": "아시트레틴",
+          "predicate": "투여 후 채혈금지기간",
+          "object": "3년",
+          "conditions": "투여 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-INJ-TYPH",
+          "subject": "주사용 장티푸스 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "24시간",
+          "conditions": "접종 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-ORAL-TYPH",
+          "subject": "경구용 장티푸스 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "2주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-INJ-POLIO",
+          "subject": "주사용 소아마비 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "24시간",
+          "conditions": "접종 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-ORAL-POLIO",
+          "subject": "경구용 소아마비 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "2주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-MEASLES",
+          "subject": "홍역 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "2주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-RUBELLA",
+          "subject": "풍진 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "4주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-BCG",
+          "subject": "BCG 접종",
+          "predicate": "채혈금지기간",
+          "object": "4주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-VAR",
+          "subject": "수두 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "4주",
+          "conditions": "접종일부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-FLU",
+          "subject": "인플루엔자 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "24시간",
+          "conditions": "접종 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-24-GROUP",
+          "subject": "콜레라·디프테리아·인플루엔자·A/B형간염·주사용 장티푸스/소아마비·파상풍·백일해·일본뇌염·신증후군출혈열·탄저·공수병 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "24시간",
+          "conditions": "별표 1의2 I.3.나",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-14-GROUP",
+          "subject": "홍역·유행성이하선염·황열·경구용 소아마비/장티푸스 예방접종",
+          "predicate": "채혈금지기간",
+          "object": "2주",
+          "conditions": "별표 1의2 I.3.나",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-VAX-28-GROUP",
+          "subject": "풍진·수두 예방접종 또는 BCG 접종",
+          "predicate": "채혈금지기간",
+          "object": "4주",
+          "conditions": "별표 1의2 I.3.나",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-PREG",
+          "subject": "분만 또는 유산",
+          "predicate": "채혈금지기간",
+          "object": "6개월",
+          "conditions": "본인이 출산한 신생아에 대한 수혈 예외",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-TRANSF",
+          "subject": "수혈",
+          "predicate": "채혈금지기간",
+          "object": "1년",
+          "conditions": "수혈 후",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-WHOLE",
+          "subject": "전혈채혈",
+          "predicate": "채혈금지기간",
+          "object": "8주",
+          "conditions": "전혈채혈일로부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-PLASMA",
+          "subject": "혈장성분채혈",
+          "predicate": "채혈금지기간",
+          "object": "14일",
+          "conditions": "채혈일로부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-PLT1",
+          "subject": "한 단위 혈소판성분채혈",
+          "predicate": "채혈금지기간",
+          "object": "72시간",
+          "conditions": "채혈일로부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-PLT2",
+          "subject": "두 단위 혈소판성분채혈",
+          "predicate": "채혈금지기간",
+          "object": "14일",
+          "conditions": "채혈일로부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-RBC2",
+          "subject": "두 단위 적혈구성분채혈",
+          "predicate": "채혈금지기간",
+          "object": "16주",
+          "conditions": "채혈일로부터",
+          "reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+          "source": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-DONOR-BLD-REGISTER",
+          "subject": "채혈금지대상자 관리대장",
+          "predicate": "기록·관리 주체",
+          "object": "대한적십자사 회장",
+          "conditions": "별표 1의2에 따른 대상자 관리",
+          "reference": "혈액관리법 시행규칙 제7조의2",
+          "source": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=66223",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [
+        "2026-17"
+      ],
+      "extra": "다른 사람에게 수혈할 혈액의 법정 일반 기준이다. 자가수혈 채혈은 시행규칙 제7조 단서에 따라 별표 기준의 예외다. 혈소판 기능에 영향을 주는 약물은 혈소판 헌혈에 한정한다. 이 별표는 최소 제한기간을 규정하며 실제 헌혈 가능 여부는 다른 요건·고시·문진도 적용된다. 2026.7.1 시행규칙의 별표 연결과 2020.6.25 개정 별표 본문을 대조했으나 시험일 별표·고시 재확인이 필요하다."
+    },
+    {
+      "id": "ANN-084-INF-COMMITTEE",
+      "title": "감염병관리위원회 전문위원회 구성과 절차",
+      "question_ids": [],
+      "mini_question_ids": [
+        "AUTH-084-INF-APPOINT",
+        "AUTH-084-INF-REPORT"
+      ],
+      "source": {
+        "law": "감염병예방법",
+        "legal_reference": "감염병예방법 시행령 제7·8조",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+        "effective_date": "2026-06-24",
+        "checked_on": "2026-12-12"
+      },
+      "sources": [],
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "facts": [
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-VACCINE",
+          "subject": "예방접종 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-COMP",
+          "subject": "예방접종피해보상 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-HIV",
+          "subject": "후천성면역결핍증 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-TB",
+          "subject": "결핵 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-EPI",
+          "subject": "역학조사 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-ZOON",
+          "subject": "인수공통감염 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-HAI",
+          "subject": "의료관련감염 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-CRISIS",
+          "subject": "감염병 위기관리 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-DIAG",
+          "subject": "감염병 진단분석 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-RESEARCH",
+          "subject": "감염병 연구기획 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-AMR",
+          "subject": "항생제 내성 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-QUA",
+          "subject": "검역 전문위원회",
+          "predicate": "소속",
+          "object": "감염병관리위원회",
+          "conditions": "시행령 제7조 제1항",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-APPOINT",
+          "subject": "분야별 전문위원회 위원장",
+          "predicate": "임명 주체",
+          "object": "감염병관리위원회 위원장",
+          "conditions": "위원회 위원 중에서 임명",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        },
+        {
+          "id": "ANN-084-INF-COMMITTEE-INF-REPORT",
+          "subject": "분야별 전문위원회의 심의·의결 사항",
+          "predicate": "보고 대상",
+          "object": "감염병관리위원회 위원장",
+          "conditions": "전문위원회 위원장이 보고",
+          "reference": "감염병예방법 시행령 제7·8조",
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+          "verification": "source_checked_target_pending",
+          "quiz_eligible": false
+        }
+      ],
+      "exam_refs": [],
+      "extra": "위원회 안에 분야별 전문위원회를 두며, 각 전문위원회는 위원장 포함 25명 이내로 구성한다. 위원장 임명·위원 위촉 주체 및 심의 결과의 보고 대상을 구별한다."
+    }
+  ],
+  "source_checks": [
+    {
+      "law": "보건의료기본법",
+      "legal_reference": "보건의료기본법 제15조",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1019304867",
+      "effective_date": "2026-05-12",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "보건의료기본법",
+      "legal_reference": "보건의료기본법 제55조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260512&lsiSeq=279701",
+      "effective_date": "2026-05-12",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "보건의료기본법",
+      "legal_reference": "보건의료기본법 시행령 제14조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283555",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "응급의료법",
+      "legal_reference": "응급의료법 제13조의2",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280429",
+      "effective_date": "2026-06-24",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "응급의료법",
+      "legal_reference": "응급의료법 제13조의3",
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0013&lsiSeq=280429&urlMode=lsScJoRltInfoR",
+      "effective_date": "2026-06-24",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "감염병예방법",
+      "legal_reference": "감염병예방법 제7조",
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0007&lsiSeq=280445&urlMode=lsScJoRltInfoR",
+      "effective_date": "2026-06-24",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "검역법",
+      "legal_reference": "검역법 제4조의2",
+      "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=001700000&languageType=KO&lsNm=%EA%B2%80%EC%97%AD%EB%B2%95&paras=1",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강보험법",
+      "legal_reference": "국민건강보험법 제3조의2",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21687&ancYd=20260526&efYd=20261127&lsiSeq=286213",
+      "effective_date": "2026-11-27",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "연명의료결정법",
+      "legal_reference": "연명의료결정법 제7조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21119&ancYd=20251111&efYd=20261112&lsiSeq=279765",
+      "effective_date": "2026-11-12",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "혈액관리법",
+      "legal_reference": "혈액관리법 제4조의5",
+      "url": "https://www.law.go.kr/LSW/LsiJoLinkP.do?docType=JO&joNo=000300000&languageType=KO&lsNm=%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95&paras=1",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "지역보건법",
+      "legal_reference": "지역보건법 제4조",
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0004&lsiSeq=265479&urlMode=lsScJoRltInfoR",
+      "effective_date": "2025-06-21",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "지역보건법",
+      "legal_reference": "지역보건법 시행령 제2조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=263585",
+      "effective_date": "2024-07-03",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강증진법",
+      "legal_reference": "국민건강증진법 제16조",
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0016&lsiSeq=285763&urlMode=lsScJoRltInfoR",
+      "effective_date": "2026-04-30",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강증진법",
+      "legal_reference": "국민건강증진법 시행령 제19조",
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0019&lsiSeq=283973&urlMode=lsScJoRltInfoR",
+      "effective_date": "2026-03-19",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "의료법",
+      "legal_reference": "의료법 제3조의4",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1033215949",
+      "effective_date": "2026-11-12",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "의료법",
+      "legal_reference": "의료법 제3조의5",
+      "url": "https://www.law.go.kr/lsInfoP.do?efYd=20250621&lsiSeq=267397",
+      "effective_date": "2025-06-21",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "의료법",
+      "legal_reference": "의료법 제58조의3",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028279559",
+      "effective_date": "2026-12-10",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "마약류관리법",
+      "legal_reference": "마약류관리법 제6조",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1027039807",
+      "effective_date": "2026-11-12",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "마약류관리법",
+      "legal_reference": "마약류관리법 시행령 제28조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=003461",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "혈액관리법",
+      "legal_reference": "혈액관리법 시행규칙 별표 1의2",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287857",
+      "effective_date": "2026-07-01",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "혈액관리법",
+      "legal_reference": "혈액관리법 시행규칙 별표 1의2 (2020.6.25 개정 별표 원문)",
+      "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=119825187&gubun=",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "혈액관리법",
+      "legal_reference": "혈액관리법 시행규칙 제7조의2",
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=66223",
+      "effective_date": "2026-07-01",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "감염병예방법",
+      "legal_reference": "감염병예방법 시행령 제7·8조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=285787",
+      "effective_date": "2026-06-24",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "지역보건법",
+      "legal_reference": "지역보건법 제7조",
+      "url": "https://www.law.go.kr/법령/지역보건법/제7조",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "지역보건법",
+      "legal_reference": "지역보건법 제7조",
+      "url": "https://www.law.go.kr/법령/지역보건법/제7조",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강증진법",
+      "legal_reference": "국민건강증진법 제4조",
+      "url": "https://www.law.go.kr/법령/국민건강증진법/제4조",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강증진법",
+      "legal_reference": "국민건강증진법 제4조",
+      "url": "https://www.law.go.kr/법령/국민건강증진법/제4조",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "보건의료기본법",
+      "legal_reference": "보건의료기본법 제37조의3",
+      "url": "https://www.law.go.kr/법령/보건의료기본법/제37조의3",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "보건의료기본법",
+      "legal_reference": "보건의료기본법 제37조의3",
+      "url": "https://www.law.go.kr/법령/보건의료기본법/제37조의3",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "law": "국민건강증진법",
+      "legal_reference": "제8조의3 제3항",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+      "effective_date": "",
+      "checked_on": "2026-12-12"
+    }
+  ],
+  "limits": [
+    "시험 기준일 전체 법령 전수 검증 전. 기존 문항·답안 변경 없음.",
+    "헌혈 기간: 현재 시행규칙의 별표 연결, 2020.6.25 개정 별표 원문 대조; PDF 페이지 이미지 확인은 도구 오류로 미완료. 2027년 시험일 별표·고시 재확인 필요.",
+    "이전 기출 연결은 관련 소재이며 신규 문항에 직접 출제 표시는 추가하지 않음.",
+    "새 법률 문항은 수험용이며 실제 행정절차/헌혈 적격성은 최신 조문 및 하위 규정 확인 필요."
+  ]
+}

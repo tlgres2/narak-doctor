@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const s=fs.readFileSync('app.js','utf8'),D=JSON.parse(fs.readFileSync('data/offline.js','utf8').slice('window.LEX_DATA='.length,-1));
+const nodes={},node=id=>nodes[id]??(nodes[id]={hidden:false,innerHTML:'',textContent:'',showModal(){this.open=true},close(){this.open=false}});
+let judged=0,advanced=0;const ctx={D,esc:String,$:node,run:{phase:'approach',elapsed:.49,paused:false},judge(){judged++},advance(){advanced++},setPaused(v){ctx.run.paused=v},sessions:{},gameMode:'sanctions',modeNames:{},modeLabel:()=>'',};vm.createContext(ctx);
+const part=(a,b)=>s.slice(s.indexOf(a),s.indexOf(b,s.indexOf(a)));
+vm.runInContext(part('function cleanExamLabel','function examStatus')+part('function enter()','function setPaused')+part('function refreshResume()','function resumeRun')+part('let clearWasPaused','$(\'clearAccept\')'),ctx);
+ctx.enter();assert.equal(judged,0);ctx.run.elapsed=.5;ctx.enter();assert.equal(judged,1);ctx.run.phase='review';ctx.run.elapsed=3;ctx.enter();assert.equal(advanced,1);
+const q=D.toxicology.records.find(x=>x.id==='TQ-124');assert(ctx.examBadge(q).includes('26년 7월 국시 연계'));assert(!ctx.examBadge(q).split('>✦ ')[1].includes('17년'));
+for(let i=0;i<4;i++)ctx.sessions['m'+i]={qid:'q',gameMode:'m'+i,savedAt:i,n:1,energy:100};ctx.refreshResume();assert.equal((node('resumeList').innerHTML.match(/data-resume=/g)||[]).length,2);assert(node('resumeList').innerHTML.includes('m3'));assert.equal(Object.keys(ctx.sessions).length,4);
+ctx.offerClear();assert(ctx.run.paused);assert(node('clearDialog').open);console.log('input guard, newest exam, recent two saves, clear dialog: PASS');

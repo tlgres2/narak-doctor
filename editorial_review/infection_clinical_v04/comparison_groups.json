@@ -1,0 +1,811 @@
+[
+  {
+    "id": "INF-COMP-01",
+    "title": "발열·발진",
+    "profile_ids": [
+      "CLASS-2-02",
+      "CLASS-2-03",
+      "CLASS-2-12",
+      "CLASS-2-18",
+      "CLASS-3-27",
+      "CLASS-3-28"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-02",
+    "title": "출혈열·여행력",
+    "profile_ids": [
+      "CLASS-1-01",
+      "CLASS-1-02",
+      "CLASS-1-03",
+      "CLASS-1-04",
+      "CLASS-1-05",
+      "CLASS-1-06",
+      "CLASS-3-17",
+      "CLASS-3-18"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-03",
+    "title": "진드기·설치류 매개",
+    "profile_ids": [
+      "CLASS-3-10",
+      "CLASS-3-11",
+      "CLASS-3-14",
+      "CLASS-3-21",
+      "CLASS-3-22",
+      "CLASS-3-25"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-04",
+    "title": "혈성 설사·수인성 감염",
+    "profile_ids": [
+      "CLASS-2-04",
+      "CLASS-2-05",
+      "CLASS-2-06",
+      "CLASS-2-07",
+      "CLASS-2-08",
+      "CLASS-4-18"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-05",
+    "title": "성매개 궤양·요도염",
+    "profile_ids": [
+      "CLASS-3-27",
+      "CLASS-4-09",
+      "CLASS-4-10",
+      "CLASS-4-11",
+      "CLASS-4-12",
+      "CLASS-4-13",
+      "NONSTAT-04"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-06",
+    "title": "내성균·집락화",
+    "profile_ids": [
+      "CLASS-2-19",
+      "CLASS-2-20",
+      "CLASS-4-14",
+      "CLASS-4-15",
+      "CLASS-4-16",
+      "CLASS-4-17",
+      "CLASS-4-24"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-07",
+    "title": "기생충과 노출력",
+    "profile_ids": [
+      "CLASS-4-02",
+      "CLASS-4-03",
+      "CLASS-4-04",
+      "CLASS-4-05",
+      "CLASS-4-06",
+      "CLASS-4-07",
+      "CLASS-4-20"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-08",
+    "title": "항독소·특수처치",
+    "profile_ids": [
+      "CLASS-1-09",
+      "CLASS-1-10",
+      "CLASS-1-17",
+      "CLASS-3-01",
+      "CLASS-3-13"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-09",
+    "title": "간염",
+    "profile_ids": [
+      "CLASS-2-09",
+      "CLASS-2-21",
+      "CLASS-3-02",
+      "CLASS-3-04"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-10",
+    "title": "수포성 질환",
+    "profile_ids": [
+      "CLASS-2-02",
+      "CLASS-3-28",
+      "CLASS-4-08",
+      "CLASS-4-12",
+      "NONSTAT-01"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-SUB-G",
+    "title": "장관감염증 — 병원체별 감별",
+    "profile_ids": [
+      "SUB-G-01",
+      "SUB-G-02",
+      "SUB-G-03",
+      "SUB-G-04",
+      "SUB-G-05",
+      "SUB-G-06",
+      "SUB-G-07",
+      "SUB-G-08",
+      "SUB-G-09",
+      "SUB-G-10",
+      "SUB-G-11",
+      "SUB-G-12",
+      "SUB-G-13",
+      "SUB-G-14",
+      "SUB-G-15",
+      "SUB-G-16",
+      "SUB-G-17",
+      "SUB-G-18",
+      "SUB-G-19",
+      "SUB-G-20"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-SUB-R",
+    "title": "급성호흡기감염증 — 병원체별 감별",
+    "profile_ids": [
+      "SUB-R-01",
+      "SUB-R-02",
+      "SUB-R-03",
+      "SUB-R-04",
+      "SUB-R-05",
+      "SUB-R-06",
+      "SUB-R-07",
+      "SUB-R-08",
+      "SUB-R-09"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-SUB-P",
+    "title": "해외유입기생충감염증 — 여행력과 치료",
+    "profile_ids": [
+      "SUB-P-01",
+      "SUB-P-02",
+      "SUB-P-03",
+      "SUB-P-04",
+      "SUB-P-05",
+      "SUB-P-06",
+      "SUB-P-07",
+      "SUB-P-08",
+      "SUB-P-09",
+      "SUB-P-10",
+      "SUB-P-11"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "presentations",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-14",
+    "title": "바이러스간염 치료·수직감염",
+    "profile_ids": [
+      "CLASS-2-09",
+      "CLASS-2-21",
+      "CLASS-3-02",
+      "CLASS-3-04"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-15",
+    "title": "내성균 치료·집락화",
+    "profile_ids": [
+      "CLASS-2-19",
+      "CLASS-2-20",
+      "CLASS-4-14",
+      "CLASS-4-15",
+      "CLASS-4-16",
+      "CLASS-4-17",
+      "CLASS-4-24"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-16",
+    "title": "임신 관련 감염 치료",
+    "profile_ids": [
+      "CLASS-3-02",
+      "CLASS-3-15",
+      "CLASS-3-27",
+      "CLASS-4-09",
+      "CLASS-4-10",
+      "CLASS-4-12",
+      "CLASS-3-05"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-17",
+    "title": "결핵·HIV 치료",
+    "profile_ids": [
+      "CLASS-2-01",
+      "CLASS-3-15"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "diagnosis",
+      "treatment"
+    ]
+  },
+  {
+    "id": "INF-COMP-18",
+    "title": "소아 발열·발진",
+    "profile_ids": [
+      "CLASS-2-03",
+      "CLASS-2-12",
+      "CLASS-2-18",
+      "CLASS-2-02",
+      "NONSTAT-02"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-2-03",
+        "disease": "홍역",
+        "grade": 2,
+        "clinical_clue": "고열·3C·코플릭 반점",
+        "diagnosis": "호흡기 RT-PCR·특이 IgM",
+        "treatment": "지지치료, 소아 Vitamin A. 공기격리; 노출 후 백신 또는 면역글로불린 적응증 평가."
+      },
+      {
+        "profile_id": "CLASS-2-12",
+        "disease": "풍진",
+        "grade": 2,
+        "clinical_clue": "미열·귀뒤 림프절",
+        "diagnosis": "RT-PCR·IgM, 임신 시 확증검사",
+        "treatment": "지지치료. 임신 초기 감염은 선천성풍진 위험 평가; 임신 중 생백신 금기."
+      },
+      {
+        "profile_id": "CLASS-2-18",
+        "disease": "성홍열",
+        "grade": 2,
+        "clinical_clue": "인후통·딸기혀·사포 발진",
+        "diagnosis": "인두 신속항원검사·배양",
+        "treatment": "Penicillin 또는 Amoxicillin 10일. 알레르기 유형·내성에 따라 대체."
+      },
+      {
+        "profile_id": "CLASS-2-02",
+        "disease": "수두",
+        "grade": 2,
+        "clinical_clue": "여러 단계의 가려운 수포",
+        "diagnosis": "임상진단, 필요시 병변 VZV PCR",
+        "treatment": "일반: 대부분 지지치료. 고위험 환자는 조기 경구 Acyclovir 또는 Valacyclovir."
+      },
+      {
+        "profile_id": "NONSTAT-02",
+        "disease": "전염성 단핵구증",
+        "grade": 0,
+        "clinical_clue": "후경부 림프절·비정형 림프구",
+        "diagnosis": "EBV VCA IgM 등 특이항체",
+        "treatment": "지지치료. 비장비대 시 접촉 스포츠 회피. 기도폐쇄 등 특정 합병증 외 steroid 일상 사용하지 않음."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-19",
+    "title": "인수공통감염",
+    "profile_ids": [
+      "CLASS-3-19",
+      "CLASS-3-12",
+      "CLASS-3-11",
+      "CLASS-3-14",
+      "CLASS-3-23"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-3-19",
+        "disease": "큐열",
+        "grade": 3,
+        "clinical_clue": "분만 에어로졸·폐렴·간염",
+        "diagnosis": "급성: 짝혈청 IFA에서 phase II IgG 4배 이상 상승 또는 초기 혈액 PCR. 지속 국소감염: phase I IgG와 감염 병소를 함께 평가.",
+        "treatment": "급성 Doxycycline 14일. 심내막염·혈관 감염은 Doxycycline + Hydroxychloroquine 최소 18개월 및 혈청 추적. 임신은 TMP-SMX를 32주까지 고려하고 이후 전문의 상담(국제 권고)."
+      },
+      {
+        "profile_id": "CLASS-3-12",
+        "disease": "브루셀라증",
+        "grade": 3,
+        "clinical_clue": "비살균 유제품·파상열·천장관절염",
+        "diagnosis": "혈액 배양(검사실 통보)·혈청검사",
+        "treatment": "Doxycycline + Rifampin 통상 6주 이상. 심내막염·신경형 등은 병합·기간 변경. 임신은 전문의 대체요법."
+      },
+      {
+        "profile_id": "CLASS-3-11",
+        "disease": "렙토스피라증",
+        "grade": 3,
+        "clinical_clue": "오염수·종아리 통증·결막충혈·황달",
+        "diagnosis": "혈액·소변 PCR, MAT 등 혈청검사",
+        "treatment": "경증 Doxycycline 또는 Amoxicillin, 중증 IV Penicillin G 또는 Ceftriaxone."
+      },
+      {
+        "profile_id": "CLASS-3-14",
+        "disease": "신증후군출혈열",
+        "grade": 3,
+        "clinical_clue": "설치류·혈소판감소·단백뇨·신손상",
+        "diagnosis": "특이 IgM·항체가 상승, PCR",
+        "treatment": "수액 균형, 쇼크 관리 및 필요시 투석. 특이치료는 전문기관 판단."
+      },
+      {
+        "profile_id": "CLASS-3-23",
+        "disease": "유비저",
+        "grade": 3,
+        "clinical_clue": "흙탕물·당뇨·다발 농양",
+        "diagnosis": "혈액·농양 배양(검사실 통보)",
+        "treatment": "집중기 Ceftazidime 또는 Meropenem, 이후 TMP-SMX 근절요법 장기 시행."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-20",
+    "title": "혈성 설사",
+    "profile_ids": [
+      "CLASS-2-07",
+      "CLASS-2-08",
+      "SUB-G-06",
+      "SUB-G-17",
+      "SUB-G-04"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-2-07",
+        "disease": "세균성이질",
+        "grade": 2,
+        "clinical_clue": "고열·뒤무직·소량 점액혈변",
+        "diagnosis": "대변 배양·PCR 및 감수성",
+        "treatment": "수분 보충. 중증·전파위험 등 적응증에서 Azithromycin, Ceftriaxone 등 감수성에 따른 치료; 지사제 회피."
+      },
+      {
+        "profile_id": "CLASS-2-08",
+        "disease": "장출혈성대장균감염증",
+        "grade": 2,
+        "clinical_clue": "심한 복통·혈변·HUS",
+        "diagnosis": "대변 Shiga toxin 검사·PCR·배양",
+        "treatment": "수액·전해질 보충. 항생제와 장운동억제제 회피, 용혈요독증후군 감시."
+      },
+      {
+        "profile_id": "SUB-G-06",
+        "disease": "캄필로박터균 감염증",
+        "grade": 4,
+        "clinical_clue": "가금류·혈변·길랭-바레",
+        "diagnosis": "대변 배양·PCR",
+        "treatment": "대부분 수액. 중증·고위험군은 Azithromycin 우선 고려; fluoroquinolone 내성 주의."
+      },
+      {
+        "profile_id": "SUB-G-17",
+        "disease": "이질아메바 감염증",
+        "grade": 4,
+        "clinical_clue": "아급성 혈변·간농양",
+        "diagnosis": "대변 항원·PCR, 간농양은 영상·혈청검사",
+        "treatment": "침습성: Metronidazole 또는 Tinidazole 후 Paromomycin 등 장내강 약제."
+      },
+      {
+        "profile_id": "SUB-G-04",
+        "disease": "장침습성대장균 감염증(EIEC)",
+        "grade": 4,
+        "clinical_clue": "침습성 대장균·이질 유사",
+        "diagnosis": "대변 PCR·배양, Shigella와 구별 필요",
+        "treatment": "수액. 중증 침습성 질환은 감수성에 따른 항생제 고려."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-21",
+    "title": "성기 궤양",
+    "profile_ids": [
+      "CLASS-3-27",
+      "CLASS-4-11",
+      "CLASS-4-12"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-3-27",
+        "disease": "매독",
+        "grade": 3,
+        "clinical_clue": "무통성 단단한 궤양",
+        "diagnosis": "RPR/VDRL + 트레포네마 특이검사",
+        "treatment": "조기: Benzathine penicillin G 240만 단위 IM 1회."
+      },
+      {
+        "profile_id": "CLASS-4-11",
+        "disease": "연성하감",
+        "grade": 4,
+        "clinical_clue": "통증성 불규칙 연성 궤양",
+        "diagnosis": "H. ducreyi 특이검사 및 매독·HSV 배제",
+        "treatment": "Azithromycin 또는 Ceftriaxone 단회 등. HIV 동반·치료반응 평가."
+      },
+      {
+        "profile_id": "CLASS-4-12",
+        "disease": "성기단순포진",
+        "grade": 4,
+        "clinical_clue": "통증성 군집 수포·재발",
+        "diagnosis": "병변 HSV PCR",
+        "treatment": "초발: Acyclovir, Valacyclovir 또는 Famciclovir 7~10일."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-22",
+    "title": "모기매개 여행 후 발열",
+    "profile_ids": [
+      "CLASS-3-05",
+      "CLASS-3-18",
+      "CLASS-3-24",
+      "CLASS-3-26",
+      "CLASS-3-17"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-3-05",
+        "disease": "말라리아",
+        "grade": 3,
+        "clinical_clue": "주기적 오한·혈액 원충",
+        "diagnosis": "후층·박층 혈액도말, 신속항원검사·PCR",
+        "treatment": "국내 삼일열: Chloroquine + Primaquine; 근치치료 전 G6PD 확인."
+      },
+      {
+        "profile_id": "CLASS-3-18",
+        "disease": "뎅기열",
+        "grade": 3,
+        "clinical_clue": "안구후방통·혈소판감소·혈장누출",
+        "diagnosis": "초기 NS1·RT-PCR, 이후 IgM",
+        "treatment": "수액을 혈역학에 맞게 조절. Acetaminophen; Aspirin·NSAID 회피. 쇼크 및 혈장누출 감시."
+      },
+      {
+        "profile_id": "CLASS-3-24",
+        "disease": "치쿤구니야열",
+        "grade": 3,
+        "clinical_clue": "심한 지속 관절통",
+        "diagnosis": "초기 RT-PCR, 이후 IgM",
+        "treatment": "지지치료. 뎅기 배제 전 NSAID 회피; 지속 관절염 전문 평가."
+      },
+      {
+        "profile_id": "CLASS-3-26",
+        "disease": "지카바이러스 감염증",
+        "grade": 3,
+        "clinical_clue": "경한 발열·결막염·발진",
+        "diagnosis": "혈액·소변 NAAT 및 혈청검사(교차반응 주의)",
+        "treatment": "지지치료. 임신은 태아 초음파 추적 및 전문 상담, 성접촉 전파 예방."
+      },
+      {
+        "profile_id": "CLASS-3-17",
+        "disease": "황열",
+        "grade": 3,
+        "clinical_clue": "황달·출혈",
+        "diagnosis": "혈액 RT-PCR·IgM, 교차반응 확인",
+        "treatment": "지지치료. 예방은 생백신(금기 확인)."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-23",
+    "title": "뇌염·신경계 감염",
+    "profile_ids": [
+      "CLASS-3-03",
+      "CLASS-3-20",
+      "CLASS-3-22",
+      "CLASS-3-13",
+      "CLASS-4-21",
+      "CLASS-2-13"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-3-03",
+        "disease": "일본뇌염",
+        "grade": 3,
+        "clinical_clue": "모기·시상 병변",
+        "diagnosis": "혈청·뇌척수액 특이 IgM",
+        "treatment": "지지치료, 경련 및 두개내압 관리."
+      },
+      {
+        "profile_id": "CLASS-3-20",
+        "disease": "웨스트나일열",
+        "grade": 3,
+        "clinical_clue": "모기·이완마비",
+        "diagnosis": "혈청·뇌척수액 IgM, 필요시 확증",
+        "treatment": "지지치료."
+      },
+      {
+        "profile_id": "CLASS-3-22",
+        "disease": "진드기매개뇌염",
+        "grade": 3,
+        "clinical_clue": "진드기·이상성 발열",
+        "diagnosis": "혈청·뇌척수액 특이 IgM",
+        "treatment": "지지치료. 유행지역 백신 예방."
+      },
+      {
+        "profile_id": "CLASS-3-13",
+        "disease": "공수병",
+        "grade": 3,
+        "clinical_clue": "동물 교상·공수증",
+        "diagnosis": "타액 RT-PCR, 목덜미 피부생검 등 전문검사",
+        "treatment": "노출 직후: 상처를 비누와 물로 충분히 세척, 노출 위험 평가."
+      },
+      {
+        "profile_id": "CLASS-4-21",
+        "disease": "엔테로바이러스감염증",
+        "grade": 4,
+        "clinical_clue": "무균성 수막염",
+        "diagnosis": "뇌척수액·대변 등 RT-PCR",
+        "treatment": "대부분 지지치료. 신생아·중증은 전문 관리. 수족구병과 신고 범주 구별."
+      },
+      {
+        "profile_id": "CLASS-2-13",
+        "disease": "폴리오",
+        "grade": 2,
+        "clinical_clue": "비대칭 이완마비·감각 보존",
+        "diagnosis": "대변 바이러스 검사·RT-PCR",
+        "treatment": "지지치료, 호흡·재활 관리 및 즉시 방역 대응."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-24",
+    "title": "호산구 증가와 기생충",
+    "profile_ids": [
+      "CLASS-4-05",
+      "CLASS-4-06",
+      "SUB-P-05",
+      "SUB-P-06",
+      "SUB-P-07"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-4-05",
+        "disease": "간흡충증",
+        "grade": 4,
+        "clinical_clue": "민물고기·담관",
+        "diagnosis": "대변 충란 검사",
+        "treatment": "Praziquantel. 담관 합병증 평가."
+      },
+      {
+        "profile_id": "CLASS-4-06",
+        "disease": "폐흡충증",
+        "grade": 4,
+        "clinical_clue": "민물 게·객혈",
+        "diagnosis": "객담·대변 충란, 특이항체",
+        "treatment": "Praziquantel. 뇌 침범은 전문 치료."
+      },
+      {
+        "profile_id": "SUB-P-05",
+        "disease": "주혈흡충증",
+        "grade": 4,
+        "clinical_clue": "민물 접촉·혈뇨",
+        "diagnosis": "소변·대변 충란, 여행자 혈청검사",
+        "treatment": "Praziquantel. 최근 노출은 성충 성숙 시기를 고려하여 치료·재평가."
+      },
+      {
+        "profile_id": "SUB-P-06",
+        "disease": "광동주혈선충증",
+        "grade": 4,
+        "clinical_clue": "생달팽이·호산구성 수막염",
+        "diagnosis": "뇌척수액 호산구·특이 PCR",
+        "treatment": "진통·뇌압 조절, Corticosteroid 고려. Albendazole 사용은 전문 판단."
+      },
+      {
+        "profile_id": "SUB-P-07",
+        "disease": "악구충증",
+        "grade": 4,
+        "clinical_clue": "생민물고기·이동성 종창",
+        "diagnosis": "노출력·혈청검사, 유충 확인 시 확진",
+        "treatment": "피부형 Albendazole 또는 Ivermectin 고려; 안구·중추신경계 침범은 전문 치료."
+      }
+    ]
+  },
+  {
+    "id": "INF-COMP-25",
+    "title": "가피·진드기 질환",
+    "profile_ids": [
+      "CLASS-3-10",
+      "CLASS-3-25",
+      "CLASS-3-21",
+      "CLASS-1-09",
+      "CLASS-1-11"
+    ],
+    "display_fields": [
+      "disease",
+      "grade",
+      "clinical_clue",
+      "diagnosis",
+      "treatment"
+    ],
+    "compact_rows": [
+      {
+        "profile_id": "CLASS-3-10",
+        "disease": "쯔쯔가무시증",
+        "grade": 3,
+        "clinical_clue": "털진드기·가피·발진",
+        "diagnosis": "특이항체(IFA), 가피·혈액 PCR",
+        "treatment": "일반: Doxycycline."
+      },
+      {
+        "profile_id": "CLASS-3-25",
+        "disease": "중증열성혈소판감소증후군(SFTS)",
+        "grade": 3,
+        "clinical_clue": "참진드기·백혈구/혈소판감소·위장증상",
+        "diagnosis": "혈액 RT-PCR",
+        "treatment": "집중 지지치료. 확립된 국내 표준 특이치료 없음."
+      },
+      {
+        "profile_id": "CLASS-3-21",
+        "disease": "라임병",
+        "grade": 3,
+        "clinical_clue": "이동홍반",
+        "diagnosis": "전형적 이동홍반은 임상진단, 그 외 2단계 혈청검사",
+        "treatment": "Doxycycline 또는 Amoxicillin/Cefuroxime. 임신 Amoxicillin 등. 중증 신경·심장 침범 Ceftriaxone 고려."
+      },
+      {
+        "profile_id": "CLASS-1-09",
+        "disease": "탄저",
+        "grade": 1,
+        "clinical_clue": "무통성 검은 가피·주변 부종",
+        "diagnosis": "병변·혈액 배양/PCR",
+        "treatment": "국소 피부형은 Ciprofloxacin 또는 Doxycycline. 전신형은 IV 병합요법 및 항독소 고려."
+      },
+      {
+        "profile_id": "CLASS-1-11",
+        "disease": "야토병",
+        "grade": 1,
+        "clinical_clue": "토끼·궤양·림프절염",
+        "diagnosis": "PCR·혈청검사, 배양은 검사실 사전 통보",
+        "treatment": "Gentamicin, Ciprofloxacin 또는 Doxycycline을 중증도에 따라 선택."
+      }
+    ]
+  }
+]

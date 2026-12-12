@@ -1,0 +1,39 @@
+[
+  {
+    "exam_ids": [
+      "2025-03",
+      "2026-M1-14",
+      "2026-M2-16"
+    ],
+    "law": "의료법",
+    "candidate": "금고 이상 실형에 따른 결격사유 및 필요적 면허취소; 재교부 제한 3년과 결격 5년 교차",
+    "status": "implemented_source_checked_target_pending",
+    "question_ids": [
+      "MED-178",
+      "MED-179",
+      "MED-180"
+    ]
+  },
+  {
+    "exam_ids": [
+      "2026-JUL-09"
+    ],
+    "law": "의료법",
+    "candidate": "공중보건의사 배치기관 외 고용의 최초 위반 제재",
+    "status": "implemented_source_checked_target_pending",
+    "question_ids": [
+      "MED-181"
+    ]
+  },
+  {
+    "exam_ids": [
+      "2026-M1-15"
+    ],
+    "law": "의료법",
+    "candidate": "특정 약국과 담합 및 금품수수의 적용 규정과 처분",
+    "status": "implemented_source_checked_target_pending",
+    "question_ids": [
+      "MED-182"
+    ]
+  }
+]

@@ -1,0 +1,152 @@
+{
+  "KDCA_REPORT": {
+    "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000287234",
+    "title": "감염병 신고를 위한 진단기준 고시",
+    "scope": "신고기준 검색 결과 확인, 전체 본문 재대조 필요"
+  },
+  "KDCA_2026": {
+    "url": "https://www.kdca.go.kr/kdca/2861/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjU1JTJGMzExMDczJTJGYXJ0Y2xWaWV3LmRvJTNG",
+    "title": "2026 법정감염병 진단·신고기준 지침",
+    "scope": "발간 확인, 전 질환 개별 항목 대조 필요"
+  },
+  "KDCA_LAB": {
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20260723171016500&q_bbsSn=1001&q_clsfNo=-1",
+    "title": "법정감염병 진단검사 통합지침 제5판",
+    "scope": "발간 확인"
+  },
+  "KDCA_TB": {
+    "url": "https://dportal.kdca.go.kr/pot/bbs/BD_selectBbs.do?q_bbsDocNo=20240131171500902&q_bbsSn=1001&q_clsfNo=-1",
+    "title": "결핵 진료지침 5판",
+    "scope": "BPaLM 개정 공지 확인; 세부 요법 재대조"
+  },
+  "KDCA_MAL": {
+    "url": "https://www.kdca.go.kr/bbs/kdca/55/307327/download.do",
+    "title": "2026 말라리아 관리지침",
+    "scope": "치료 알고리즘·임신 권고 발췌 확인"
+  },
+  "STI": {
+    "url": "https://stiguide.kr/",
+    "title": "성매개감염 진료지침 2023",
+    "scope": "지침 및 임질 치료 변경사항 확인"
+  },
+  "KDCA_STI": {
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6678",
+    "title": "국가건강정보포털 성매개감염병",
+    "scope": "법정·비법정 성매개감염병 구분 확인"
+  },
+  "VHF": {
+    "url": "https://www.kdca.go.kr/bbs/kdca/55/310183/download.do",
+    "title": "2026.8 바이러스성출혈열 대응지침",
+    "scope": "발간·대상 질환 확인; 개별 치료 재대조"
+  },
+  "IDSA_AMR": {
+    "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+    "title": "IDSA 2026 내성 그람음성균 치료 지침",
+    "scope": "미국 지침, 국내 가용성 및 상세 권고 재대조"
+  },
+  "CDC_AURIS": {
+    "url": "https://www.cdc.gov/candida-auris/hcp/clinical-care/index.html",
+    "title": "CDC Candida auris 치료",
+    "scope": "초기 항진균제 및 집락화 치료 제외 확인; 국제 참고"
+  },
+  "CDC_PLAGUE": {
+    "url": "https://www.cdc.gov/plague/hcp/clinical-care/",
+    "title": "CDC 페스트 치료",
+    "scope": "초기 치료 확인; 국제 참고"
+  },
+  "KDCA_PARASITE": {
+    "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5420",
+    "title": "해외유입기생충감염증",
+    "scope": "9종 감시 범주 확인"
+  },
+  "LAW_DESIGNATION": {
+    "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000280052",
+    "title": "질병관리청장이 지정하는 감염병의 종류 고시",
+    "scope": "니파·엠폭스·COVID-19·칸디다 오리스 지정 확인"
+  },
+  "SENTINEL26": {
+    "url": "https://www.kdca.go.kr/bbs/kdca/55/304693/download.do",
+    "title": "2026 표본감시 지침",
+    "scope": "감시 범주와 세부 목록 확인"
+  },
+  "PARASITE26": {
+    "url": "https://www.kdca.go.kr/bbs/kdca/55/306016/download.do",
+    "title": "2026 기생충감염병 관리지침",
+    "scope": "해외유입 11종 확인"
+  },
+  "YB_DIARRHEA": {
+    "url": "https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-diarrhea.html",
+    "title": "CDC Yellow Book 2026: Post-Travel Diarrhea",
+    "scope": "일부 장관 원충 치료 및 검사 대조"
+  },
+  "YB_PARASITE": {
+    "url": "https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-parasitic-disease.html",
+    "title": "CDC Yellow Book 2026: Post-Travel Parasitic Disease",
+    "scope": "여행력 및 임상 감별 참고"
+  },
+  "Q_DX": {
+    "url": "https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html",
+    "title": "CDC Q fever diagnosis",
+    "scope": "짝혈청 및 PCR 대조"
+  },
+  "Q_TX": {
+    "url": "https://www.cdc.gov/q-fever/hcp/clinical-guidance/",
+    "title": "CDC Q fever treatment",
+    "scope": "급성·지속성·임신 치료 대조"
+  },
+  "MYCO26": {
+    "url": "https://www.kdca.go.kr/bbs/kdca/55/303979/download.do",
+    "title": "소아청소년 마이코플라스마 폐렴균 감염증 진료지침 2026",
+    "scope": "발간 및 내성 관련 서론 확인; 세부 권고 재대조"
+  },
+  "MYCO24": {
+    "url": "https://www.kha.or.kr/kha_busan/busan-notice.do?articleNo=43230&attachNo=365254&mode=download",
+    "title": "소아 마크로라이드 불응성 치료지침 안내 2024",
+    "scope": "48~72시간 불응 및 2차약제 대조"
+  },
+  "KASL_HBV26": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430407/",
+    "title": "대한간학회 2026 B형간염 진료지침",
+    "scope": "임신 치료 및 수직감염 예방 권고 발췌 확인"
+  },
+  "KASL_HCV25": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835810/",
+    "title": "대한간학회 2025 C형간염 진료지침",
+    "scope": "초치료 기간, 비대상성 간경변 금기 및 단순화 치료 대상 확인"
+  },
+  "HIV_KR21": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34405598/",
+    "title": "대한에이즈학회 2021 HIV 진료지침",
+    "scope": "국내 지침 발간 및 범위 확인; 세부 본문 재대조 필요"
+  },
+  "HIV_NIH_PREG26": {
+    "url": "https://clinicalinfo.hiv.gov/en/guidelines/perinatal/recommendations-arv-drugs-pregnancy-initial-use-antiretroviral-therapy",
+    "title": "NIH 2026 임신 HIV 지침",
+    "scope": "초치료 권고 발췌 확인; 미국 지침"
+  },
+  "HIV_NIH_PCP26": {
+    "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+    "title": "NIH 2026 폐포자충 폐렴 지침",
+    "scope": "일차예방 조건과 약제 확인; 미국 지침"
+  },
+  "STI_KR23_GC": {
+    "url": "https://stiguide.kr/wp-content/uploads/2023/04/Korean_STI_Guidelines_2023.pdf",
+    "title": "국내 성매개감염 진료지침 2023",
+    "scope": "임균 치료 표 발췌 확인"
+  },
+  "STI_CDC_PREG": {
+    "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm",
+    "title": "CDC 임신 매독 지침",
+    "scope": "Penicillin 탈감작 권고 확인; 미국 지침"
+  },
+  "AMR_IDSA26": {
+    "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+    "title": "IDSA 2026 내성 그람음성균 지침",
+    "scope": "CRAB 치료 및 MBL 녹농균 관련 권고 발췌 확인; 국내 가용성 미확인"
+  },
+  "BABESIA_CDC26": {
+    "url": "https://www.cdc.gov/babesiosis/hcp/clinical-care/index.html",
+    "title": "CDC Clinical Care of Babesiosis (2026-11-12)",
+    "scope": "치료, 임신 및 중증 교환수혈 확인; 국내 가용성 미확인"
+  }
+}

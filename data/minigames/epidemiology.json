@@ -1,0 +1,2226 @@
+{
+  "records": [
+    {
+      "id": "EPI-001",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "한 시점에 주민의 흡연 여부와 천식 유무를 동시에 조사했다. 연구설계는?",
+      "answer": "단면연구",
+      "answer_code": "EPI-001",
+      "options": [
+        "단면연구",
+        "코호트 연구",
+        "환자-대조군 연구",
+        "환자-교차설계"
+      ],
+      "explanation": "노출과 결과를 동일 시점에 측정한다. 시간적 선후관계 파악이 어렵다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-002",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "폐암 환자와 폐암이 없는 대조군을 모집해 과거 흡연력을 비교한다. 연구설계는?",
+      "answer": "환자-대조군 연구",
+      "answer_code": "EPI-002",
+      "options": [
+        "환자-대조군 연구",
+        "전향적 코호트 연구",
+        "단면연구",
+        "생태학적 연구"
+      ],
+      "explanation": "질병 유무로 선정한 후 과거 노출을 비교한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-003",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "현재 건강한 흡연자와 비흡연자를 10년간 추적하여 폐암 발생을 비교한다. 해당하는 개념은?",
+      "answer": "전향적 코호트 연구",
+      "answer_code": "EPI-003",
+      "options": [
+        "전향적 코호트 연구",
+        "환자-대조군 연구",
+        "단면연구",
+        "생태학적 연구"
+      ],
+      "explanation": "노출을 기준으로 집단을 나눈 뒤 발생을 추적한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-004",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "1990년 직원 명부로 노출군과 비노출군을 정하고 2020년까지 이미 발생한 암을 기록으로 비교한다. 해당하는 개념은?",
+      "answer": "후향적 코호트 연구",
+      "answer_code": "EPI-004",
+      "options": [
+        "후향적 코호트 연구",
+        "환자-대조군 연구",
+        "전향적 코호트 연구",
+        "단면연구"
+      ],
+      "explanation": "과거 노출 시점을 기준으로 코호트를 구성하고 이미 발생한 결과를 확인한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-005",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "국가별 평균 소금 섭취량과 뇌졸중 사망률의 관련성을 분석한다. 해당하는 개념은?",
+      "answer": "생태학적 연구",
+      "answer_code": "EPI-005",
+      "options": [
+        "생태학적 연구",
+        "단면연구",
+        "환자-대조군 연구",
+        "코호트 내 환자-대조군 연구"
+      ],
+      "explanation": "분석 단위가 개인이 아닌 국가이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-006",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "등록 코호트에서 치매가 발생할 때마다 같은 시점에 아직 치매가 없는 사람을 대조군으로 뽑아 저장 검체를 비교한다. 해당하는 개념은?",
+      "answer": "코호트 내 환자-대조군 연구",
+      "answer_code": "EPI-006",
+      "options": [
+        "코호트 내 환자-대조군 연구",
+        "환자-코호트 연구",
+        "환자-교차설계",
+        "패널 연구"
+      ],
+      "explanation": "발생 시점의 위험집합에서 대조군을 표집한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-01",
+          "display_exam": "2026 국시",
+          "topic": "코호트 내 환자-대조군 연구",
+          "number": 68
+        }
+      ],
+      "confusion_options": [
+        "반복 단면연구"
+      ]
+    },
+    {
+      "id": "EPI-007",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "코호트 시작 시 무작위 서브코호트를 추출하고 이후 발생한 모든 암 환자와 비교한다. 해당하는 개념은?",
+      "answer": "환자-코호트 연구",
+      "answer_code": "EPI-007",
+      "options": [
+        "환자-코호트 연구",
+        "코호트 내 환자-대조군 연구",
+        "환자-교차설계",
+        "단면연구"
+      ],
+      "explanation": "시작 시 뽑은 서브코호트를 여러 결과에 활용할 수 있다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "반복 단면연구",
+        "패널 연구"
+      ]
+    },
+    {
+      "id": "EPI-008",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "심근경색 환자 자신의 발병 직전 과격한 운동 여부를 평소 다른 시간대와 비교한다. 해당하는 개념은?",
+      "answer": "환자-교차설계",
+      "answer_code": "EPI-008",
+      "options": [
+        "환자-교차설계",
+        "교차 임상시험",
+        "환자-대조군 연구",
+        "환자-코호트 연구"
+      ],
+      "explanation": "일시적 노출과 급성 사건의 관계를 자기 자신을 대조로 평가한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "코호트 내 환자-대조군 연구",
+        "반복 단면연구",
+        "패널 연구"
+      ]
+    },
+    {
+      "id": "EPI-009",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "동일한 주민 표본을 매년 조사하여 개인별 건강행동 변화 추이를 확인한다. 해당하는 개념은?",
+      "answer": "패널 연구",
+      "answer_code": "EPI-009",
+      "options": [
+        "패널 연구",
+        "반복 단면연구",
+        "생태학적 연구",
+        "환자-교차설계"
+      ],
+      "explanation": "같은 표본의 특성을 반복 측정한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "환자-코호트 연구"
+      ]
+    },
+    {
+      "id": "EPI-010",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "매년 새로운 주민 표본을 뽑아 흡연율 변화를 조사한다. 해당하는 개념은?",
+      "answer": "반복 단면연구",
+      "answer_code": "EPI-010",
+      "options": [
+        "반복 단면연구",
+        "패널 연구",
+        "환자-코호트 연구",
+        "환자-교차설계"
+      ],
+      "explanation": "조사 시점마다 다른 표본을 사용한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-011",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "환자를 무작위로 신약 또는 위약에 배정해 치료 효과를 비교한다. 해당하는 개념은?",
+      "answer": "무작위 대조시험",
+      "answer_code": "EPI-011",
+      "options": [
+        "무작위 대조시험",
+        "전향적 코호트 연구",
+        "환자-대조군 연구",
+        "생태학적 연구"
+      ],
+      "explanation": "연구자가 중재를 무작위 배정한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-012",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "학교 단위로 무작위 배정해 금연교육 효과를 평가한다. 해당하는 개념은?",
+      "answer": "군집 무작위시험",
+      "answer_code": "EPI-012",
+      "options": [
+        "군집 무작위시험",
+        "개인 무작위시험",
+        "환자-교차설계",
+        "생태학적 연구"
+      ],
+      "explanation": "무작위 배정 단위가 학교 집단이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-013",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "각 환자가 두 약물을 무작위 순서로 모두 투여받고 사이에 휴약기를 둔다. 해당하는 개념은?",
+      "answer": "교차 임상시험",
+      "answer_code": "EPI-013",
+      "options": [
+        "교차 임상시험",
+        "환자-교차설계",
+        "평행군 임상시험",
+        "환자-코호트 연구"
+      ],
+      "explanation": "동일 환자가 두 중재를 순서대로 받는다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-014",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "질환 환자가 건강한 대조군보다 과거 농약 노출을 더 상세히 기억한다. 해당하는 개념은?",
+      "answer": "회상편향",
+      "answer_code": "EPI-014",
+      "options": [
+        "회상편향",
+        "면담자편향",
+        "버크슨 편향",
+        "조기발견 편향"
+      ],
+      "explanation": "질병 유무에 따라 과거 노출 기억이 다르다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "기간차이 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-015",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "면담자가 환자군임을 알고 과거 노출에 대해 더 많은 유도질문을 한다. 해당하는 개념은?",
+      "answer": "면담자편향",
+      "answer_code": "EPI-015",
+      "options": [
+        "면담자편향",
+        "회상편향",
+        "무응답 편향",
+        "기간차이 편향"
+      ],
+      "explanation": "조사자의 질문 방식이 집단별로 다르다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "버크슨 편향",
+        "조기발견 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-016",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "비만 연구에서 참여자가 체중을 실제보다 낮게 보고한다. 해당하는 개념은?",
+      "answer": "측정편향",
+      "answer_code": "EPI-016",
+      "options": [
+        "측정편향",
+        "버크슨 편향",
+        "조기발견 편향",
+        "출판편향"
+      ],
+      "explanation": "자가보고 측정이 체계적으로 왜곡된다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-017",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "입원할 확률이 두 질환의 유무에 따라 달라 병원 환자만 분석하자 관련성이 왜곡됐다. 해당하는 개념은?",
+      "answer": "버크슨 편향",
+      "answer_code": "EPI-017",
+      "options": [
+        "버크슨 편향",
+        "회상편향",
+        "기간차이 편향",
+        "출판편향"
+      ],
+      "explanation": "입원에 의한 대상자 선택이 연관성을 왜곡한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "조기발견 편향",
+        "과다진단 편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-018",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "고소득층이 설문에 더 자주 응답하여 소득분포가 실제와 달라졌다. 해당하는 개념은?",
+      "answer": "무응답 편향",
+      "answer_code": "EPI-018",
+      "options": [
+        "무응답 편향",
+        "회상편향",
+        "검출편향",
+        "조기발견 편향"
+      ],
+      "explanation": "응답 여부가 연구 대상자의 특성과 관련된다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-019",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "건강이 나쁜 근로자가 퇴직하여 근로자 사망률이 일반 인구보다 낮아 보인다. 해당하는 개념은?",
+      "answer": "건강근로자 효과",
+      "answer_code": "EPI-019",
+      "options": [
+        "건강근로자 효과",
+        "호손 효과",
+        "회상편향",
+        "출판편향"
+      ],
+      "explanation": "취업·근속 과정에서 건강한 사람이 선택된다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "유병-발생 편향"
+      ]
+    },
+    {
+      "id": "EPI-020",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "연구 참여 사실을 의식한 근로자가 평소보다 손을 자주 씻는다. 해당하는 개념은?",
+      "answer": "호손 효과",
+      "answer_code": "EPI-020",
+      "options": [
+        "호손 효과",
+        "회상편향",
+        "버크슨 편향",
+        "기간차이 편향"
+      ],
+      "explanation": "관찰받는다는 사실이 행동을 변화시킨다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "조기발견 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향"
+      ]
+    },
+    {
+      "id": "EPI-021",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "위험인자가 있는 사람에게만 검사를 자주 시행해 질환이 더 많이 발견됐다. 해당하는 개념은?",
+      "answer": "검출편향",
+      "answer_code": "EPI-021",
+      "options": [
+        "검출편향",
+        "회상편향",
+        "출판편향",
+        "무응답 편향"
+      ],
+      "explanation": "검사 강도 차이가 진단 확률을 변화시킨다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-022",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "효과가 없는 연구가 학술지에 실리지 않아 메타분석 효과가 과대평가됐다. 해당하는 개념은?",
+      "answer": "출판편향",
+      "answer_code": "EPI-022",
+      "options": [
+        "출판편향",
+        "회상편향",
+        "버크슨 편향",
+        "기간차이 편향"
+      ],
+      "explanation": "결과의 방향이나 유의성에 따라 출판 가능성이 다르다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "조기발견 편향",
+        "과다진단 편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-023",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "선별검사 후 진단부터 사망까지 기간은 늘었지만 실제 사망 시점은 그대로이다. 해당하는 개념은?",
+      "answer": "조기발견 편향",
+      "answer_code": "EPI-023",
+      "options": [
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "버크슨 편향"
+      ],
+      "explanation": "진단 시점만 앞당겨져 관찰 생존기간이 늘어난다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "회상편향",
+        "면담자편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-024",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "정기검진에서 천천히 자라는 암이 빠르게 자라는 암보다 자주 발견된다. 해당하는 개념은?",
+      "answer": "기간차이 편향",
+      "answer_code": "EPI-024",
+      "options": [
+        "기간차이 편향",
+        "조기발견 편향",
+        "과다진단 편향",
+        "회상편향"
+      ],
+      "explanation": "전임상 검출 가능 기간이 긴 질환이 선택된다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-025",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "갑상샘 초음파 검진 확대 후 암 발생률이 급증하지만 사망률은 크게 변하지 않는다. 평생 증상을 일으키지 않을 암의 발견이 원인이라면?",
+      "answer": "과다진단 편향",
+      "answer_code": "EPI-025",
+      "options": [
+        "과다진단 편향",
+        "조기발견 편향",
+        "회상편향",
+        "버크슨 편향"
+      ],
+      "explanation": "임상적으로 문제가 되지 않을 질환까지 진단하는 현상이다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-02",
+          "display_exam": "2026 국시",
+          "topic": "과다진단 편향",
+          "number": 62
+        }
+      ],
+      "confusion_options": [
+        "면담자편향",
+        "기간차이 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-026",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "검진 자원자가 비참여자보다 원래 건강관리에 적극적이어서 예후가 좋다. 해당하는 개념은?",
+      "answer": "자기선택 편향",
+      "answer_code": "EPI-026",
+      "options": [
+        "자기선택 편향",
+        "조기발견 편향",
+        "기간차이 편향",
+        "회상편향"
+      ],
+      "explanation": "참여 여부 자체가 건강 특성과 연관된다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-027",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "코호트에서 증상이 심한 노출군이 유독 많이 추적 탈락했다. 해당하는 개념은?",
+      "answer": "추적탈락 편향",
+      "answer_code": "EPI-027",
+      "options": [
+        "추적탈락 편향",
+        "출판편향",
+        "회상편향",
+        "호손 효과"
+      ],
+      "explanation": "탈락이 노출 및 결과와 관련되면 추정이 왜곡될 수 있다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "유병-발생 편향"
+      ]
+    },
+    {
+      "id": "EPI-028",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "유병 환자만 모집하자 발병 후 빠르게 사망하는 환자가 거의 포함되지 않았다. 해당하는 개념은?",
+      "answer": "유병-발생 편향",
+      "answer_code": "EPI-028",
+      "options": [
+        "유병-발생 편향",
+        "조기발견 편향",
+        "면담자편향",
+        "출판편향"
+      ],
+      "explanation": "생존한 유병 환자 중심의 표집으로 발생 환자 전체를 대표하지 못한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "회상편향",
+        "버크슨 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "호손 효과"
+      ]
+    },
+    {
+      "id": "EPI-029",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "극단적으로 혈압이 높았던 사람만 다시 측정하자 치료 없이도 평균에 가까워졌다. 해당하는 개념은?",
+      "answer": "평균으로의 회귀",
+      "answer_code": "EPI-029",
+      "options": [
+        "평균으로의 회귀",
+        "호손 효과",
+        "회상편향",
+        "검출편향"
+      ],
+      "explanation": "우연변동이 큰 극단값은 재측정 시 평균에 가까워질 수 있다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "면담자편향",
+        "버크슨 편향",
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "출판편향",
+        "유병-발생 편향"
+      ]
+    },
+    {
+      "id": "EPI-030",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "커피와 폐암의 관계가 흡연을 보정하자 사라졌다. 흡연은 커피 섭취와 관련되며 폐암 원인이다. 해당하는 개념은?",
+      "answer": "교란",
+      "answer_code": "EPI-030",
+      "options": [
+        "교란",
+        "효과변경",
+        "매개효과",
+        "회상편향"
+      ],
+      "explanation": "노출과 관련되고 결과의 원인이며 인과경로상 매개가 아닌 요인이 관계를 왜곡한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-031",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "약물의 위험비가 남성 1.0, 여성 3.0이며 두 층의 차이가 실제로 존재한다. 해당하는 개념은?",
+      "answer": "효과변경",
+      "answer_code": "EPI-031",
+      "options": [
+        "효과변경",
+        "교란",
+        "선택편향",
+        "무작위오차"
+      ],
+      "explanation": "효과가 성별에 따라 달라진다. 층별 결과를 제시한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-032",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "흡연이 염증을 유발하고 염증이 폐질환을 일으킨다. 총효과를 추정할 때 염증은?",
+      "answer": "매개변수",
+      "answer_code": "EPI-032",
+      "options": [
+        "매개변수",
+        "교란변수",
+        "효과변경 변수",
+        "선택변수"
+      ],
+      "explanation": "노출과 결과 사이 인과경로에 위치한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-033",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "흡연의 교란을 줄이기 위해 비흡연자만 연구에 포함한다. 해당하는 개념은?",
+      "answer": "제한",
+      "answer_code": "EPI-033",
+      "options": [
+        "제한",
+        "짝짓기",
+        "층화",
+        "회귀분석"
+      ],
+      "explanation": "대상자 선정 단계에서 교란변수의 값을 제한한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-034",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "환자마다 같은 나이의 대조군을 선정한다. 설계 단계의 교란 통제법은?",
+      "answer": "짝짓기",
+      "answer_code": "EPI-034",
+      "options": [
+        "짝짓기",
+        "제한",
+        "층화",
+        "표준화"
+      ],
+      "explanation": "교란변수 분포를 맞추는 표집 방법이다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-035",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "교란을 평가하기 위해 흡연 여부별로 나누어 각 층의 위험비를 계산한다. 분석 방법은?",
+      "answer": "층화",
+      "answer_code": "EPI-035",
+      "options": [
+        "층화",
+        "제한",
+        "무작위배정",
+        "눈가림"
+      ],
+      "explanation": "분석 단계에서 교란변수의 층별 결과를 비교한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-036",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "임상시험에서 알려지거나 알려지지 않은 기저 교란요인을 평균적으로 균형화하는 방법은?",
+      "answer": "무작위배정",
+      "answer_code": "EPI-036",
+      "options": [
+        "무작위배정",
+        "눈가림",
+        "표준화",
+        "제한"
+      ],
+      "explanation": "무작위배정은 확률적으로 기저 특성을 균형화한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-037",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "노출이 질병보다 먼저 발생했는지를 확인한다. 힐의 기준은?",
+      "answer": "시간적 선후관계",
+      "answer_code": "EPI-037",
+      "options": [
+        "시간적 선후관계",
+        "특이성",
+        "일관성",
+        "생물학적 경사"
+      ],
+      "explanation": "인과관계에서 원인은 결과보다 앞서야 한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "실험적 근거",
+        "생물학적 개연성",
+        "연관성의 강도",
+        "유추"
+      ]
+    },
+    {
+      "id": "EPI-038",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "흡연량이 증가할수록 폐암 위험도 증가한다. 힐의 기준은?",
+      "answer": "생물학적 경사",
+      "answer_code": "EPI-038",
+      "options": [
+        "생물학적 경사",
+        "일관성",
+        "특이성",
+        "유추"
+      ],
+      "explanation": "용량-반응 관계이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "시간적 선후관계",
+        "실험적 근거",
+        "생물학적 개연성",
+        "연관성의 강도"
+      ]
+    },
+    {
+      "id": "EPI-039",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "다른 지역과 연구설계에서도 같은 방향의 연관성이 반복 확인된다. 해당하는 개념은?",
+      "answer": "일관성",
+      "answer_code": "EPI-039",
+      "options": [
+        "일관성",
+        "시간적 선후관계",
+        "특이성",
+        "실험적 근거"
+      ],
+      "explanation": "다양한 조건에서 유사한 결과가 재현된다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "생물학적 경사",
+        "생물학적 개연성",
+        "연관성의 강도",
+        "유추"
+      ]
+    },
+    {
+      "id": "EPI-040",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "노출을 중단하도록 한 중재 연구에서 질병 발생이 감소한다. 해당하는 개념은?",
+      "answer": "실험적 근거",
+      "answer_code": "EPI-040",
+      "options": [
+        "실험적 근거",
+        "특이성",
+        "유추",
+        "일관성"
+      ],
+      "explanation": "중재에 따른 결과 변화는 인과성을 지지한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "시간적 선후관계",
+        "생물학적 경사",
+        "생물학적 개연성",
+        "연관성의 강도"
+      ]
+    },
+    {
+      "id": "EPI-041",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "알려진 병태생리 기전으로 노출과 질병의 관계를 설명할 수 있다. 해당하는 개념은?",
+      "answer": "생물학적 개연성",
+      "answer_code": "EPI-041",
+      "options": [
+        "생물학적 개연성",
+        "생물학적 경사",
+        "특이성",
+        "시간적 선후관계"
+      ],
+      "explanation": "기전이 의학·생물학 지식과 부합한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "일관성",
+        "실험적 근거",
+        "연관성의 강도",
+        "유추"
+      ]
+    },
+    {
+      "id": "EPI-042",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "질병이 있는 사람 중 검사 양성인 비율은?",
+      "answer": "민감도",
+      "answer_code": "EPI-042",
+      "options": [
+        "민감도",
+        "특이도",
+        "양성예측도",
+        "음성예측도"
+      ],
+      "explanation": "민감도=진양성/(진양성+위음성).",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-043",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "질병이 없는 사람 중 검사 음성인 비율은?",
+      "answer": "특이도",
+      "answer_code": "EPI-043",
+      "options": [
+        "특이도",
+        "민감도",
+        "양성예측도",
+        "음성예측도"
+      ],
+      "explanation": "특이도=진음성/(진음성+위양성).",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-044",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "검사 양성인 사람 가운데 실제 환자인 비율은?",
+      "answer": "양성예측도",
+      "answer_code": "EPI-044",
+      "options": [
+        "양성예측도",
+        "민감도",
+        "특이도",
+        "음성예측도"
+      ],
+      "explanation": "양성예측도=진양성/전체 양성.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-045",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "같은 민감도와 특이도를 가진 검사를 유병률이 더 높은 지역에서 시행한다. 양성예측도는?",
+      "answer": "증가",
+      "answer_code": "EPI-045",
+      "options": [
+        "증가",
+        "감소",
+        "불변",
+        "항상 100%"
+      ],
+      "explanation": "유병률이 높으면 양성 결과 중 실제 환자 비율이 높아진다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-03",
+          "display_exam": "2026 국시",
+          "topic": "증가",
+          "number": 71
+        }
+      ]
+    },
+    {
+      "id": "EPI-046",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "측정값이 높을수록 질병 가능성이 높은 검사에서 양성 기준을 낮춘다. 민감도는 일반적으로 어떻게 변하는가?",
+      "answer": "증가",
+      "answer_code": "EPI-046",
+      "options": [
+        "증가",
+        "감소",
+        "불변",
+        "항상 100%"
+      ],
+      "explanation": "양성 범위가 넓어져 위음성이 줄어든다. 특이도는 감소하는 방향이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-047",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "두 검사 중 하나만 양성이어도 양성으로 판정한다. 검사 방식은?",
+      "answer": "병렬검사",
+      "answer_code": "EPI-047",
+      "options": [
+        "병렬검사",
+        "직렬검사",
+        "무작위검사",
+        "확진검사"
+      ],
+      "explanation": "병렬검사는 민감도를 높이는 방향이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-048",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "두 검사가 모두 양성일 때만 양성으로 판정한다. 검사 방식은?",
+      "answer": "직렬검사",
+      "answer_code": "EPI-048",
+      "options": [
+        "직렬검사",
+        "병렬검사",
+        "무작위검사",
+        "단면검사"
+      ],
+      "explanation": "직렬검사는 특이도를 높이는 방향이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-049",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "같은 검사법을 반복 시행했을 때 일치하는 정도는?",
+      "answer": "신뢰도",
+      "answer_code": "EPI-049",
+      "options": [
+        "신뢰도",
+        "타당도",
+        "민감도",
+        "양성예측도"
+      ],
+      "explanation": "반복측정의 일관성을 말한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-050",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "검사 결과가 참값에 얼마나 가까운지 나타내는 개념은?",
+      "answer": "타당도",
+      "answer_code": "EPI-050",
+      "options": [
+        "타당도",
+        "신뢰도",
+        "정밀도",
+        "재현성"
+      ],
+      "explanation": "정확하게 의도한 특성을 측정하는 정도이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-051",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "유행 기간 유증상 환자 300명 중 3명이 사망했다. 이 환자군의 치명률은?",
+      "answer": "1%",
+      "answer_code": "EPI-051",
+      "options": [
+        "1%",
+        "0.03%",
+        "0.3%",
+        "10%"
+      ],
+      "explanation": "치명률=환자 중 사망자 비율=3/300.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-04",
+          "display_exam": "2026 국시",
+          "topic": "1%",
+          "number": 59
+        }
+      ]
+    },
+    {
+      "id": "EPI-052",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "질환 없이 시작한 100명 중 1년간 5명이 발병했다. 추적탈락은 없다. 누적발생률은?",
+      "answer": "5%",
+      "answer_code": "EPI-052",
+      "options": [
+        "5%",
+        "0.5%",
+        "20%",
+        "95%"
+      ],
+      "explanation": "5/100=5%.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-053",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "관찰 인년 2,000인년 동안 20건의 신규 질환이 발생했다. 발생밀도는?",
+      "answer": "1,000인년당 10건",
+      "answer_code": "EPI-053",
+      "options": [
+        "1,000인년당 10건",
+        "1,000인년당 1건",
+        "1,000인년당 20건",
+        "1,000인년당 100건"
+      ],
+      "explanation": "20/2000=0.01건/인년.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-054",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "노출군 발병위험 20%, 비노출군 10%이다. 상대위험도는?",
+      "answer": "2",
+      "answer_code": "EPI-054",
+      "options": [
+        "2",
+        "0.5",
+        "10",
+        "20"
+      ],
+      "explanation": "20%/10%=2.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-055",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "노출군 발병위험 20%, 비노출군 10%이다. 위험차는?",
+      "answer": "10%p",
+      "answer_code": "EPI-055",
+      "options": [
+        "10%p",
+        "2%p",
+        "20%p",
+        "50%p"
+      ],
+      "explanation": "20%-10%=10%p.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-056",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "노출군 발생률 24/1,000인년, 비노출군 16/1,000인년, 전체 20/1,000인년이다. 인구집단 기여위험분율은?",
+      "answer": "20%",
+      "answer_code": "EPI-056",
+      "options": [
+        "20%",
+        "16%",
+        "33%",
+        "40%"
+      ],
+      "explanation": "전체와 비노출 발생률 차이를 전체 발생률로 나눈다: (20-16)/20.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-05",
+          "display_exam": "2026 국시",
+          "topic": "20%",
+          "number": 69
+        }
+      ]
+    },
+    {
+      "id": "EPI-057",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "희귀질환 환자-대조군 연구에서 노출의 관련성을 대표하는 지표는?",
+      "answer": "오즈비(OR)",
+      "answer_code": "EPI-057",
+      "options": [
+        "오즈비(OR)",
+        "누적발생률",
+        "발생밀도",
+        "위험차"
+      ],
+      "explanation": "환자와 대조군 표집에서 노출 오즈의 비를 구한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-058",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "발생률이 일정하고 질병 평균 지속기간이 길어졌다. 다른 조건이 같다면 유병률은?",
+      "answer": "증가",
+      "answer_code": "EPI-058",
+      "options": [
+        "증가",
+        "감소",
+        "불변",
+        "항상 0"
+      ],
+      "explanation": "정상상태의 드문 질환에서는 유병률≈발생률×지속기간이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-059",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "두 지역의 연령별 사망률에 동일한 표준 인구를 적용해 비교한다. 해당하는 개념은?",
+      "answer": "직접표준화",
+      "answer_code": "EPI-059",
+      "options": [
+        "직접표준화",
+        "간접표준화",
+        "층화표집",
+        "짝짓기"
+      ],
+      "explanation": "연령별 실제 사망률에 표준 인구 가중치를 적용한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-060",
+      "game_mode": "epidemiology",
+      "law": "역학지표",
+      "case": "연령별 사망률을 구하기 어려운 소규모 지역에 표준 사망률을 적용해 기대사망수를 구한다. 해당하는 개념은?",
+      "answer": "간접표준화",
+      "answer_code": "EPI-060",
+      "options": [
+        "간접표준화",
+        "직접표준화",
+        "짝짓기",
+        "층화표집"
+      ],
+      "explanation": "관찰사망수를 기대사망수로 나누어 표준화사망비를 구할 수 있다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-061",
+      "game_mode": "epidemiology",
+      "law": "감염병 역학",
+      "case": "기초감염재생산수 8인 감염병의 전파가 마스크로 절반이 됐다. 완전한 백신의 최소 집단면역 비율은?",
+      "answer": "75%",
+      "answer_code": "EPI-061",
+      "options": [
+        "75%",
+        "50%",
+        "87.5%",
+        "25%"
+      ],
+      "explanation": "유효 재생산 잠재력 4에서 1-1/4=75%. 균질혼합 가정.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "EPIEX-06",
+          "display_exam": "2026 국시",
+          "topic": "75%",
+          "number": 60
+        }
+      ]
+    },
+    {
+      "id": "EPI-062",
+      "game_mode": "epidemiology",
+      "law": "감염병 역학",
+      "case": "공통 음식에 한 차례 노출된 뒤 잠복기 범위 내 환자가 집중 발생했다. 유행 유형은?",
+      "answer": "단일 공통감염원 유행",
+      "answer_code": "EPI-062",
+      "options": [
+        "단일 공통감염원 유행",
+        "전파성 유행",
+        "지속 공통감염원 유행",
+        "풍토병"
+      ],
+      "explanation": "단기간 공통 노출 후 환자가 집중된다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-063",
+      "game_mode": "epidemiology",
+      "law": "감염병 역학",
+      "case": "가족 내 최초 환자를 제외한 감수성 접촉자 중 새롭게 감염된 비율은?",
+      "answer": "이차발병률",
+      "answer_code": "EPI-063",
+      "options": [
+        "이차발병률",
+        "치명률",
+        "유병률",
+        "기초감염재생산수"
+      ],
+      "explanation": "가정 등 접촉 집단의 이차 전파를 평가한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-064",
+      "game_mode": "epidemiology",
+      "law": "예방전략",
+      "case": "질병이 없는 청소년에게 HPV 예방접종을 실시한다. 해당하는 개념은?",
+      "answer": "일차예방",
+      "answer_code": "EPI-064",
+      "options": [
+        "일차예방",
+        "이차예방",
+        "삼차예방",
+        "사차예방"
+      ],
+      "explanation": "질병 발생 자체를 예방한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-065",
+      "game_mode": "epidemiology",
+      "law": "예방전략",
+      "case": "무증상 주민에게 대장암 선별검사를 실시한다. 해당하는 개념은?",
+      "answer": "이차예방",
+      "answer_code": "EPI-065",
+      "options": [
+        "이차예방",
+        "일차예방",
+        "삼차예방",
+        "사차예방"
+      ],
+      "explanation": "질병을 조기에 발견하고 치료한다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-066",
+      "game_mode": "epidemiology",
+      "law": "예방전략",
+      "case": "뇌졸중 후 장애를 줄이기 위해 재활치료를 실시한다. 해당하는 개념은?",
+      "answer": "삼차예방",
+      "answer_code": "EPI-066",
+      "options": [
+        "삼차예방",
+        "일차예방",
+        "이차예방",
+        "사차예방"
+      ],
+      "explanation": "이미 발생한 질병으로 인한 장애를 줄인다.",
+      "importance": 3,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-067",
+      "game_mode": "epidemiology",
+      "law": "예방전략",
+      "case": "불필요한 검사와 과잉치료로 인한 환자 피해를 예방한다. 해당하는 개념은?",
+      "answer": "사차예방",
+      "answer_code": "EPI-067",
+      "options": [
+        "사차예방",
+        "일차예방",
+        "이차예방",
+        "삼차예방"
+      ],
+      "explanation": "의료의 과잉 및 불필요한 중재 피해를 줄인다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-068",
+      "game_mode": "epidemiology",
+      "law": "바이어스",
+      "case": "10년 전의 식습관을 두 집단 모두 잘 기억하지 못해 과거 노출 정보의 정확도가 떨어졌다. 해당하는 개념은?",
+      "answer": "기억소실",
+      "answer_code": "EPI-068",
+      "options": [
+        "기억소실",
+        "회상편향",
+        "면담자편향",
+        "출판편향"
+      ],
+      "explanation": "기억이 흐려지는 문제이다. 질병군과 대조군 간 기억의 차이를 강조하면 회상편향이다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-069",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "다른 조건이 같을 때 노출군에서 비노출군보다 질병 위험이 매우 크게 나타난다. 힐의 기준은?",
+      "answer": "연관성의 강도",
+      "answer_code": "EPI-069",
+      "options": [
+        "연관성의 강도",
+        "특이성",
+        "일관성",
+        "유추"
+      ],
+      "explanation": "연관성 크기가 인과성의 한 근거가 될 수 있으나 단독 증명은 아니다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "시간적 선후관계",
+        "생물학적 경사",
+        "실험적 근거",
+        "생물학적 개연성"
+      ]
+    },
+    {
+      "id": "EPI-070",
+      "game_mode": "epidemiology",
+      "law": "인과성",
+      "case": "유사한 화학물질에서 이미 확인된 독성 작용을 근거로 새 물질의 독성을 추론한다. 해당하는 개념은?",
+      "answer": "유추",
+      "answer_code": "EPI-070",
+      "options": [
+        "유추",
+        "일관성",
+        "특이성",
+        "생물학적 경사"
+      ],
+      "explanation": "비슷한 노출과 결과의 알려진 관계를 참고한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "시간적 선후관계",
+        "실험적 근거",
+        "생물학적 개연성",
+        "연관성의 강도"
+      ]
+    },
+    {
+      "id": "EPI-071",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "환자 100명 중 80명이 검사 양성이다. 민감도는?",
+      "answer": "80%",
+      "answer_code": "EPI-071",
+      "options": [
+        "80%",
+        "20%",
+        "100%",
+        "50%"
+      ],
+      "explanation": "질병이 있는 사람을 분모로 한다. 80/100.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-072",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "검사 양성 50명 중 실제 질병 환자는 40명이다. 양성예측도는?",
+      "answer": "80%",
+      "answer_code": "EPI-072",
+      "options": [
+        "80%",
+        "20%",
+        "40%",
+        "50%"
+      ],
+      "explanation": "검사 양성자를 분모로 한다. 40/50.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-073",
+      "game_mode": "epidemiology",
+      "law": "선별검사",
+      "case": "같은 검사를 유병률이 낮은 인구에 시행한다. 민감도·특이도가 일정하다면 음성예측도는?",
+      "answer": "증가",
+      "answer_code": "EPI-073",
+      "options": [
+        "증가",
+        "감소",
+        "불변",
+        "항상 0%"
+      ],
+      "explanation": "낮은 유병률에서는 음성 중 실제 비환자의 비율이 증가한다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-074",
+      "game_mode": "epidemiology",
+      "law": "연구설계",
+      "case": "지역 평균 흡연율과 암 사망률의 상관관계만으로 특정 개인의 흡연이 암을 일으켰다고 결론 냈다. 해당하는 개념은?",
+      "answer": "생태학적 오류",
+      "answer_code": "EPI-074",
+      "options": [
+        "생태학적 오류",
+        "회상편향",
+        "검출편향",
+        "효과변경"
+      ],
+      "explanation": "집단 수준의 관련성을 개인 수준에 그대로 적용할 수 없다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "EPI-075",
+      "game_mode": "epidemiology",
+      "law": "교란·효과변경",
+      "case": "신약 시험에서 환자와 결과 평가자 모두 배정 결과를 알지 못하도록 했다. 어떤 방법인가?",
+      "answer": "이중눈가림",
+      "answer_code": "EPI-075",
+      "options": [
+        "이중눈가림",
+        "무작위배정",
+        "제한",
+        "짝짓기"
+      ],
+      "explanation": "중재에 대한 지식이 처치·평가에 미치는 영향을 줄인다. 무작위배정과 목적이 다르다.",
+      "importance": 2,
+      "category": "epidemiology",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    }
+  ],
+  "notes": [
+    {
+      "group": "연구설계",
+      "title": "연구설계 핵심 비교",
+      "rows": [
+        [
+          "단면연구",
+          "노출과 결과를 동일 시점에 측정한다. 시간적 선후관계 파악이 어렵다."
+        ],
+        [
+          "환자-대조군 연구",
+          "질병 유무로 선정한 후 과거 노출을 비교한다."
+        ],
+        [
+          "전향적 코호트 연구",
+          "노출을 기준으로 집단을 나눈 뒤 발생을 추적한다."
+        ],
+        [
+          "후향적 코호트 연구",
+          "과거 노출 시점을 기준으로 코호트를 구성하고 이미 발생한 결과를 확인한다."
+        ],
+        [
+          "생태학적 연구",
+          "분석 단위가 개인이 아닌 국가이다."
+        ],
+        [
+          "코호트 내 환자-대조군 연구",
+          "발생 시점의 위험집합에서 대조군을 표집한다."
+        ],
+        [
+          "환자-코호트 연구",
+          "시작 시 뽑은 서브코호트를 여러 결과에 활용할 수 있다."
+        ],
+        [
+          "환자-교차설계",
+          "일시적 노출과 급성 사건의 관계를 자기 자신을 대조로 평가한다."
+        ],
+        [
+          "패널 연구",
+          "같은 표본의 특성을 반복 측정한다."
+        ],
+        [
+          "반복 단면연구",
+          "조사 시점마다 다른 표본을 사용한다."
+        ],
+        [
+          "무작위 대조시험",
+          "연구자가 중재를 무작위 배정한다."
+        ],
+        [
+          "군집 무작위시험",
+          "무작위 배정 단위가 학교 집단이다."
+        ],
+        [
+          "교차 임상시험",
+          "동일 환자가 두 중재를 순서대로 받는다."
+        ],
+        [
+          "생태학적 오류",
+          "집단 수준의 관련성을 개인 수준에 그대로 적용할 수 없다."
+        ]
+      ]
+    },
+    {
+      "group": "교란·효과변경",
+      "title": "교란·효과변경 핵심 비교",
+      "rows": [
+        [
+          "교란",
+          "노출과 관련되고 결과의 원인이며 인과경로상 매개가 아닌 요인이 관계를 왜곡한다."
+        ],
+        [
+          "효과변경",
+          "효과가 성별에 따라 달라진다. 층별 결과를 제시한다."
+        ],
+        [
+          "매개변수",
+          "노출과 결과 사이 인과경로에 위치한다."
+        ],
+        [
+          "제한",
+          "대상자 선정 단계에서 교란변수의 값을 제한한다."
+        ],
+        [
+          "짝짓기",
+          "교란변수 분포를 맞추는 표집 방법이다."
+        ],
+        [
+          "층화",
+          "분석 단계에서 교란변수의 층별 결과를 비교한다."
+        ],
+        [
+          "무작위배정",
+          "무작위배정은 확률적으로 기저 특성을 균형화한다."
+        ],
+        [
+          "이중눈가림",
+          "중재에 대한 지식이 처치·평가에 미치는 영향을 줄인다. 무작위배정과 목적이 다르다."
+        ]
+      ]
+    },
+    {
+      "group": "인과성",
+      "title": "인과성 핵심 비교",
+      "rows": [
+        [
+          "시간적 선후관계",
+          "인과관계에서 원인은 결과보다 앞서야 한다."
+        ],
+        [
+          "생물학적 경사",
+          "용량-반응 관계이다."
+        ],
+        [
+          "일관성",
+          "다양한 조건에서 유사한 결과가 재현된다."
+        ],
+        [
+          "실험적 근거",
+          "중재에 따른 결과 변화는 인과성을 지지한다."
+        ],
+        [
+          "생물학적 개연성",
+          "기전이 의학·생물학 지식과 부합한다."
+        ],
+        [
+          "연관성의 강도",
+          "연관성 크기가 인과성의 한 근거가 될 수 있으나 단독 증명은 아니다."
+        ],
+        [
+          "유추",
+          "비슷한 노출과 결과의 알려진 관계를 참고한다."
+        ]
+      ]
+    },
+    {
+      "group": "예방전략",
+      "title": "예방전략 핵심 비교",
+      "rows": [
+        [
+          "일차예방",
+          "질병 발생 자체를 예방한다."
+        ],
+        [
+          "이차예방",
+          "질병을 조기에 발견하고 치료한다."
+        ],
+        [
+          "삼차예방",
+          "이미 발생한 질병으로 인한 장애를 줄인다."
+        ],
+        [
+          "사차예방",
+          "의료의 과잉 및 불필요한 중재 피해를 줄인다."
+        ]
+      ]
+    },
+    {
+      "group": "바이어스",
+      "title": "선별검사 편향",
+      "rows": [
+        [
+          "조기발견",
+          "진단만 앞당겨짐"
+        ],
+        [
+          "기간차이",
+          "느리게 진행하는 질병이 더 자주 검출"
+        ],
+        [
+          "과다진단",
+          "평생 문제를 일으키지 않을 병까지 진단"
+        ],
+        [
+          "자기선택",
+          "검진 참여자의 원래 특성이 다름"
+        ]
+      ],
+      "answers": [
+        "조기발견 편향",
+        "기간차이 편향",
+        "과다진단 편향",
+        "자기선택 편향"
+      ]
+    },
+    {
+      "group": "바이어스",
+      "title": "선택 과정의 편향",
+      "rows": [
+        [
+          "버크슨",
+          "입원에 의한 선택"
+        ],
+        [
+          "무응답",
+          "응답자와 비응답자 차이"
+        ],
+        [
+          "추적탈락",
+          "탈락이 노출·결과와 관련"
+        ],
+        [
+          "유병-발생",
+          "장기 생존 환자가 과대표집"
+        ],
+        [
+          "건강근로자 효과",
+          "건강한 근로자가 선택됨"
+        ]
+      ],
+      "answers": [
+        "버크슨 편향",
+        "무응답 편향",
+        "추적탈락 편향",
+        "유병-발생 편향",
+        "건강근로자 효과"
+      ]
+    },
+    {
+      "group": "바이어스",
+      "title": "정보 및 기타 왜곡",
+      "rows": [
+        [
+          "회상",
+          "질병 여부에 따라 기억이 다름"
+        ],
+        [
+          "기억소실",
+          "시간 경과로 기억 정확성 감소"
+        ],
+        [
+          "면담자",
+          "조사자의 질문 차이"
+        ],
+        [
+          "측정",
+          "측정 과정의 계통오차"
+        ],
+        [
+          "검출",
+          "검사 강도 차이"
+        ],
+        [
+          "출판",
+          "결과에 따른 선택적 발표"
+        ],
+        [
+          "호손",
+          "관찰로 행동 변화"
+        ],
+        [
+          "평균으로의 회귀",
+          "극단값이 재측정 시 평균에 접근"
+        ]
+      ],
+      "answers": [
+        "회상편향",
+        "기억소실",
+        "면담자편향",
+        "측정편향",
+        "검출편향",
+        "출판편향",
+        "호손 효과",
+        "평균으로의 회귀"
+      ]
+    },
+    {
+      "group": "선별검사",
+      "title": "선별검사 핵심 공식",
+      "rows": [
+        [
+          "민감도",
+          "TP / (TP+FN)"
+        ],
+        [
+          "특이도",
+          "TN / (TN+FP)"
+        ],
+        [
+          "양성예측도",
+          "TP / (TP+FP)"
+        ],
+        [
+          "음성예측도",
+          "TN / (TN+FN)"
+        ],
+        [
+          "유병률 상승",
+          "PPV 상승, NPV 하락"
+        ],
+        [
+          "양성 기준 낮춤",
+          "민감도 ↑, 특이도 ↓ (고값 양성 검사)"
+        ],
+        [
+          "병렬검사",
+          "하나 이상 양성: 민감도 ↑ 방향"
+        ],
+        [
+          "직렬검사",
+          "모두 양성: 특이도 ↑ 방향"
+        ],
+        [
+          "신뢰도 / 타당도",
+          "일관성 / 참값과의 일치"
+        ]
+      ]
+    },
+    {
+      "group": "역학지표",
+      "title": "분모와 공식",
+      "rows": [
+        [
+          "누적발생률",
+          "신규 환자 / 초기 위험집단"
+        ],
+        [
+          "발생밀도",
+          "신규 발생 / 관찰 인시간"
+        ],
+        [
+          "치명률",
+          "질환 사망 / 해당 환자"
+        ],
+        [
+          "RR",
+          "노출군 위험 / 비노출군 위험"
+        ],
+        [
+          "위험차",
+          "노출군 위험 - 비노출군 위험"
+        ],
+        [
+          "인구집단 기여위험분율",
+          "(전체 발생률 - 비노출 발생률) / 전체 발생률"
+        ],
+        [
+          "직접표준화",
+          "표준인구 가중치 × 실제 층별률"
+        ],
+        [
+          "간접표준화",
+          "표준 층별률 × 실제 인구 → 기대사망"
+        ]
+      ]
+    },
+    {
+      "group": "감염병 역학",
+      "title": "유행 지표",
+      "rows": [
+        [
+          "집단면역 역치",
+          "균질혼합·완전백신 가정: 1-1/R"
+        ],
+        [
+          "이차발병률",
+          "감수성 접촉자 중 이차 환자 비율"
+        ],
+        [
+          "단일 공통감염원",
+          "짧은 공통노출, 환자 집중"
+        ]
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "EPIEX-01",
+      "exam": "2026 국시",
+      "scenario": "등록 코호트에서 치매 발생 시점에 연령·성별이 같은 대조군을 선정",
+      "reported_answer": "코호트 내 환자-대조군 연구",
+      "explanation": "발생 시점의 위험집합에서 대조군을 표집한다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-006",
+      "number": 68,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "EPIEX-02",
+      "exam": "2026 국시",
+      "scenario": "갑상샘암 검진 확대 후 발생률 급증, 사망률 변화 미미",
+      "reported_answer": "과다진단 편향",
+      "explanation": "임상적으로 문제가 되지 않을 질환까지 진단하는 현상이다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-025",
+      "number": 62,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "EPIEX-03",
+      "exam": "2026 국시",
+      "scenario": "유병률 15%와 40%에서 같은 검사의 양성예측도 비교",
+      "reported_answer": "증가 (약 2배)",
+      "explanation": "유병률이 높으면 양성 결과 중 실제 환자 비율이 높아진다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-045",
+      "number": 71,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "EPIEX-04",
+      "exam": "2026 국시",
+      "scenario": "유증상 환자 300명, 사망 3명",
+      "reported_answer": "1%",
+      "explanation": "치명률=환자 중 사망자 비율=3/300.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-051",
+      "number": 59,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "EPIEX-05",
+      "exam": "2026 국시",
+      "scenario": "노출군 1,200/50,000인년, 비노출군 800/50,000인년",
+      "reported_answer": "20%",
+      "explanation": "전체와 비노출 발생률 차이를 전체 발생률로 나눈다: (20-16)/20.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-056",
+      "number": 69,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "EPIEX-06",
+      "exam": "2026 국시",
+      "scenario": "R0=8, 마스크로 전파 절반 감소, 백신 효과 100%",
+      "reported_answer": "75%",
+      "explanation": "유효 재생산 잠재력 4에서 1-1/4=75%. 균질혼합 가정.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "EPI-061",
+      "number": 60,
+      "original_exam_label": "2026 국시"
+    }
+  ]
+}

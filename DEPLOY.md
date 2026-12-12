@@ -1,9 +1,9 @@
-# 나락의사 v0.6 - GitHub Pages 배포
+# 나락의사 v0.8.1 - GitHub Pages 배포
 
 ## GitHub 웹사이트에서 배포 (가장 간단함)
 
 1. GitHub에서 `narak-doctor`라는 공개 저장소를 새로 만듭니다. 이미 사용 중인 저장소가 있다면 새로 만들지 않아도 됩니다.
-2. 다운로드한 ZIP을 압축 해제합니다. `narak-doctor-v0.6` **폴더 자체가 아니라 내부 파일들**을 업로드하세요.
+2. 다운로드한 ZIP을 압축 해제합니다. `narak-doctor-v0.8.1` **폴더 자체가 아니라 내부 파일들**을 업로드하세요.
 3. 저장소에서 **Add file > Upload files**로 `index.html`, `app.js`, `engine.js`, `audio.js`, `style.css`, `data/`, `assets/`, `.nojekyll`을 저장소 최상위 경로에 넣습니다. GitHub 웹 업로더는 폴더를 통째로 끌어놓을 수도 있습니다. `.nojekyll`은 숨김 파일이므로 업로드 결과를 확인하세요.
 4. **Settings > Pages > Build and deployment**에서 **Source: Deploy from a branch**, **Branch: main**, **Folder: /(root)**를 지정하고 Save를 누릅니다.
 5. Pages 화면에 표시되는 **Visit site**로 접속하세요. 일반적인 저장소 URL은 `https://USERNAME.github.io/narak-doctor/`입니다.
@@ -17,7 +17,7 @@
 git init
 git branch -M main
 git add .
-git commit -m "Release narak-doctor v0.6"
+git commit -m "Release narak-doctor v0.8.1"
 git remote add origin https://github.com/USERNAME/narak-doctor.git
 git push -u origin main
 ```

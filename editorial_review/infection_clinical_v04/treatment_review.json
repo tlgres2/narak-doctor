@@ -1,0 +1,469 @@
+{
+  "CLASS-2-01": {
+    "rows": [
+      {
+        "label": "감수성 폐결핵",
+        "text": "2HRZE/4HR: Isoniazid, Rifampin, Pyrazinamide, Ethambutol → Isoniazid + Rifampin."
+      },
+      {
+        "label": "잠복결핵",
+        "text": "활동성 배제 후 3HR·4R·9H 중 선택."
+      },
+      {
+        "label": "다제내성",
+        "text": "Isoniazid와 Rifampin 모두 내성. 적격 환자 6개월 BPaLM; 퀴놀론 내성 시 BPaL 등 전문 요법."
+      },
+      {
+        "label": "임신",
+        "text": "활동성 결핵은 치료 지연하지 않음. Streptomycin 회피, Isoniazid와 Pyridoxine 병용. 내성결핵은 전문 평가."
+      },
+      {
+        "label": "부작용",
+        "text": "H: 신경병증, R: 체액 주황색·상호작용, Z: 고요산혈증, E: 시신경염."
+      }
+    ],
+    "source_ids": [
+      "KDCA_TB"
+    ],
+    "scope": "국내 BPaLM 공지 확인; 임신 및 약제별 상세 권고 재대조"
+  },
+  "CLASS-3-02": {
+    "rows": [
+      {
+        "label": "급성",
+        "text": "대부분 지지치료. 중증·간부전은 항바이러스제 및 이식 평가."
+      },
+      {
+        "label": "만성",
+        "text": "치료 적응증은 HBV DNA, ALT, 섬유화·간경변을 함께 평가. Entecavir, TDF 또는 TAF."
+      },
+      {
+        "label": "임신",
+        "text": "2026 국내 지침: TDF 또는 TAF 일차약제. HBV DNA ≥200,000 IU/mL이면 수직감염 예방을 위해 임신 24~32주 시작(가능하면 28주 전), 출산 후 2~12주까지."
+      },
+      {
+        "label": "신생아",
+        "text": "출생 12시간 이내 백신 + HBIG, 이후 접종 완료 및 항원·항체 확인."
+      },
+      {
+        "label": "재활성화",
+        "text": "면역억제 전 HBsAg·anti-HBc 검사, 위험에 따라 예방적 항바이러스제."
+      }
+    ],
+    "source_ids": [
+      "KASL_HBV26"
+    ],
+    "scope": "임신 권고 직접 확인; 기타 항목 개별 재대조"
+  },
+  "CLASS-3-04": {
+    "rows": [
+      {
+        "label": "초치료",
+        "text": "간경변 없음 또는 대상성 간경변: Glecaprevir/Pibrentasvir 8주 또는 Sofosbuvir/Velpatasvir 12주."
+      },
+      {
+        "label": "비대상성 간경변",
+        "text": "Protease inhibitor 금기. Sofosbuvir/Velpatasvir 기반 전문 요법."
+      },
+      {
+        "label": "치료 전",
+        "text": "HBV 중복감염, 약물상호작용, 임신, 이전 치료 여부 확인."
+      },
+      {
+        "label": "치료 후",
+        "text": "종료 12주 후 HCV RNA로 SVR12 평가. 간경변 환자는 간암 감시 지속."
+      }
+    ],
+    "source_ids": [
+      "KASL_HCV25"
+    ],
+    "scope": "국내 초치료 및 금기 권고 확인; 특수군 세부 요법 재대조"
+  },
+  "CLASS-3-15": {
+    "rows": [
+      {
+        "label": "초치료",
+        "text": "모든 HIV 감염인에게 ART. Bictegravir/TAF/FTC 또는 Dolutegravir + 두 NRTI 등."
+      },
+      {
+        "label": "HBV 동반",
+        "text": "Tenofovir + Emtricitabine 또는 Lamivudine을 포함. HBV 활성 약제 중단 주의."
+      },
+      {
+        "label": "임신",
+        "text": "미국 2026 지침: 과거 CAB-LA PrEP 노출이 없는 초치료 환자는 Dolutegravir 또는 Bictegravir + Tenofovir 포함 두 NRTI 권고. 국내 적용 별도 확인."
+      },
+      {
+        "label": "PCP 예방",
+        "text": "ART 미사용·시작 시 CD4 <200: TMP-SMX. ART 중 CD4 <100 또는 100~200이면서 HIV RNA 지속 검출 시 예방."
+      },
+      {
+        "label": "기회감염",
+        "text": "PCP: TMP-SMX, 저산소증 심하면 Corticosteroid 병합. 톡소포자충 뇌염: Pyrimethamine + Sulfadiazine + Leucovorin 또는 TMP-SMX. 중추신경계 기회감염에서는 ART 시작 시점 별도 판단."
+      }
+    ],
+    "source_ids": [
+      "HIV_KR21",
+      "HIV_NIH_PREG26",
+      "HIV_NIH_PCP26"
+    ],
+    "scope": "임신 및 PCP 예방 미국 지침 직접 확인; 국내 세부 적용 재대조"
+  },
+  "CLASS-4-09": {
+    "rows": [
+      {
+        "label": "생식기·직장",
+        "text": "Ceftriaxone 500 mg IM/IV 또는 1 g IV 단회."
+      },
+      {
+        "label": "대체",
+        "text": "Spectinomycin 2 g IM 단회 또는 Gentamicin 240 mg IM + Azithromycin 2 g PO 단회."
+      },
+      {
+        "label": "인두·임신",
+        "text": "국내 지침상 Ceftriaxone 권고, 표준 대체요법 없음."
+      },
+      {
+        "label": "파종성",
+        "text": "Ceftriaxone 1 g IM/IV 매일, 국내 지침 최소 10일."
+      },
+      {
+        "label": "클라미디아 미배제",
+        "text": "Doxycycline 추가, 임신은 Azithromycin."
+      },
+      {
+        "label": "실패",
+        "text": "배양 및 감수성검사, 재감염 평가 및 파트너 치료."
+      }
+    ],
+    "source_ids": [
+      "STI_KR23_GC"
+    ],
+    "scope": "국내 임균 치료 표 직접 확인; 동반감염 세부 권고 재대조"
+  },
+  "CLASS-3-27": {
+    "rows": [
+      {
+        "label": "조기",
+        "text": "Benzathine penicillin G 240만 단위 IM 1회."
+      },
+      {
+        "label": "후기 잠복·기간 불명",
+        "text": "동일 용량 주 1회 총 3회."
+      },
+      {
+        "label": "신경·안구",
+        "text": "Aqueous crystalline penicillin G IV 10~14일."
+      },
+      {
+        "label": "비임신 알레르기",
+        "text": "조기 Doxycycline 14일, 후기 잠복 28일 고려."
+      },
+      {
+        "label": "임신",
+        "text": "Penicillin만 확립된 태아감염 예방 치료. 알레르기면 탈감작 후 투여."
+      },
+      {
+        "label": "추적",
+        "text": "RPR 역가로 반응 평가. Jarisch–Herxheimer 반응은 약물 알레르기와 구별."
+      }
+    ],
+    "source_ids": [
+      "STI",
+      "STI_CDC_PREG"
+    ],
+    "scope": "임신 탈감작 국제 권고 확인; 병기별 국내 표 재대조"
+  },
+  "CLASS-2-20": {
+    "rows": [
+      {
+        "label": "공통",
+        "text": "집락화 치료 불필요. 감염부위·감수성·카바페넴분해효소 확인."
+      },
+      {
+        "label": "KPC",
+        "text": "Meropenem/vaborbactam, Ceftazidime/avibactam, Imipenem/relebactam 등."
+      },
+      {
+        "label": "MBL",
+        "text": "Aztreonam 기반 전략 또는 Cefiderocol 등 전문 선택."
+      },
+      {
+        "label": "OXA-48 유사",
+        "text": "Ceftazidime/avibactam 등 감수성 기반 선택."
+      }
+    ],
+    "source_ids": [
+      "AMR_IDSA26"
+    ],
+    "scope": "국제 지침 참고; CRE 세부 권고 및 국내 가용성 재대조"
+  },
+  "CLASS-4-16": {
+    "rows": [
+      {
+        "label": "공통",
+        "text": "MRPA와 DTR 녹농균은 동일 정의가 아님. 감수성 확인."
+      },
+      {
+        "label": "DTR 침습감염",
+        "text": "Ceftolozane/tazobactam, Ceftazidime/avibactam, Imipenem/relebactam 등 활성 약제."
+      },
+      {
+        "label": "MBL 생성",
+        "text": "Cefiderocol 우선 고려(국제 지침). 국내 가용성 확인."
+      }
+    ],
+    "source_ids": [
+      "AMR_IDSA26"
+    ],
+    "scope": "MBL 녹농균 권고 직접 확인; 국내 가용성 미확인"
+  },
+  "CLASS-4-17": {
+    "rows": [
+      {
+        "label": "공통",
+        "text": "MRAB와 CRAB 구별. 집락화 배제."
+      },
+      {
+        "label": "침습성 CRAB",
+        "text": "2026 IDSA: Sulbactam/durlobactam + Carbapenem 우선."
+      },
+      {
+        "label": "약제 미확보",
+        "text": "고용량 Ampicillin/sulbactam + 다른 활성 약제는 확보 전 임시 대안. 감수성·국내 가용성 확인."
+      }
+    ],
+    "source_ids": [
+      "AMR_IDSA26"
+    ],
+    "scope": "침습성 CRAB 권고 직접 확인; 국내 가용성 미확인"
+  },
+  "CLASS-4-14": {
+    "rows": [
+      {
+        "label": "감염",
+        "text": "Linezolid 또는 감수성 기반 고용량 Daptomycin. 균혈증은 감염원 제거 및 추적 배양."
+      },
+      {
+        "label": "집락화",
+        "text": "항생제 불필요."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-4-15": {
+    "rows": [
+      {
+        "label": "농양",
+        "text": "절개배농 우선. 필요시 TMP-SMX 등 감수성 기반 치료."
+      },
+      {
+        "label": "균혈증",
+        "text": "Vancomycin 또는 Daptomycin, 추적 배양 및 심내막염 평가."
+      },
+      {
+        "label": "폐렴",
+        "text": "Vancomycin 또는 Linezolid. Daptomycin은 폐렴에 사용하지 않음."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-4-10": {
+    "rows": [
+      {
+        "label": "일반",
+        "text": "Doxycycline 7일. 대체 Azithromycin 단회."
+      },
+      {
+        "label": "임신",
+        "text": "Azithromycin 단회; 대체 Amoxicillin 7일. 치료 후 완치 검사."
+      },
+      {
+        "label": "성병성 림프육아종",
+        "text": "Doxycycline 21일 등 별도 요법. 파트너 평가."
+      }
+    ],
+    "source_ids": [
+      "STI"
+    ],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-4-12": {
+    "rows": [
+      {
+        "label": "초발",
+        "text": "Acyclovir, Valacyclovir 또는 Famciclovir 7~10일."
+      },
+      {
+        "label": "재발",
+        "text": "증상 초기에 단기 치료 또는 빈번한 재발 시 억제요법."
+      },
+      {
+        "label": "임신",
+        "text": "36주부터 억제요법 고려. 분만 시 병변·전구증상이 있으면 제왕절개 평가."
+      },
+      {
+        "label": "중증·신생아",
+        "text": "IV Acyclovir 및 전문 치료."
+      }
+    ],
+    "source_ids": [
+      "STI"
+    ],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-3-05": {
+    "rows": [
+      {
+        "label": "국내 삼일열",
+        "text": "Chloroquine + Primaquine; 근치치료 전 G6PD 확인."
+      },
+      {
+        "label": "해외유입",
+        "text": "원충·지역 내성에 맞춰 ACT 등 선택."
+      },
+      {
+        "label": "중증",
+        "text": "IV Artesunate 후 완전한 경구 치료."
+      },
+      {
+        "label": "임신",
+        "text": "국내 삼일열 Chloroquine. Primaquine·Tafenoquine 금기; 해외유입은 원충·내성·임신에 따라 선택."
+      }
+    ],
+    "source_ids": [
+      "KDCA_MAL"
+    ],
+    "scope": "기존 국내 2026 지침 확인 범위 승계; 세부 해외유입 임신 요법 재대조"
+  },
+  "CLASS-2-14": {
+    "rows": [
+      {
+        "label": "환자",
+        "text": "Ceftriaxone 즉시 투여, 비말격리."
+      },
+      {
+        "label": "접촉자",
+        "text": "Rifampin, Ceftriaxone 또는 감수성에 따라 Ciprofloxacin. 임신은 Ceftriaxone 선호."
+      },
+      {
+        "label": "주의",
+        "text": "예방접종 여부와 별개로 적격 밀접접촉자는 예방요법."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-2-02": {
+    "rows": [
+      {
+        "label": "일반",
+        "text": "대부분 지지치료. 고위험 환자는 조기 경구 Acyclovir 또는 Valacyclovir."
+      },
+      {
+        "label": "중증·면역저하",
+        "text": "IV Acyclovir."
+      },
+      {
+        "label": "임신 노출",
+        "text": "면역 여부 확인, 적격 감수성 고위험군은 VZV 면역글로불린. 임신 중 생백신 금기."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-3-13": {
+    "rows": [
+      {
+        "label": "노출 직후",
+        "text": "상처를 비누와 물로 충분히 세척, 노출 위험 평가."
+      },
+      {
+        "label": "미접종자",
+        "text": "백신 및 적응증에 따라 광견병 면역글로불린을 상처 주변 침윤."
+      },
+      {
+        "label": "기접종자",
+        "text": "추가 백신, 면역글로불린 불필요."
+      },
+      {
+        "label": "발병 후",
+        "text": "집중 지지치료; 예방이 핵심."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-3-10": {
+    "rows": [
+      {
+        "label": "일반",
+        "text": "Doxycycline."
+      },
+      {
+        "label": "임신",
+        "text": "Azithromycin."
+      },
+      {
+        "label": "중증",
+        "text": "Doxycycline + Azithromycin 병합을 전문의 판단으로 고려."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "CLASS-3-07": {
+    "rows": [
+      {
+        "label": "항생제",
+        "text": "Doxycycline + Ceftazidime 등 즉시 투여."
+      },
+      {
+        "label": "특수처치",
+        "text": "괴사성 연조직 감염 의심 시 신속한 수술 평가 및 감염원 제거."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "SUB-G-17": {
+    "rows": [
+      {
+        "label": "침습성",
+        "text": "Metronidazole 또는 Tinidazole 후 Paromomycin 등 장내강 약제."
+      },
+      {
+        "label": "무증상 장내 감염",
+        "text": "장내강 약제만."
+      },
+      {
+        "label": "간농양",
+        "text": "대부분 약물 치료; 파열 위험·불응 등에서 배액 고려."
+      }
+    ],
+    "source_ids": [
+      "YB_DIARRHEA"
+    ],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  },
+  "SUB-R-08": {
+    "rows": [
+      {
+        "label": "일차",
+        "text": "Azithromycin 등 Macrolide."
+      },
+      {
+        "label": "48~72시간 불응",
+        "text": "진단·중증도 재평가. 연령과 위험에 따라 Doxycycline 또는 Levofloxacin 등 고려."
+      },
+      {
+        "label": "주의",
+        "text": "세포벽 없어 β-lactam 무효."
+      }
+    ],
+    "source_ids": [],
+    "scope": "일반 의학 지식 보강; 개별 국내 지침 재대조 필요"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "new_questions": [
+    "MED-178",
+    "MED-179",
+    "MED-180",
+    "MED-181",
+    "MED-182"
+  ],
+  "importance": {
+    "2": 369,
+    "1": 206,
+    "3": 150
+  },
+  "exam_keys_received": 60,
+  "key_conflicts": [
+    "2024-11"
+  ],
+  "user_confirmed_no_answer": [
+    "2026-M1-07"
+  ],
+  "remembered_multiple_answer": [
+    "2026-M1-06"
+  ],
+  "new_annotations": [
+    "ANN-057",
+    "ANN-058",
+    "ANN-059",
+    "ANN-060"
+  ],
+  "question_count": 725,
+  "annotation_count": 19,
+  "fact_count": 90,
+  "exam_count": 120,
+  "limitations": [
+    "No independent official exam answer key certification",
+    "No full target-date audit"
+  ],
+  "infections_count": 91,
+  "infections_distribution": {
+    "1": 18,
+    "2": 21,
+    "3": 28,
+    "4": 24
+  }
+}

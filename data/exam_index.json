@@ -1,0 +1,3836 @@
+{
+  "exams": [
+    {
+      "id": "2024-01",
+      "year": 2024,
+      "number": 1,
+      "topic": "HIV 사체 검안 신고처",
+      "test_type": "rule",
+      "direct_ids": [
+        "HIV-010"
+      ],
+      "related_ids": [
+        "HIV-013"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "에이즈예방법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "HIV 감염인의 사체를 검안한 의사의 신고처",
+      "answer_text": "관할 보건소장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "감염인의 진단 또는 검안은 24시간 이내 관할 보건소장에게 신고한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-ANN-012-F01"
+      ],
+      "related_mini_game_ids": [
+        "TIME-T058",
+        "TIME-ANN-012-F01"
+      ]
+    },
+    {
+      "id": "2024-02",
+      "year": 2024,
+      "number": 2,
+      "topic": "전문병원 지정 요건",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-075"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "특정 질환·진료과목의 고난도 진료와 전속 전문의 기준을 충족한 병원 지정",
+      "answer_text": "전문병원",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "특정 분야의 전문화는 전문병원 요건이며, 중증질환 중심의 상급종합병원과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        3
+      ],
+      "related_mini_game_ids": [
+        "TIME-084-SPECIAL-T",
+        "AUTH-084-SPECIAL-A"
+      ]
+    },
+    {
+      "id": "2024-03",
+      "year": 2024,
+      "number": 3,
+      "topic": "의식 없는 환자의 기록 송부 예외",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-050",
+        "MED-128"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "전원 후 의식이 없어진 환자의 기록을 이전 병원에 요청하고 보호자 연락도 불가능한 상황",
+      "answer_text": "동의 없이 송부",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "환자가 의식이 없거나 응급 상태이거나 보호자 부재로 동의를 받을 수 없는 경우에는 기록 송부의 동의 예외가 적용된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2024-04",
+      "year": 2024,
+      "number": 4,
+      "topic": "처방전 질병분류기호 생략",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-057",
+        "MED-154"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "환자가 처방전에서 특정 기재항목을 빼 달라고 요청",
+      "answer_text": "질병분류기호",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "환자 요구에 따라 질병분류기호를 생략할 수 있다. 의료인의 성명이나 처방전 사용기간과는 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2024-05",
+      "year": 2024,
+      "number": 5,
+      "topic": "비급여 진료내역 보고처",
+      "test_type": "rule",
+      "direct_ids": [
+        "MED-009"
+      ],
+      "related_ids": [
+        "MED-010"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "의원에서 비급여 항목·금액·진료내역을 보고하는 상대",
+      "answer_text": "보건복지부장관",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "법률상 보고 대상은 장관이다. 실제 업무를 수행하는 위탁기관과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        3
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2024-05"
+      ]
+    },
+    {
+      "id": "2024-06",
+      "year": 2024,
+      "number": 6,
+      "topic": "국민의 건강권",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "보건의료기본법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "경제적 이유로 필요한 심장수술을 받기 어려운 환자의 권리",
+      "answer_text": "건강권",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "경제적 사정 등을 이유로 건강에 관한 권리를 차별받지 않을 권리와 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2024-07",
+      "year": 2024,
+      "number": 7,
+      "topic": "황열 의심자 감시·격리기간",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "QUA-026",
+        "QUA-009"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "검역법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "황열 감염이 의심되나 확진되지 않은 입국자의 최대 감시·격리기간",
+      "answer_text": "6일",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "접촉자 등은 해당 검역감염병의 최대 잠복기간이 기준이며 황열은 6일이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        2
+      ],
+      "related_mini_game_ids": [
+        "CLASS-3-17"
+      ],
+      "mini_game_ids": [
+        "TIME-QUA-03"
+      ]
+    },
+    {
+      "id": "2024-08",
+      "year": 2024,
+      "number": 8,
+      "topic": "국민건강증진종합계획",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강증진법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "건강증진 목표와 주요 추진과제를 포함하는 장관의 계획",
+      "answer_text": "국민건강증진종합계획",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "국민건강증진법상 종합계획에 해당하며 수립 주기는 5년이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2024-09",
+      "year": 2024,
+      "number": 9,
+      "topic": "요양기관 최초 청구 현황 신고",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강보험법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "개원한 의원의 첫 요양급여비용 청구 전 시설·장비·인력 현황 신고",
+      "answer_text": "건강보험심사평가원",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "요양기관 현황 신고와 급여비용 심사는 심평원에, 지급은 공단에 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        5
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2024-09"
+      ]
+    },
+    {
+      "id": "2024-10",
+      "year": 2024,
+      "number": 10,
+      "topic": "사용기한 경과 마약류 폐기",
+      "test_type": "rule",
+      "direct_ids": [
+        "NAR-048",
+        "NAR-063",
+        "NAR-101"
+      ],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "군 소재 의원의 유효기간 경과 프로포폴 폐기",
+      "answer_text": "군수에게 폐기 신청서 제출",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "유효기간 경과는 폐기 신청 사유다. 분실·도난·파손 등 사고 발생 보고와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        4
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2024-10"
+      ]
+    },
+    {
+      "id": "2024-11",
+      "year": 2024,
+      "number": 11,
+      "topic": "연명의료 중단 시 유지해야 하는 의료",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "EOL-010",
+        "EOL-011",
+        "EOL-006"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": "제공 정답 ① 수혈. 전사 지문은 중단할 수 없는 것을 묻지만 수혈은 중단 가능한 연명의료에 해당한다. 원문 확인 필요.",
+      "law": "연명의료결정법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "연명의료중단 이행 중 계속 유지해야 하는 의료",
+      "answer_text": "수혈 (제공 답안)",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "ambiguous_transcription",
+      "explanation": "법 제19조는 통증 완화 의료, 영양분, 물, 산소의 단순 공급을 중단하지 못하도록 한다. 수혈은 법정 연명의료에 포함될 수 있다. 제공 답안은 중단할 수 있는 것을 묻는 경우에 부합하나 전사 지문은 반대이므로 임의 수정하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "review_required": true,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2024-12",
+      "year": 2024,
+      "number": 12,
+      "topic": "예방접종 실시기록 보고처",
+      "test_type": "rule",
+      "direct_ids": [
+        "INF-077",
+        "INF-078"
+      ],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "군수 위탁 필수예방접종 실시 후 기록과 보고서 제출",
+      "answer_text": "관할 군수",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "접종 실시 보고는 위탁 지자체와 관련되며 이상반응 발생 신고와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2024-12"
+      ]
+    },
+    {
+      "id": "2024-13",
+      "year": 2024,
+      "number": 13,
+      "topic": "원격의료 책임",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "원격지 의사가 현지 의사를 지원하고 원격지 의사의 과실이 명백하지 않은 사고",
+      "answer_text": "현지 의사",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "원격의료에 따라 의료행위를 시행한 현지 의료인이 의사인 경우 원격지 의사의 명백한 과실 근거가 없으면 현지 의사 책임으로 본다. 현행 비대면진료 개정은 별도 검토한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2024-14",
+      "year": 2024,
+      "number": 14,
+      "topic": "기관 밖 건강검진 신고기한",
+      "test_type": "rule",
+      "direct_ids": [
+        "REG-016"
+      ],
+      "related_ids": [
+        "REG-015",
+        "REG-017"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "지역보건법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "군청 주차장 등 기관 밖에서 주민 다수에게 건강검진 시행 전 신고기한",
+      "answer_text": "10일 전",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "검진을 시행할 지역의 관할 보건소장에게 10일 전까지 신고한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        5
+      ],
+      "mini_game_ids": [
+        "TIME-ANN-060-F02"
+      ],
+      "related_mini_game_ids": [
+        "AUTH-ANN-060-F01"
+      ]
+    },
+    {
+      "id": "2024-15",
+      "year": 2024,
+      "number": 15,
+      "topic": "채혈 전 건강진단 항목",
+      "test_type": "rule",
+      "direct_ids": [
+        "BLD-012"
+      ],
+      "related_ids": [
+        "BLD-014"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "혈액관리법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "헌혈 전 건강진단에 해당하는 검사",
+      "answer_text": "혈압 측정",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "채혈 전 건강진단에는 문진 및 신체상태 확인, 혈압과 빈혈검사 등이 포함된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        3
+      ]
+    },
+    {
+      "id": "2024-16",
+      "year": 2024,
+      "number": 16,
+      "topic": "제3급 감염병 신고처 및 기한",
+      "test_type": "rule",
+      "direct_ids": [
+        "INF-111"
+      ],
+      "related_ids": [
+        "INF-044",
+        "INF-112",
+        "INF-113"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "병원장이 SFTS 진단 보고를 받은 상황",
+      "answer_text": "24시간 이내 관할 보건소장 신고",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "SFTS는 제3급감염병이다. 의료기관장은 질병관리청장 또는 관할 보건소장에게 24시간 이내 신고한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        3
+      ],
+      "related_mini_game_ids": [
+        "CLASS-3-25"
+      ],
+      "mini_game_ids": [
+        "TIME-T047C"
+      ]
+    },
+    {
+      "id": "2024-17",
+      "year": 2024,
+      "number": 17,
+      "topic": "직접 투약 시 품명·수량 기록",
+      "test_type": "rule",
+      "direct_ids": [
+        "NAR-106"
+      ],
+      "related_ids": [
+        "NAR-040",
+        "NAR-065"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "의사가 직접 조제할 수 있는 경우 보유 향정신성의약품을 환자에게 직접 투약",
+      "answer_text": "진료기록부에 품명과 수량 기재",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "직접 조제가 허용되는 의료업자는 품명과 수량을 기록하고 직접 투약하는 예외를 이용할 수 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2024-18",
+      "year": 2024,
+      "number": 18,
+      "topic": "응급실 보호자 출입 인원",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "EMR-019",
+        "EMR-020"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "응급의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "응급실에서 주취 환자의 진료를 보조하는 보호자 출입 인원",
+      "answer_text": "최대 2명",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "보호자는 원칙적으로 1명이나 주취자 등 진료 보조가 필요한 법정 사유에는 2명까지 가능하다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2024-19",
+      "year": 2024,
+      "number": 19,
+      "topic": "의원 개설사항 변경신고",
+      "test_type": "rule",
+      "direct_ids": [
+        "MED-013"
+      ],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "의원 의료인 인력 변경 시 개설신고 사항 변경 대상",
+      "answer_text": "관할 구청장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의원급 신고 및 신고사항 변경은 관할 시장·군수·구청장에게 한다. 병원급 변경허가와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2024-19"
+      ]
+    },
+    {
+      "id": "2024-20",
+      "year": 2024,
+      "number": 20,
+      "topic": "거짓 진단서 발급 제재",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-034"
+      ],
+      "related_ids": [
+        "MED-153"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2024 국시",
+      "scenario": "건강한 환자에게 허위 진단서를 발급한 의사의 장관 처분",
+      "answer_text": "면허자격정지",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "거짓 진단서 작성·교부는 의료법 제66조의 자격정지 사유다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 0,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2025-01",
+      "year": 2025,
+      "number": 1,
+      "topic": "즉시 신고 대상 제1급감염병",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "INF-038",
+        "INF-104",
+        "INF-105",
+        "INF-103"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "즉시 신고하는 제1급감염병 고르기",
+      "answer_text": "보툴리눔독소증",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "장티푸스와 세균성이질은 2급, 말라리아와 SFTS는 3급으로 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        4
+      ],
+      "mini_game_ids": [
+        "CLASS-1-10"
+      ],
+      "related_mini_game_ids": [
+        "TIME-T047A"
+      ]
+    },
+    {
+      "id": "2025-02",
+      "year": 2025,
+      "number": 2,
+      "topic": "응급환자 이송비 청구 대상",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "EMR-049",
+        "EMR-070"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "응급의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "병원 구급차로 응급환자를 다른 기관에 이송한 비용 청구",
+      "answer_text": "환자",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "응급의료법상 이송에 든 비용은 환자에게 청구할 수 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2025-02"
+      ]
+    },
+    {
+      "id": "2025-03",
+      "year": 2025,
+      "number": 3,
+      "topic": "금고 이상 실형 면허취소",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-178"
+      ],
+      "related_ids": [
+        "MED-124",
+        "MED-179",
+        "MED-180"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "음주 교통사고로 금고 실형을 받은 뒤 집행이 종료된 의사의 면허",
+      "answer_text": "면허취소",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "2023년 개정 후 의료관계 법령 외 범죄도 결격사유가 될 수 있으며 집행 종료 후 5년 미경과를 구별한다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "sources": [
+        {
+          "reference": "의료법 제65조 제1항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029122371"
+        },
+        {
+          "reference": "의료법 제65조 제2항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313"
+        }
+      ],
+      "display_order": 1,
+      "provided_answer_numbers": [
+        3
+      ]
+    },
+    {
+      "id": "2025-04",
+      "year": 2025,
+      "number": 4,
+      "topic": "방사선 종사자 피폭관리 제재",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-008"
+      ],
+      "related_ids": [
+        "MED-005",
+        "MED-006",
+        "MED-007"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "의원에서 방사선 종사자의 피폭관리를 하지 않은 경우",
+      "answer_text": "과태료",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료법의 피폭관리 의무 위반에 대한 과태료 규정이 적용된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2025-05",
+      "year": 2025,
+      "number": 5,
+      "topic": "병원 폐업 신고처",
+      "test_type": "rule",
+      "direct_ids": [
+        "MED-015",
+        "MED-158"
+      ],
+      "related_ids": [
+        "MED-157",
+        "MED-016",
+        "MED-159"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "병원 폐업 신고 대상",
+      "answer_text": "시장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "병원급 개설허가와 달리 폐업·휴업 신고는 관할 시장·군수·구청장에게 한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-T041"
+      ]
+    },
+    {
+      "id": "2025-06",
+      "year": 2025,
+      "number": 6,
+      "topic": "기후보건영향평가 주기",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "보건의료기본법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "기후보건영향평가 시행 주기",
+      "answer_text": "5년",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "질병관리청장이 기후변화의 국민건강 영향을 5년마다 조사·평가한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        4
+      ],
+      "mini_game_ids": [
+        "TIME-E-2025-06"
+      ]
+    },
+    {
+      "id": "2025-07",
+      "year": 2025,
+      "number": 7,
+      "topic": "연명의료계획서 보존기간",
+      "test_type": "rule",
+      "direct_ids": [
+        "EOL-012"
+      ],
+      "related_ids": [
+        "EOL-013",
+        "EOL-014",
+        "EOL-015"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "연명의료결정법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "연명의료계획서를 이행 후 보존할 기간",
+      "answer_text": "10년",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "연명의료중단등결정 이행 후 관련 기록을 10년간 보존한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        5
+      ],
+      "mini_game_ids": [
+        "TIME-T021"
+      ]
+    },
+    {
+      "id": "2025-08",
+      "year": 2025,
+      "number": 8,
+      "topic": "감염관리실 전담인력",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-072"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "200병상 병원의 감염관리실 최소 전담인력",
+      "answer_text": "1명",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "감염관리실에는 법령상 인력 기준 외에 전담 근무 인력 기준이 따로 있다. 이 문항은 전담 최소 인력을 묻는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2025-09",
+      "year": 2025,
+      "number": 9,
+      "topic": "HIV 진단 신고기한",
+      "test_type": "rule",
+      "direct_ids": [
+        "HIV-009"
+      ],
+      "related_ids": [
+        "HIV-014"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "에이즈예방법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "의사가 HIV 감염인을 진단한 뒤 신고할 최대 기한",
+      "answer_text": "24시간",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "진단 또는 검안 사실은 24시간 이내 관할 보건소장에게 신고한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        2
+      ],
+      "mini_game_ids": [
+        "TIME-ANN-012-F01"
+      ],
+      "related_mini_game_ids": [
+        "AUTH-ANN-012-F01"
+      ]
+    },
+    {
+      "id": "2025-10",
+      "year": 2025,
+      "number": 10,
+      "topic": "특정수혈부작용 사망 신고경로",
+      "test_type": "rule",
+      "direct_ids": [
+        "BLD-062"
+      ],
+      "related_ids": [
+        "BLD-042"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "혈액관리법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "특정수혈부작용 사망 시 병원장의 신고 경로",
+      "answer_text": "소재지 보건소장을 거쳐 시·도지사",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "사망은 지체 없이, 그 외 법정 특정수혈부작용은 15일 이내 신고한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        5
+      ],
+      "mini_game_ids": [
+        "AUTH-T014A",
+        "AUTH-T014B"
+      ],
+      "related_mini_game_ids": [
+        "TIME-T014B"
+      ]
+    },
+    {
+      "id": "2025-11",
+      "year": 2025,
+      "number": 11,
+      "topic": "예방접종 이상반응자 명부 보존기간",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "INF-077",
+        "INF-064"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "보건소의 예방접종 후 이상반응자 명부 보관",
+      "answer_text": "10년",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "일반 감염병환자 명부 보관기간과 이상반응자 명부의 10년을 구분한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        5
+      ],
+      "mini_game_ids": [
+        "TIME-INF-02"
+      ]
+    },
+    {
+      "id": "2025-12",
+      "year": 2025,
+      "number": 12,
+      "topic": "심평원 처분 이의신청",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강보험법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "심평원의 요양급여비용 감액조정에 대한 이의신청",
+      "answer_text": "건강보험심사평가원",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "심평원의 처분에는 심평원에 이의신청한다. 이후 심판청구 대상과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        4
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2025-12"
+      ]
+    },
+    {
+      "id": "2025-13",
+      "year": 2025,
+      "number": 13,
+      "topic": "국민건강증진기금 사용처",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강증진법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "국민건강증진기금의 법정 사용사업",
+      "answer_text": "공공보건의료 및 건강증진 시설·장비 확충",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "국민건강증진법의 기금 사용 목록에 포함된다. 응급환자 미수금 대지급은 응급의료기금과 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2025-14",
+      "year": 2025,
+      "number": 14,
+      "topic": "지역보건의료기관의 종류",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "REG-018"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "지역보건법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "지역보건의료기관에 해당하는 기관",
+      "answer_text": "보건의료원",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "보건소·보건의료원·보건지소·건강생활지원센터가 지역보건의료기관에 해당한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        3
+      ]
+    },
+    {
+      "id": "2025-15",
+      "year": 2025,
+      "number": 15,
+      "topic": "SARS 접촉자 감시기간",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "QUA-026",
+        "QUA-009"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "검역법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "SARS 확진자와 동승한 접촉자의 최대 감시기간",
+      "answer_text": "10일",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "확진 환자 격리와 접촉자 감시를 구분한다. SARS 최대 잠복기간은 10일이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        3
+      ],
+      "related_mini_game_ids": [
+        "CLASS-1-13"
+      ],
+      "mini_game_ids": [
+        "TIME-QUA-04"
+      ]
+    },
+    {
+      "id": "2025-16",
+      "year": 2025,
+      "number": 16,
+      "topic": "마약류 취급보고 수신자",
+      "test_type": "rule",
+      "direct_ids": [
+        "NAR-039",
+        "NAR-057",
+        "NAR-098",
+        "NAR-099",
+        "NAR-043",
+        "NAR-058"
+      ],
+      "related_ids": [
+        "NAR-116"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "프로포폴 취급 수량·환자·재고 등의 보고처",
+      "answer_text": "식품의약품안전처장",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "마약류 취급보고의 법정 수신자는 식약처장이다. 사고 발생 보고의 허가관청과 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        2
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2025-16"
+      ]
+    },
+    {
+      "id": "2025-17",
+      "year": 2025,
+      "number": 17,
+      "topic": "마약류관리자 설치 요건",
+      "test_type": "rule",
+      "direct_ids": [
+        "NAR-042",
+        "NAR-109",
+        "NAR-118"
+      ],
+      "related_ids": [
+        "NAR-090"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "마약을 취급하는 의료업자 4명이 있는 병원의 관리자",
+      "answer_text": "소속 약사",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "마약류관리자는 약사이며, 4명 이상 의료업자가 근무하고 마약을 취급하는 의료기관은 설치 의무가 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        3
+      ],
+      "related_mini_game_ids": [
+        "AUTH-084-NAR-MGR"
+      ]
+    },
+    {
+      "id": "2025-18",
+      "year": 2025,
+      "number": 18,
+      "topic": "병무청 진료기록 요청",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-050",
+        "MED-064",
+        "MED-087"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "지방병무청장의 병역 관련 환자 기록 제출 요청",
+      "answer_text": "법정 요건 충족 시 사본 교부",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "병역법에 따른 적법한 요청은 의료법상 기록 제공의 예외다. 별도의 지자체 보고가 요건은 아니다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2025-19",
+      "year": 2025,
+      "number": 19,
+      "topic": "종합병원 필수 진료과목",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-074"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "400병상에서 206병상으로 축소한 종합병원의 필수 진료과목",
+      "answer_text": "마취통증의학과",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "100~300병상에는 영상·마취·진검 또는 병리가 필수이며 내·외·산·소 중 3개 이상을 둔다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2025-20",
+      "year": 2025,
+      "number": 20,
+      "topic": "무자격자 의료기사 업무 지시 제재",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-036"
+      ],
+      "related_ids": [
+        "MED-045",
+        "MED-137"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2025 국시",
+      "scenario": "간호조무사에게 심전도 검사 등 의료기사 업무를 시킨 의사의 처분",
+      "answer_text": "면허자격정지",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료기사가 아닌 사람에게 의료기사 업무를 하게 하는 것은 의료법 제66조의 자격정지 사유다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 1,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2026-01",
+      "year": 2026,
+      "number": 1,
+      "topic": "거짓 진료비 청구 제재",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-038"
+      ],
+      "related_ids": [
+        "MED-150"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "서류를 위조·변조하는 등 부정한 방법의 거짓 진료비 청구",
+      "answer_text": "면허자격정지",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "거짓 청구는 의료법 제66조의 자격정지 사유이며 기관 자체의 업무정지나 부당한 진료비 요구와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2026-02",
+      "year": 2026,
+      "number": 2,
+      "topic": "의료광고 심의기관",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-059",
+        "MED-076",
+        "MED-077"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "지자체 인증을 표시하는 현수막 의료광고의 심의기관",
+      "answer_text": "의사회",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "현수막은 사전심의 대상 매체에 해당하며 의과 광고 심의는 법정 자율심의기구인 의사회와 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2026-02"
+      ]
+    },
+    {
+      "id": "2026-03",
+      "year": 2026,
+      "number": 3,
+      "topic": "보건의료서비스 자기결정권",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-003",
+        "MED-173"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "보건의료기본법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "수술 방법과 후유증 설명을 듣고 동의 여부를 정할 권리",
+      "answer_text": "보건의료서비스에 관한 자기결정권",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "충분한 설명을 바탕으로 동의 여부를 결정하는 권리다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        5
+      ]
+    },
+    {
+      "id": "2026-04",
+      "year": 2026,
+      "number": 4,
+      "topic": "전문의 의원 명칭",
+      "test_type": "rule",
+      "direct_ids": [
+        "MED-161"
+      ],
+      "related_ids": [
+        "MED-095",
+        "MED-096",
+        "MED-144"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "정형외과 전문의가 의원을 개설할 때 명칭",
+      "answer_text": "홍길동정형외과의원",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "고유명칭과 의료기관 종류 사이에 인정받은 전문과목을 표시할 수 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2026-05",
+      "year": 2026,
+      "number": 5,
+      "topic": "최종 진료 후 48시간 이내 사망 진단서",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "MED-153",
+        "MED-034"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "심부전으로 진료받은 환자가 퇴원 36시간 후 사망하여 자녀가 진단서를 요청",
+      "answer_text": "진료기록에 따라 교부",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "최종 진료 후 48시간 이내 사망한 경우 다시 진료하지 않고 진단서 등을 발급할 수 있는 예외가 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ],
+      "mini_game_ids": [
+        "TIME-ANN-001-F02"
+      ]
+    },
+    {
+      "id": "2026-06",
+      "year": 2026,
+      "number": 6,
+      "topic": "동의 절차 생략 응급처치",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "EMR-008",
+        "EMR-045"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "응급의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "의식불명·쇼크 환자가 보호자 없이 응급실 도착, 의사가 혼자 근무",
+      "answer_text": "즉각적인 응급처치",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "설명·동의 때문에 응급의료가 지연되어 생명이나 신체에 중대한 위험이 생기는 경우 예외가 적용된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2026-07",
+      "year": 2026,
+      "number": 7,
+      "topic": "의료기관 분만 요양급여",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강보험법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "보험가입 산모의 의료기관 정상분만과 간호",
+      "answer_text": "요양급여",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료기관에서 제공하는 처치와 간호는 요양급여에 해당하며 기관 외 출산의 요양비와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        3
+      ]
+    },
+    {
+      "id": "2026-08",
+      "year": 2026,
+      "number": 8,
+      "topic": "감염병 사망 의심 시 해부명령",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "중대한 감염병 사망 의심 시 연고자 동의를 얻은 해부명령 주체",
+      "answer_text": "질병관리청장",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "감염병예방법의 해부명령 규정에 따른다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ],
+      "related_mini_game_ids": [
+        "CLASS-1-13"
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2026-08"
+      ]
+    },
+    {
+      "id": "2026-09",
+      "year": 2026,
+      "number": 9,
+      "topic": "향정신성의약품 중독 면허취소",
+      "test_type": "sanction",
+      "direct_ids": [
+        "MED-124"
+      ],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "프로포폴을 반복 자가투약해 중독된 의사의 면허",
+      "answer_text": "면허취소",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "마약·대마·향정신성의약품 중독은 의료인의 결격사유이며 필요적 면허취소와 연결된다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "sources": [
+        {
+          "reference": "의료법 제65조 제1항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029122371"
+        },
+        {
+          "reference": "의료법 제65조 제2항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313"
+        }
+      ],
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2026-10",
+      "year": 2026,
+      "number": 10,
+      "topic": "금주구역 지정 주체",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "PRO-028"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "국민건강증진법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "자치구 버스정류장 일대의 금주구역 지정 및 안내표지 설치",
+      "answer_text": "관할 구청장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "지방자치단체장이 조례에 따라 금주구역을 지정할 수 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ],
+      "mini_game_ids": [
+        "AUTH-E-2026-10"
+      ]
+    },
+    {
+      "id": "2026-11",
+      "year": 2026,
+      "number": 11,
+      "topic": "보건소 지역보건의료서비스",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "지역보건법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "보건소의 지역보건의료서비스에 해당하는 업무",
+      "answer_text": "보건의료 취약계층 건강유지·증진",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "보건소 기능 중 직접 지역보건의료서비스 제공에 해당하며 정책 기획이나 기관 지도·관리와 구분한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ]
+    },
+    {
+      "id": "2026-12",
+      "year": 2026,
+      "number": 12,
+      "topic": "사고마약류 보고 대상 파손",
+      "test_type": "rule",
+      "direct_ids": [
+        "NAR-083",
+        "NAR-100"
+      ],
+      "related_ids": [
+        "NAR-081",
+        "NAR-084",
+        "NAR-085",
+        "NAR-047",
+        "NAR-060"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "사고마약류 중 지체 없이 보고해야 하는 상황",
+      "answer_text": "마약류 파손",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "파손은 사고보고 대상이다. 유효기한 경과는 별도 폐기 절차의 사유다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ],
+      "related_mini_game_ids": [
+        "TIME-ANN-017-F04"
+      ]
+    },
+    {
+      "id": "2026-13",
+      "year": 2026,
+      "number": 13,
+      "topic": "검역 감시 중 확진 시 격리",
+      "test_type": "rule",
+      "direct_ids": [
+        "QUA-008"
+      ],
+      "related_ids": [
+        "QUA-009",
+        "QUA-026"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "검역법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "접촉자로 감시하던 입국자가 콜레라 확진",
+      "answer_text": "지체 없이 격리",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "검역감염병 환자로 확인되면 접촉자 감시 대신 격리 조치를 한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        1
+      ],
+      "related_mini_game_ids": [
+        "CLASS-2-04"
+      ]
+    },
+    {
+      "id": "2026-14",
+      "year": 2026,
+      "number": 14,
+      "topic": "연명의료 이행 거부 담당의사 교체",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "EOL-006",
+        "EOL-016"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "연명의료결정법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "환자가 연명의료중단을 원하지만 담당의사가 이행을 거부",
+      "answer_text": "윤리위원회 심의 후 담당의사 교체",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료기관장은 윤리위원회 심의를 거쳐 담당의사를 교체하고 거부를 이유로 불리하게 처우하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2026-15",
+      "year": 2026,
+      "number": 15,
+      "topic": "마약류 처방전 발급자",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "NAR-019",
+        "NAR-029",
+        "NAR-040",
+        "NAR-065"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "마약류관리법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "암성통증에 펜타닐 처방전을 발급하는 사람",
+      "answer_text": "마약류취급의료업자",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의사 등 마약류취급의료업자가 의료 목적의 처방전을 발급한다. 관리자는 약사다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        4
+      ]
+    },
+    {
+      "id": "2026-16",
+      "year": 2026,
+      "number": 16,
+      "topic": "요양병원 입원 가능 대상",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "요양병원 입원 대상에 해당하는 환자",
+      "answer_text": "노인성 치매환자",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "노인성 치매는 일반 정신질환자 제외 규정의 예외가 될 수 있다. 감염병 환자 및 수술 전 환자와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2026-17",
+      "year": 2026,
+      "number": 17,
+      "topic": "말라리아 치료 후 헌혈 제한기간",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "BLD-013",
+        "BLD-014",
+        "BLD-019"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "혈액관리법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "말라리아 치료를 마친 군인의 헌혈 제한기간",
+      "answer_text": "3년",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "말라리아 치료 종료 후 헌혈 제한기간을 묻는다. 지역 체류·여행 이력에 따른 제한과 구별해야 한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        3
+      ],
+      "mini_game_ids": [
+        "TIME-E-2026-17"
+      ],
+      "related_mini_game_ids": [
+        "TIME-084-BLD-BRUC",
+        "TIME-084-BLD-SYPH",
+        "TIME-084-BLD-HBV",
+        "TIME-084-BLD-ACUTE"
+      ]
+    },
+    {
+      "id": "2026-18",
+      "year": 2026,
+      "number": 18,
+      "topic": "제2급 감염병 신고처",
+      "test_type": "rule",
+      "direct_ids": [
+        "INF-107"
+      ],
+      "related_ids": [
+        "INF-041",
+        "INF-108",
+        "INF-109"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "감염병예방법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "병원에서 VRSA 감염증 진단을 보고받은 병원장의 신고처",
+      "answer_text": "관할 보건소장",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "VRSA는 제2급감염병이며 법정 신고처는 질병관리청장 또는 관할 보건소장이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ],
+      "related_mini_game_ids": [
+        "CLASS-2-19",
+        "TIME-T047B"
+      ],
+      "mini_game_ids": []
+    },
+    {
+      "id": "2026-19",
+      "year": 2026,
+      "number": 19,
+      "topic": "HIV 정기검진 주기",
+      "test_type": "rule",
+      "direct_ids": [],
+      "related_ids": [
+        "HIV-022"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "에이즈예방법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "공중 접촉이 많은 법정 대상 업소 종사자의 HIV 정기검진 횟수",
+      "answer_text": "연 2회",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "6개월 간격 정기검진 대상이다. 모든 업소 종사자에게 적용되는 것은 아니다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        2
+      ],
+      "mini_game_ids": [
+        "TIME-E-2026-19"
+      ]
+    },
+    {
+      "id": "2026-20",
+      "year": 2026,
+      "number": 20,
+      "topic": "진료기록부 보존기간",
+      "test_type": "rule",
+      "direct_ids": [
+        "MED-089",
+        "MED-131"
+      ],
+      "related_ids": [
+        "MED-088",
+        "MED-129"
+      ],
+      "status": "user_supplied_key_recorded",
+      "issue": null,
+      "law": "의료법",
+      "session": "국시",
+      "display_exam": "2026 국시",
+      "scenario": "의사가 진료기록부를 보존할 법정 최소기간",
+      "answer_text": "10년",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "진료기록부와 수술기록은 10년, 처방전은 2년, 진단서 부본은 3년 등으로 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "quiz_eligible": false,
+      "source_kind": "user_supplied_transcription_and_key",
+      "display_order": 2,
+      "provided_answer_numbers": [
+        4
+      ],
+      "related_mini_game_ids": [
+        "TIME-ANN-002-F01",
+        "TIME-ANN-002-F02",
+        "TIME-ANN-002-F03",
+        "TIME-ANN-002-F04",
+        "TIME-ANN-002-F05",
+        "TIME-ANN-002-F06",
+        "TIME-ANN-002-F07",
+        "TIME-ANN-002-F09"
+      ],
+      "mini_game_ids": [
+        "TIME-ANN-002-F08"
+      ]
+    },
+    {
+      "id": "2026-M1-01",
+      "year": 2026,
+      "number": 1,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "에이즈예방법",
+      "topic": "익명 HIV 검진에서 감염이 확인된 경우",
+      "scenario": "익명 HIV 검진에서 감염이 확인된 경우",
+      "answer_text": "'을'의 정보를 익명으로 관리하면서 관할 보건소장에게 신고한다.",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "실명 확인을 요구하지 않고 익명으로 관리하면서 신고한다. 진단 신고와 익명성 보장을 동시에 충족하는 것이 핵심이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "HIV-009"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-02",
+      "year": 2026,
+      "number": 2,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "감염병예방법",
+      "topic": "위탁 DTaP 접종 뒤 중증 이상반응을 진단",
+      "scenario": "위탁 DTaP 접종 뒤 중증 이상반응을 진단",
+      "answer_text": "의사 '갑'은 이상반응 발생신고서를 질병관리청장에게 정보시스템을 이용하여 제출한다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "접종 실시 기록과 이상반응 발생신고는 다른 절차다. 이상반응은 질병관리청장에게 정보시스템으로 제출하는 경로가 있다. 예방접종 피해보상은 의사의 과실 입증을 전제로 하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "INF-077",
+        "INF-078"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-03",
+      "year": 2026,
+      "number": 3,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "검역법",
+      "topic": "에볼라 환자와 접촉한 무증상 입국자의 감시 상한",
+      "scenario": "에볼라 환자와 접촉한 무증상 입국자의 감시 상한",
+      "answer_text": "21",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "확진자가 아니라 접촉자이므로 최대 잠복기간이 기준이다. 에볼라는 21일이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "QUA-009",
+        "QUA-026"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3,
+      "related_mini_game_ids": [
+        "CLASS-1-01"
+      ],
+      "mini_game_ids": [
+        "TIME-QUA-07"
+      ]
+    },
+    {
+      "id": "2026-M1-04",
+      "year": 2026,
+      "number": 4,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "국민건강보험법",
+      "topic": "수면무호흡 환자의 처방에 따른 양압기 대여",
+      "scenario": "수면무호흡 환자의 처방에 따른 양압기 대여",
+      "answer_text": "요양비",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "양압기 대여료 지원은 요양기관의 직접 진료에 대한 요양급여와 달리 요양비에 해당한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "NHI-021",
+        "NHI-053"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-05",
+      "year": 2026,
+      "number": 5,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "마약류관리법",
+      "topic": "신종 합성물질의 긴급 임시마약류 지정권자",
+      "scenario": "신종 합성물질의 긴급 임시마약류 지정권자",
+      "answer_text": "식품의약품안전처장",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "임시마약류 지정은 식품의약품안전처장의 권한이다. 수사기관이나 지자체의 지정과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3,
+      "mini_game_ids": [
+        "AUTH-E-2026-M1-05"
+      ],
+      "related_mini_game_ids": [
+        "AUTH-084-NAR-EVAL-DELEG"
+      ]
+    },
+    {
+      "id": "2026-M1-06",
+      "year": 2026,
+      "number": 6,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "혈액관리법",
+      "topic": "대량 출혈로 즉시 수혈이 필요한 환자의 수혈 전 검사",
+      "scenario": "대량 출혈로 즉시 수혈이 필요한 환자의 수혈 전 검사",
+      "answer_text": "ABO 혈액형 검사와 RhD 혈액형 검사 및 교차시험을 실시한 후 수혈한다.",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "disputed_key",
+      "explanation": "일반적인 적합성 검사 원칙과 생명 위급 시 응급출고 예외가 함께 문제된다. 제공된 답은 ①이나 사용자는 ①·③ 복수정답 기억을 제공했다. 공식 이의신청 결과와 당시 기준을 확인하기 전에는 확정하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": "복수정답 기억; 공식 확인 필요",
+      "test_type": "rule",
+      "remembered_alternative_answer_numbers": [
+        1,
+        3
+      ],
+      "display_order": 3,
+      "review_required": true
+    },
+    {
+      "id": "2026-M1-07",
+      "year": 2026,
+      "number": 7,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "지역보건법",
+      "topic": "군수가 요청한 경로당 주민 대상 건강검진의 사전신고 면제 여부",
+      "scenario": "군수가 요청한 경로당 주민 대상 건강검진의 사전신고 면제 여부",
+      "answer_text": "정답없음 (제공자 확인)",
+      "answer_numbers": [],
+      "answer_status": "user_confirmed_no_answer",
+      "explanation": "기관 밖 진료가 허용되는 사유와 지역보건법상 건강검진 신고 의무는 별개다. 지자체장 요청만으로 신고가 면제되지 않는다. 제시된 ②는 법 제23조와 충돌하며 다섯 선지 모두 면제 근거가 명시되지 않았다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "REG-015",
+        "REG-016"
+      ],
+      "issue": "제공자가 정답없음 처리 문항임을 확인함. 공식 이의신청 문서 미확인.",
+      "test_type": "rule",
+      "editorial_answer": "정답없음: 제공자가 처리 결과를 확인함. 공식 문서 미확인.",
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1028251483",
+          "reference": "지역보건법 제23조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0009&lsiSeq=272553&urlMode=lsScJoRltInfoR",
+          "reference": "지역보건법 시행규칙 제9조"
+        }
+      ],
+      "display_order": 3,
+      "review_required": true,
+      "provided_answer_numbers": [
+        2
+      ]
+    },
+    {
+      "id": "2026-M1-08",
+      "year": 2026,
+      "number": 8,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "폐업 병원의 진료기록 처리",
+      "scenario": "폐업 병원의 진료기록 처리",
+      "answer_text": "진료기록부를 관할 보건소장에게 이관하거나, 보관계획서를 제출하여 보건소장의 허가를 받아 직접 보관한다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "기록은 관할 보건소장에게 이관한다. 직접 보관하려면 보관계획서를 내고 보건소장의 허가를 받아야 한다. 폐업 신고 대상인 군수와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-016",
+        "MED-159"
+      ],
+      "related_ids": [
+        "MED-015",
+        "MED-158"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3,
+      "mini_game_ids": [
+        "AUTH-E-2026-M1-08"
+      ]
+    },
+    {
+      "id": "2026-M1-09",
+      "year": 2026,
+      "number": 9,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "다른 병원의 로봇 수술장비 결함으로 발생한 사고",
+      "scenario": "다른 병원의 로봇 수술장비 결함으로 발생한 사고",
+      "answer_text": "'A' 병원 개설자",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "공동이용 의료행위의 과실이면 의료인, 시설·장비·인력 등의 결함이면 제공 의료기관의 개설자에게 책임이 있는 것으로 본다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-10",
+      "year": 2026,
+      "number": 10,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "연명의료결정법",
+      "topic": "의식이 없는 환자에게 기존 사전연명의료의향서가 있고 가족은 치료 지속을 요구",
+      "scenario": "의식이 없는 환자에게 기존 사전연명의료의향서가 있고 가족은 치료 지속을 요구",
+      "answer_text": "환자의 의사능력이 없음을 담당의사와 해당 분야의 전문의 1인이 확인해야 한다.",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "담당의사와 해당 분야 전문의 1명이 환자가 의향서 내용을 확인할 의사능력이 없는 상태인지 확인하는 등 법정 절차를 밟는다. 가족의 요구만으로 기존 환자 의사를 대체하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "EOL-003"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-11",
+      "year": 2026,
+      "number": 11,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "보건의료기본법",
+      "topic": "희귀질환 환자의 경제적 부담을 줄이는 의료비 지원",
+      "scenario": "희귀질환 환자의 경제적 부담을 줄이는 의료비 지원",
+      "answer_text": "건강권",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "경제적 여건에 의한 건강권 침해를 방지하는 정책으로, 국민의 건강권과 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-12",
+      "year": 2026,
+      "number": 12,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "응급의료법",
+      "topic": "의식불명 외상 환자를 수술할 역량이 없는 지역응급의료기관",
+      "scenario": "의식불명 외상 환자를 수술할 역량이 없는 지역응급의료기관",
+      "answer_text": "의학적 판단에 따라 응급처치를 지속하면서, 수술이 가능한 응급의료기관으로 이송한다.",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "필요한 응급처치를 유지하며 적절한 진료가 가능한 기관으로 이송한다. 보호자 부재만으로 필수 응급의료와 이송을 지연하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "EMR-008"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-13",
+      "year": 2026,
+      "number": 13,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "감염병예방법",
+      "topic": "MERS 확진자가 입원치료를 거부",
+      "scenario": "MERS 확진자가 입원치료를 거부",
+      "answer_text": "의사 '갑'은 소속 의료기관장에게 보고하고, 의료기관장은 관할 보건소장에게 지체 없이 신고하여야 한다.",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "MERS는 제1급감염병이다. 소속 의사는 의료기관장에게 보고하고 기관장은 즉시 질병관리청장 또는 관할 보건소장에게 신고한다. 의사가 독자적으로 강제입원 명령을 하는 것과 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "INF-038",
+        "INF-103"
+      ],
+      "related_ids": [
+        "INF-104",
+        "INF-105"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3,
+      "related_mini_game_ids": [
+        "CLASS-1-14",
+        "TIME-T047A"
+      ],
+      "mini_game_ids": []
+    },
+    {
+      "id": "2026-M1-14",
+      "year": 2026,
+      "number": 14,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "음주운전으로 금고 실형을 선고받아 복역 중인 의사의 면허",
+      "scenario": "음주운전으로 금고 실형을 선고받아 복역 중인 의사의 면허",
+      "answer_text": "보건복지부장관은 면허를 취소하여야 한다.",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "금고 이상 실형은 의료인의 결격사유에 해당하며 보건복지부장관의 필요적 면허취소 사유다. 의료행위 중 업무상과실치사상 예외와 구별한다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-178"
+      ],
+      "related_ids": [
+        "MED-179",
+        "MED-180"
+      ],
+      "issue": null,
+      "test_type": "sanction",
+      "sources": [
+        {
+          "reference": "의료법 제65조 제1항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029122371"
+        },
+        {
+          "reference": "의료법 제65조 제2항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313"
+        }
+      ],
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-15",
+      "year": 2026,
+      "number": 15,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "특정 약국으로 환자를 유도하고 약국 개설자로부터 매월 금품 수령",
+      "scenario": "특정 약국으로 환자를 유도하고 약국 개설자로부터 매월 금품 수령",
+      "answer_text": "자격정지",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "영리 목적으로 자신이 처방한 환자를 특정 약국에 유치하기 위해 약국개설자 또는 종사자와 담합하는 행위는 시행령 제32조 제1항 제7호의 품위손상 행위다. 의료법 제66조에 따른 면허자격정지 대상이며, 법정 상한은 1년이다. 다른 법률의 제재나 개별 처분기간과 구별한다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-182"
+      ],
+      "related_ids": [
+        "MED-136"
+      ],
+      "issue": null,
+      "test_type": "sanction",
+      "display_order": 3,
+      "sources": [
+        {
+          "reference": "의료법 시행령 제32조",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=61752"
+        },
+        {
+          "reference": "의료법 제66조",
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286719"
+        }
+      ]
+    },
+    {
+      "id": "2026-M1-16",
+      "year": 2026,
+      "number": 16,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "배우자가 환자의 위내시경 사진 사본을 요청",
+      "scenario": "배우자가 환자의 위내시경 사진 사본을 요청",
+      "answer_text": "환자 본인의 동의서와 친족관계 증명서류를 첨부하여 신청한 경우 사본을 교부한다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "친족관계 증명과 환자의 동의서 등 법정 구비서류가 필요하다. 배우자라는 이유만으로 바로 교부할 수 없다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-050",
+        "MED-064",
+        "MED-087"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-17",
+      "year": 2026,
+      "number": 17,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료윤리",
+      "topic": "말기암 환자에게 임상시험 참여 동의를 받을 때의 설명",
+      "scenario": "말기암 환자에게 임상시험 참여 동의를 받을 때의 설명",
+      "answer_text": "임상시험 참여 동의 후에도 치료 과정에서 불이익 없이 언제든지 철회할 수 있다.",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "참여 동의 이후에도 불이익 없이 철회할 수 있다는 자발적 동의 원칙을 설명해야 한다. 법규 제재 문항과는 분리한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-18",
+      "year": 2026,
+      "number": 18,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "의료법",
+      "topic": "3주 해외 학회 참석 중 대진의에게 진료를 맡김",
+      "scenario": "3주 해외 학회 참석 중 대진의에게 진료를 맡김",
+      "answer_text": "의료기관 개설 신고사항 변경신고서를 시장에게 제출한다.",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "제공된 답안은 시장에게 개설신고 사항 변경신고를 하는 것이다. 대진 기간에 따른 신고 요건 및 해당 시행규칙은 별도 대조가 필요하다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-013",
+        "MED-157"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M1-19",
+      "year": 2026,
+      "number": 19,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "마약류관리법",
+      "topic": "옥시코돈 처방전의 발급 후 보존기간",
+      "scenario": "옥시코돈 처방전의 발급 후 보존기간",
+      "answer_text": "2년간",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "마약류관리법상 처방전 보존기간은 2년이다. 의료법상 일반 진료기록부의 10년과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "NAR-088",
+        "NAR-108"
+      ],
+      "related_ids": [
+        "NAR-089"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3,
+      "mini_game_ids": [
+        "TIME-T029A"
+      ]
+    },
+    {
+      "id": "2026-M1-20",
+      "year": 2026,
+      "number": 20,
+      "session": "M1",
+      "display_exam": "2026 임종평 1차",
+      "law": "국민건강증진법",
+      "topic": "국민건강증진기금의 사용사업",
+      "scenario": "국민건강증진기금의 사용사업",
+      "answer_text": "구강건강관리사업",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "구강건강관리사업은 기금의 법정 사용처에 포함된다. 수혈부작용 보상이나 응급환자 미수금 대지급과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 3
+    },
+    {
+      "id": "2026-M2-01",
+      "year": 2026,
+      "number": 1,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "입원환자가 있는 병원의 야간 당직의료인 미배치",
+      "scenario": "입원환자가 있는 병원의 야간 당직의료인 미배치",
+      "answer_text": "벌금",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "당직의료인 배치 의무 위반은 의료법 제90조의 벌금 규정과 연결된다. 시정명령 등 행정처분은 질문 범위에 따라 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-094",
+        "MED-070",
+        "MED-160"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "sanction",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-02",
+      "year": 2026,
+      "number": 2,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "감염병예방법",
+      "topic": "군수로부터 위탁받은 필수예방접종 실시 기록 제출",
+      "scenario": "군수로부터 위탁받은 필수예방접종 실시 기록 제출",
+      "answer_text": "관할 군수",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "예방접종 실시 보고는 관할 군수 등 법정 지자체장에게 한다. 이상반응 신고의 질병관리청장·보건소장과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "INF-077",
+        "INF-078"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-E-2024-12"
+      ]
+    },
+    {
+      "id": "2026-M2-03",
+      "year": 2026,
+      "number": 3,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "국민건강보험법",
+      "topic": "직장가입자인 임산부의 임신·출산 진료비 지원",
+      "scenario": "직장가입자인 임산부의 임신·출산 진료비 지원",
+      "answer_text": "부가급여로서 대통령령으로 정하는 바에 따라 임신·출산 진료비를 지원받을 수 있다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "임신·출산 진료비는 국민건강보험법상 부가급여에 해당한다. 요양비 및 요양급여와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-04",
+      "year": 2026,
+      "number": 4,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "45일 휴업하며 진료기록을 직접 보존하려는 의원",
+      "scenario": "45일 휴업하며 진료기록을 직접 보존하려는 의원",
+      "answer_text": "관할 시장에게 휴업 신고를 하고, 진료기록부 보관계획서를 관할 보건소장에게 제출하여 허가받음",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "1개월 이상 휴업 신고는 관할 시장에게, 기록 직접 보관 허가는 보건소장에게 받는다. 두 행정절차의 상대가 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-157",
+        "MED-016",
+        "MED-159"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-T041"
+      ],
+      "related_mini_game_ids": [
+        "TIME-T041"
+      ]
+    },
+    {
+      "id": "2026-M2-05",
+      "year": 2026,
+      "number": 5,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "마약류관리법",
+      "topic": "만성 요통 환자에게 펜타닐 패치를 처방하기 전 조치",
+      "scenario": "만성 요통 환자에게 펜타닐 패치를 처방하기 전 조치",
+      "answer_text": "식품의약품안전처장에게 B의 마약류 투약내역 제공을 요청하여 확인하여야 한다.",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "펜타닐 정제와 패치제의 처방 전 투약내역 확인이 의무화되었다. 비암성 외래 통증이며 예외가 없다면 식약처장에게 제공을 요청해 확인한다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "NAR-087"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "sources": [
+        {
+          "url": "https://www.mfds.go.kr/brd/m_227/view.do?seq=33355",
+          "reference": "식약처 2024-06-07 안내"
+        }
+      ],
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-E-2026-M2-05"
+      ]
+    },
+    {
+      "id": "2026-M2-06",
+      "year": 2026,
+      "number": 6,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "지역보건법",
+      "topic": "마을회관에서 80명 건강검진을 사전신고 없이 시행",
+      "scenario": "마을회관에서 80명 건강검진을 사전신고 없이 시행",
+      "answer_text": "과태료",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "지역주민 다수 대상 기관 밖 검진은 검진 지역 관할 보건소장에게 신고해야 하며 미신고는 과태료 대상이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "REG-016",
+        "REG-015"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "sanction",
+      "display_order": 5,
+      "related_mini_game_ids": [
+        "TIME-ANN-060-F02",
+        "AUTH-ANN-060-F01"
+      ]
+    },
+    {
+      "id": "2026-M2-07",
+      "year": 2026,
+      "number": 7,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "의원에 CT를 새로 설치",
+      "scenario": "의원에 CT를 새로 설치",
+      "answer_text": "관할 시장·군수·구청장에게 등록",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "CT는 특수의료장비 등록 대상이다. 시장·군수·구청장 등록과 진단용 방사선 장치 신고 등 별도 절차를 혼동하지 않는다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-069"
+      ],
+      "related_ids": [
+        "MED-005",
+        "MED-067"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-E-2026-M2-07"
+      ]
+    },
+    {
+      "id": "2026-M2-08",
+      "year": 2026,
+      "number": 8,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "에이즈예방법",
+      "topic": "해군 함정에서 근무하는 HIV 감염인의 결과 통보",
+      "scenario": "해군 함정에서 근무하는 HIV 감염인의 결과 통보",
+      "answer_text": "본인과 소속 부대장",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "군·교정시설 등 공동생활자의 경우 법정 예외에 따라 해당 기관장에게도 결과를 통보한다. 일반 직장 상사에게 통보하는 것은 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "HIV-017",
+        "HIV-018"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-ANN-013-F02"
+      ]
+    },
+    {
+      "id": "2026-M2-09",
+      "year": 2026,
+      "number": 9,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "국민건강증진법",
+      "topic": "의원 옥상 흡연실과 출입구 금연표지 미설치",
+      "scenario": "의원 옥상 흡연실과 출입구 금연표지 미설치",
+      "answer_text": "금연구역 안내 표지판을 설치하지 않아 시정명령 대상이 됨",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료기관 흡연실은 옥상 또는 출입구 10m 이상 떨어진 실외에 설치할 수 있다. 옥상은 별도의 선택지이므로 7m라는 사실만으로 위반이 아니다. 금연표지 미설치는 시정명령 사유다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "PRO-031",
+        "PRO-019"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033025335",
+          "reference": "국민건강증진법 제9조 제9항"
+        },
+        {
+          "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=156180101&gubun=#page=2",
+          "reference": "시행규칙 별표 2"
+        }
+      ],
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-10",
+      "year": 2026,
+      "number": 10,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "병상 증설 및 명칭 변경의 병원 개설허가 변경 사전심의",
+      "scenario": "병상 증설 및 명칭 변경의 병원 개설허가 변경 사전심의",
+      "answer_text": "관할 시·도지사",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "병원급 개설허가 변경은 시·도지사의 권한이다. 의원급 변경신고와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-013",
+        "MED-093"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-E-2026-M2-10"
+      ]
+    },
+    {
+      "id": "2026-M2-11",
+      "year": 2026,
+      "number": 11,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "응급의료법",
+      "topic": "휴일에 등산 중 만난 위급 환자에게 의사가 응급처치를 시행",
+      "scenario": "휴일에 등산 중 만난 위급 환자에게 의사가 응급처치를 시행",
+      "answer_text": "고의 또는 중대한 과실이 없으면 손해배상책임을 지지 않는다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "업무 외 선의의 응급의료에 관한 법정 요건을 충족하고 고의·중대한 과실이 없다면 민사상 손해배상책임 면제 대상이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-12",
+      "year": 2026,
+      "number": 12,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "혈액관리법",
+      "topic": "수혈 뒤 혈액이 HCV 관련 부적격으로 판정되어 수혈자 확인",
+      "scenario": "수혈 뒤 혈액이 HCV 관련 부적격으로 판정되어 수혈자 확인",
+      "answer_text": "혈액원",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "제공 답안은 혈액원이다. 혈액원이 의료기관을 통해 수혈자 정보를 확인하는 절차와 수혈자에게 알릴 의무를 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "BLD-028"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-T063"
+      ]
+    },
+    {
+      "id": "2026-M2-13",
+      "year": 2026,
+      "number": 13,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "전원 뒤 의식이 없어진 환자의 수술기록 송부 요청",
+      "scenario": "전원 뒤 의식이 없어진 환자의 수술기록 송부 요청",
+      "answer_text": "환자 보호자의 동의 없이 진료기록 사본을 송부한다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "환자가 의식이 없고 보호자 동의를 받을 수 없는 경우 의료기관 간 진료기록 송부에 관한 동의 예외가 적용된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-050",
+        "MED-128"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-14",
+      "year": 2026,
+      "number": 14,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "감염병예방법",
+      "topic": "홍역 역학조사에 필요한 환자 기록 제출을 개인정보를 이유로 거절",
+      "scenario": "홍역 역학조사에 필요한 환자 기록 제출을 개인정보를 이유로 거절",
+      "answer_text": "역학조사에 필요한 자료 제출을 거부한 의사 '갑'은 벌금 대상이다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "적법한 역학조사나 자료제출 요구는 법적 근거가 있으면 동의가 없어도 가능하다. 제공 답안은 벌금이며 요청권자·위임·적용 조문은 구별해 확인한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "INF-009",
+        "INF-026",
+        "INF-021"
+      ],
+      "issue": null,
+      "test_type": "sanction",
+      "display_order": 5,
+      "related_mini_game_ids": [
+        "CLASS-2-03"
+      ]
+    },
+    {
+      "id": "2026-M2-15",
+      "year": 2026,
+      "number": 15,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "보건의료기본법",
+      "topic": "수술 부작용을 설명하지 않은 채 동의서 서명을 받음",
+      "scenario": "수술 부작용을 설명하지 않은 채 동의서 서명을 받음",
+      "answer_text": "보건의료서비스에 관한 자기결정권",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "충분한 설명에 근거해 동의 여부를 결정할 권리가 침해되므로 자기결정권에 해당한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-003",
+        "MED-132"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-16",
+      "year": 2026,
+      "number": 16,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료법",
+      "topic": "사기죄 징역 실형 종료 후 취소 면허의 재교부",
+      "scenario": "사기죄 징역 실형 종료 후 취소 면허의 재교부",
+      "answer_text": "형의 집행이 종료된 후 5년이 경과하고, 취소일부터 3년도 경과한 후에 재교부를 신청할 수 있다.",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "실형 집행 종료 후 결격기간 5년과 면허취소 후 재교부 제한 3년을 모두 충족해야 한다. 기간이 지나도 자동 회복되는 것은 아니다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-178"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "sources": [
+        {
+          "reference": "의료법 제65조 제1항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029122371"
+        },
+        {
+          "reference": "의료법 제65조 제2항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313"
+        }
+      ],
+      "display_order": 5,
+      "mini_game_ids": [
+        "TIME-ANN-057-F01",
+        "TIME-ANN-057-F05"
+      ]
+    },
+    {
+      "id": "2026-M2-17",
+      "year": 2026,
+      "number": 17,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "연명의료결정법",
+      "topic": "의식 저하 말기암 환자의 가족들이 연명의료 결정을 두고 의견 불일치",
+      "scenario": "의식 저하 말기암 환자의 가족들이 연명의료 결정을 두고 의견 불일치",
+      "answer_text": "환자가 임종과정에 있는지에 대한 의학적 판단",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "가족 합의보다 먼저 임종과정에 있는지의 의학적 판단을 확인한다. 담당의사와 해당 분야 전문의의 판단 및 법정 예외를 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "EOL-002",
+        "EOL-005",
+        "EOL-033"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-M2-18",
+      "year": 2026,
+      "number": 18,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "마약류관리법",
+      "topic": "의원의 모르핀 취급 및 환자 정보를 보고하는 대상",
+      "scenario": "의원의 모르핀 취급 및 환자 정보를 보고하는 대상",
+      "answer_text": "식품의약품안전처장",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "마약류 취급보고는 식품의약품안전처장에게 한다. 사고 발생 보고 관청과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "NAR-039",
+        "NAR-098"
+      ],
+      "related_ids": [
+        "NAR-057"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "mini_game_ids": [
+        "AUTH-E-2025-16"
+      ]
+    },
+    {
+      "id": "2026-M2-19",
+      "year": 2026,
+      "number": 19,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "검역법",
+      "topic": "입국자가 콜레라 검역감염병 환자로 확진",
+      "scenario": "입국자가 콜레라 검역감염병 환자로 확진",
+      "answer_text": "감염력이 없어질 때까지 격리한다.",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "확진된 검역감염병 환자는 감염력이 없어질 때까지 격리한다. 최대 잠복기간은 접촉자 등 감시 기준이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "QUA-008"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5,
+      "related_mini_game_ids": [
+        "CLASS-2-04"
+      ]
+    },
+    {
+      "id": "2026-M2-20",
+      "year": 2026,
+      "number": 20,
+      "session": "M2",
+      "display_exam": "2026 임종평 2차",
+      "law": "의료윤리",
+      "topic": "치료 효과가 큰 폐암 수술을 숙고 끝에 거부하는 환자",
+      "scenario": "치료 효과가 큰 폐암 수술을 숙고 끝에 거부하는 환자",
+      "answer_text": "자율성 존중 원칙 대 선행 원칙",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "환자의 자율적 치료 거부를 존중할 의무와 환자에게 이로운 치료를 제공하려는 선행 원칙의 충돌이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 5
+    },
+    {
+      "id": "2026-JUL-01",
+      "year": 2026,
+      "number": 1,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "해킹으로 전자의무기록의 진료정보가 유출된 병원",
+      "scenario": "해킹으로 전자의무기록의 진료정보가 유출된 병원",
+      "answer_text": "보건복지부장관",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "진료정보 침해사고 사실은 보건복지부장관에게 즉시 통지해야 한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-002"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-T040"
+      ]
+    },
+    {
+      "id": "2026-JUL-02",
+      "year": 2026,
+      "number": 2,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "지역보건법",
+      "topic": "다른 군에서 이동검진차량으로 주민 검진을 시행",
+      "scenario": "다른 군에서 이동검진차량으로 주민 검진을 시행",
+      "answer_text": "'나'군 관할 보건소장",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "기관 소재지가 아니라 검진을 시행하는 지역 관할 보건소장에게 신고한다. 시행규칙상 원칙적으로 10일 전까지다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "REG-016",
+        "REG-015"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "related_mini_game_ids": [
+        "TIME-ANN-060-F02"
+      ],
+      "mini_game_ids": [
+        "AUTH-ANN-060-F01"
+      ]
+    },
+    {
+      "id": "2026-JUL-03",
+      "year": 2026,
+      "number": 3,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "정기 진료받던 환자 사망 후 다시 진료하지 않고 진단서를 발급할 수 있는 기한",
+      "scenario": "정기 진료받던 환자 사망 후 다시 진료하지 않고 진단서를 발급할 수 있는 기한",
+      "answer_text": "48시간",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "최종 진료 시점부터 48시간 이내에 사망한 경우가 예외에 해당한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-034",
+        "MED-153"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "TIME-ANN-001-F02"
+      ]
+    },
+    {
+      "id": "2026-JUL-04",
+      "year": 2026,
+      "number": 4,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "150병상 종합병원을 400병상으로 확장",
+      "scenario": "150병상 종합병원을 400병상으로 확장",
+      "answer_text": "정신건강의학과",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "300병상 초과 종합병원에는 정신건강의학과와 치과가 필수 진료과목에 추가된다. 문항 선지에는 정신건강의학과만 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "MED-074"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    },
+    {
+      "id": "2026-JUL-05",
+      "year": 2026,
+      "number": 5,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "마약류관리법",
+      "topic": "마약류통합관리시스템 구축·운영 주체",
+      "scenario": "마약류통합관리시스템 구축·운영 주체",
+      "answer_text": "식품의약품안전처장",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "식품의약품안전처장이 마약류 통합정보를 관리하기 위한 시스템을 구축·운영한다. 취급보고의 수신자도 식약처장이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "NAR-039",
+        "NAR-057",
+        "NAR-098"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-E-2026-JUL-05"
+      ]
+    },
+    {
+      "id": "2026-JUL-06",
+      "year": 2026,
+      "number": 6,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "응급실에서 검안한 사체가 변사로 의심",
+      "scenario": "응급실에서 검안한 사체가 변사로 의심",
+      "answer_text": "관할 경찰서장",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "사체 소재지를 관할하는 경찰서장에게 신고해야 한다. 보건소장에 대한 감염병 신고와 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-090",
+        "MED-134"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-MED-026"
+      ]
+    },
+    {
+      "id": "2026-JUL-07",
+      "year": 2026,
+      "number": 7,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "허위 진단서로 자격정지 중 의료행위를 해 면허취소",
+      "scenario": "허위 진단서로 자격정지 중 의료행위를 해 면허취소",
+      "answer_text": "2년",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "자격정지 기간 중 의료행위에 따른 면허취소는 취소일부터 2년 이내 재교부 제한이 적용된다. 결격 및 교육 등 다른 요건도 충족해야 한다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-024"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "sources": [
+        {
+          "reference": "의료법 제65조 제1항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029122371"
+        },
+        {
+          "reference": "의료법 제65조 제2항",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313"
+        }
+      ],
+      "display_order": 4,
+      "mini_game_ids": [
+        "TIME-T035B"
+      ]
+    },
+    {
+      "id": "2026-JUL-08",
+      "year": 2026,
+      "number": 8,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "혈액관리법",
+      "topic": "헌혈증서를 제출한 환자에게 무상수혈한 의료기관의 보상 청구처",
+      "scenario": "헌혈증서를 제출한 환자에게 무상수혈한 의료기관의 보상 청구처",
+      "answer_text": "대한적십자사 회장",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "헌혈증서에 따른 수혈비용 보상 청구는 대한적십자사 회장과 관련된다. 혈액원장 및 보건복지부장관과 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-E-2026-JUL-08"
+      ]
+    },
+    {
+      "id": "2026-JUL-09",
+      "year": 2026,
+      "number": 9,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "배치기관이 아닌 병원이 공중보건의사를 당직의사로 처음 고용",
+      "scenario": "배치기관이 아닌 병원이 공중보건의사를 당직의사로 처음 고용",
+      "answer_text": "종합병원에 시정 명령",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "제공 답안은 병원에 대한 시정명령이다. 공중보건의사의 근무지 이탈 처분과 고용기관의 제재를 구별한다. 배치·파견기관이 아닌 의료기관의 공중보건의사 고용은 제36조의2 위반으로 제63조 제1항의 시정 등 조치 대상이다. 게임은 법률상 조치 범위를 묻는다.",
+      "verification": "specific_current_source_checked_historical_target_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "MED-181"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "sanction",
+      "display_order": 4,
+      "sources": [
+        {
+          "reference": "의료법 제36조의2",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0036&lsiSeq=279731&urlMode=lsScJoRltInfoR"
+        },
+        {
+          "reference": "의료법 제63조",
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850631"
+        }
+      ]
+    },
+    {
+      "id": "2026-JUL-10",
+      "year": 2026,
+      "number": 10,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "검역법",
+      "topic": "콜레라 감염이 의심되는 입국 승무원의 감시·격리 상한",
+      "scenario": "콜레라 감염이 의심되는 입국 승무원의 감시·격리 상한",
+      "answer_text": "5일",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "제공 답안은 최대 잠복기간인 5일이다. 확진 또는 검역감염병 환자등에 해당하는 의사환자 격리와 단순 접촉·위험 노출자의 감시를 구별해야 한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "QUA-009",
+        "QUA-026"
+      ],
+      "issue": "의심 표현의 법정 분류 재확인",
+      "test_type": "rule",
+      "display_order": 4,
+      "related_mini_game_ids": [
+        "CLASS-2-04"
+      ],
+      "mini_game_ids": [
+        "TIME-QUA-01"
+      ]
+    },
+    {
+      "id": "2026-JUL-11",
+      "year": 2026,
+      "number": 11,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "의료법",
+      "topic": "환자 가족이 병원 입구를 점거해 진료를 방해",
+      "scenario": "환자 가족이 병원 입구를 점거해 진료를 방해",
+      "answer_text": "의료기술 등에 대한 보호",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "의료인의 진료와 의료기관 시설의 보호에 관한 의료법상 의료기술 등에 대한 보호 규정과 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    },
+    {
+      "id": "2026-JUL-12",
+      "year": 2026,
+      "number": 12,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "감염병예방법",
+      "topic": "표본감시 대상 감염병 선택",
+      "scenario": "표본감시 대상 감염병 선택",
+      "answer_text": "수족구병",
+      "answer_numbers": [
+        4
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "수족구병은 제4급 표본감시 대상이다. 결핵·수두는 2급, B형간염은 3급, 디프테리아는 1급으로 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "INF-047"
+      ],
+      "related_ids": [
+        "INF-048"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "CLASS-4-08"
+      ]
+    },
+    {
+      "id": "2026-JUL-13",
+      "year": 2026,
+      "number": 13,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "국민건강증진법",
+      "topic": "구청장의 주민 보건교육·건강상담 사업 시행 대상",
+      "scenario": "구청장의 주민 보건교육·건강상담 사업 시행 대상",
+      "answer_text": "보건소장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "국민건강증진법상 구청장이 보건소장에게 해당 건강증진사업을 시행하게 할 수 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-E-2026-JUL-13"
+      ]
+    },
+    {
+      "id": "2026-JUL-14",
+      "year": 2026,
+      "number": 14,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "감염병예방법",
+      "topic": "예방접종증명서 발급 지원 시스템 구축·운영 주체",
+      "scenario": "예방접종증명서 발급 지원 시스템 구축·운영 주체",
+      "answer_text": "질병관리청장",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "예방접종통합관리시스템은 질병관리청장이 구축·운영한다. 증명서 발급 가능 기관과 시스템 운영 주체를 구별한다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "INF-063"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-E-2026-JUL-14"
+      ]
+    },
+    {
+      "id": "2026-JUL-15",
+      "year": 2026,
+      "number": 15,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "보건의료기본법",
+      "topic": "효과·안전성이 떨어지는 약의 처방 요청을 의사가 거절",
+      "scenario": "효과·안전성이 떨어지는 약의 처방 요청을 의사가 거절",
+      "answer_text": "학식과 경험, 양심에 따라 환자에게 양질의 적절한 보건의료서비스를 제공하기 위하여 노력해야 함",
+      "answer_numbers": [
+        3
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "학식·경험·양심에 따라 양질의 적절한 보건의료서비스를 제공하려는 보건의료인의 책임이 핵심이다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    },
+    {
+      "id": "2026-JUL-16",
+      "year": 2026,
+      "number": 16,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "마약류관리법",
+      "topic": "보유 프로포폴 도난 인지 후 발생보고의 최대 기한",
+      "scenario": "보유 프로포폴 도난 인지 후 발생보고의 최대 기한",
+      "answer_text": "5일",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "사고 발생 사실을 지체 없이 보고하되, 그 사실을 안 날부터 5일 이내에 보고서를 제출한다. 도난은 수사기관 증빙과 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "NAR-081",
+        "NAR-082",
+        "NAR-100"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "TIME-ANN-017-F04"
+      ]
+    },
+    {
+      "id": "2026-JUL-17",
+      "year": 2026,
+      "number": 17,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "응급의료법",
+      "topic": "500병상 종합병원의 응급환자 예비병상 최소 수",
+      "scenario": "500병상 종합병원의 응급환자 예비병상 최소 수",
+      "answer_text": "5병상",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "제공 답안은 5병상이다. 예비병상 확보의무 및 병상 수 산정 기준을 시행규칙과 대조할 필요가 있다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "EMR-022"
+      ],
+      "related_ids": [
+        "EMR-023"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    },
+    {
+      "id": "2026-JUL-18",
+      "year": 2026,
+      "number": 18,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "국민건강보험법",
+      "topic": "경제성·치료효과 불확실해 추가 근거가 필요한 신약의 급여 유형",
+      "scenario": "경제성·치료효과 불확실해 추가 근거가 필요한 신약의 급여 유형",
+      "answer_text": "선별급여",
+      "answer_numbers": [
+        2
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "선별급여는 경제성이나 치료효과 등의 불확실성을 검증할 필요가 있는 요양급여와 관련된다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    },
+    {
+      "id": "2026-JUL-19",
+      "year": 2026,
+      "number": 19,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "에이즈예방법",
+      "topic": "학술연구 중 혈액검사에서 HIV 감염인을 발견",
+      "scenario": "학술연구 중 혈액검사에서 HIV 감염인을 발견",
+      "answer_text": "질병관리청장",
+      "answer_numbers": [
+        1
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "연구 또는 혈액·혈액제제 검사로 발견한 경우 24시간 이내 질병관리청장에게 신고한다. 환자 진단·검안의 보건소장 신고와 다르다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [
+        "HIV-011",
+        "HIV-012"
+      ],
+      "related_ids": [],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4,
+      "mini_game_ids": [
+        "AUTH-ANN-012-F03"
+      ]
+    },
+    {
+      "id": "2026-JUL-20",
+      "year": 2026,
+      "number": 20,
+      "session": "JUL",
+      "display_exam": "2026 7월 국시",
+      "law": "연명의료결정법",
+      "topic": "15세 의식불명 환자의 부모가 연명의료중단 의사를 표시",
+      "scenario": "15세 의식불명 환자의 부모가 연명의료중단 의사를 표시",
+      "answer_text": "치료 병원의 혈액종양분과 전문의",
+      "answer_numbers": [
+        5
+      ],
+      "answer_status": "user_supplied_key_unverified",
+      "explanation": "미성년자의 법정대리인 의사표시는 담당의사와 해당 분야 전문의 1명이 확인한다. 임종과정 판단도 별도로 필요하다.",
+      "verification": "exam_date_and_target_law_pending",
+      "source_kind": "user_supplied_transcription_and_key",
+      "quiz_eligible": false,
+      "direct_ids": [],
+      "related_ids": [
+        "EOL-002",
+        "EOL-005"
+      ],
+      "issue": null,
+      "test_type": "rule",
+      "display_order": 4
+    }
+  ],
+  "notes": "120 entries; all six exam keys supplied by user; no independent official key certification. 2026-M1-07 user confirmed no answer; 2024-11 transcription conflict; M1-06 remembered multiple answers. No automatic exam question generation."
+}

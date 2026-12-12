@@ -1,0 +1,2544 @@
+{
+  "target_date": "2027-01-08",
+  "source_version": "1.35",
+  "status": "review_only",
+  "publish": false,
+  "note": "기존 정답/법적 검증 상태 변경 없음. 기출 소재 매핑 및 편집적 우선순위 초안. 신규 사실은 검증 전이며 출제 금지.",
+  "relations": [
+    {
+      "id": "REL-001",
+      "title": "면허 대여",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-028",
+        "MED-040"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-028",
+          "case": "의사가 자신의 면허를 타인에게 빌려주었다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제4호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+          "review_status": "article_65_rechecked"
+        },
+        {
+          "id": "MED-040",
+          "case": "의료인이 자신의 면허를 타인에게 빌려주었다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제87조의2 제2항 제1호",
+          "authority": null,
+          "limit": "징역 5년 또는 벌금 5000만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-002",
+      "title": "진료기록 고의 허위 수정",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-035",
+        "MED-051"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-035",
+          "case": "의사가 진료기록을 고의로 사실과 다르게 수정하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "제66조 제1항 제3호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "이 행위에 대한 의료법상 보건복지부장관의 면허자격 관련 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035278697",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-051",
+          "case": "의사가 진료기록을 고의로 사실과 다르게 수정하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제88조 제1호",
+          "authority": null,
+          "limit": "징역 3년 또는 벌금 3000만원 이하; 제2호 몰수·추징 병과",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-003",
+      "title": "진료기록 미작성",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-088",
+        "MED-129"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-088",
+          "case": "의료인이 진료기록부를 작성하지 않았다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-129",
+          "case": "의사가 진료기록을 작성하지 않았다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 13)",
+          "authority": "보건복지부장관",
+          "limit": "15일",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-004",
+      "title": "진료기록 미보존",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-089",
+        "MED-131"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-089",
+          "case": "의사가 작성한 진료기록부를 작성 후 2년 만에 폐기했다. 다른 적법한 보존본도 없다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "해당 행위의 형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-131",
+          "case": "의사가 진료기록부를 법정 보존기간인 10년 동안 보존하지 않았다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 15)",
+          "authority": "보건복지부장관",
+          "limit": "1개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-005",
+      "title": "본인 기록열람 요구 거부",
+      "relation": "different_subject",
+      "question_ids": [
+        "MED-064",
+        "MED-087"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-064",
+          "case": "의료기관이 정당한 사유 없이 환자 본인의 진료기록 열람 요구를 거부하였다.",
+          "category": "administrative",
+          "answer_code": "CORRECTION_OR_USE_RESTRICTION",
+          "answer": "시정명령 또는 시설·장비 사용 제한·금지",
+          "reference": "제63조 제1항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-087",
+          "case": "의사가 정당한 사유 없이 환자 본인의 진료기록 열람 요구를 거부하였다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-006",
+      "title": "변사 의심 신고 누락",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-090",
+        "MED-134"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-090",
+          "case": "의료인이 시체를 검안하여 변사 의심을 발견하고도 관할 경찰서장에게 신고하지 않았다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-134",
+          "case": "의사가 시체를 검안하여 변사가 의심되었으나 관할 경찰서장에게 신고하지 않았다.",
+          "category": "administrative",
+          "answer_code": "WARNING",
+          "answer": "경고",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 18)",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-007",
+      "title": "폐업 시 기록 미이관",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-016",
+        "MED-159"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-016",
+          "case": "의료기관 개설자가 폐업 신고 시 직접 보관 허가 없이 진료기록부 등을 관할 보건소장에게 넘기지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제92조 제3항 제3호의2",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 과태료를 포함한 법정 벌칙·금전적 제재는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-159",
+          "case": "의료기관 개설자가 폐업 신고 시 직접 보관 허가 없이 진료기록부를 관할 보건소장에게 넘기지 않았다.",
+          "category": "administrative",
+          "answer_code": "WARNING",
+          "answer": "경고",
+          "reference": "의료관계 행정처분 규칙 별표 의료기관 개별기준 12)",
+          "authority": null,
+          "limit": null,
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-008",
+      "title": "방사선 장치 미신고 설치·운영",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-005",
+        "MED-067"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-005",
+          "case": "의원 개설자가 관할 시장·군수·구청장에게 사용일 3일 전까지 신고해야 하는 진단용 엑스선 장치를 신고하지 않은 채 설치하고 실제 환자 진료에 사용했다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제92조 제1항 제2호",
+          "authority": null,
+          "limit": "300만원 이하",
+          "question_scope": "해당 행위의 형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-067",
+          "case": "의료기관이 관할 시장·군수·구청장에게 신고하지 않고 진단용 방사선 발생장치를 설치·운영하였다.",
+          "category": "administrative",
+          "answer_code": "CORRECTION_OR_USE_RESTRICTION",
+          "answer": "시정명령 또는 시설·장비 사용 제한·금지",
+          "reference": "제63조 제1항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-009",
+      "title": "방사선 안전관리책임자 미선임",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-006",
+        "MED-068"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-006",
+          "case": "병원 개설자가 진단용 방사선 발생장치를 설치하고 안전관리책임자를 선임하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제92조 제1항 제3호",
+          "authority": null,
+          "limit": "300만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 과태료를 포함한 법정 벌칙·금전적 제재는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-068",
+          "case": "의료기관 개설자가 진단용 방사선 발생장치 안전관리책임자를 선임하지 않았다.",
+          "category": "administrative",
+          "answer_code": "CORRECTION_OR_USE_RESTRICTION",
+          "answer": "시정명령 또는 시설·장비 사용 제한·금지",
+          "reference": "제63조 제1항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-010",
+      "title": "무자격 개설자에 고용되어 의료행위",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-033",
+        "MED-098"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-033",
+          "case": "의료인이 의료기관을 개설할 자격이 없는 사람에게 고용되어 진료하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "제66조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "이 행위에 대한 의료법상 보건복지부장관의 면허자격 관련 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035278697",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-098",
+          "case": "의료인이 의료기관 개설 자격이 없는 사람에게 고용되어 의료행위를 하였다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-011",
+      "title": "불법 리베이트",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-039",
+        "MED-053"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-039",
+          "case": "의사가 의약품 판매촉진 목적의 불법 리베이트를 받았다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "제66조 제1항 제9호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "이 행위에 대한 의료법상 보건복지부장관의 면허자격 관련 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035278697",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-053",
+          "case": "의사가 의약품 판매촉진 목적의 불법 리베이트를 받았다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제88조 제2호",
+          "authority": null,
+          "limit": "징역 3년 또는 벌금 3000만원 이하; 제2호 몰수·추징 병과",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-012",
+      "title": "폐업 미신고",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-015",
+        "MED-158"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-015",
+          "case": "의원 개설자가 관할 시장·군수·구청장에게 폐업 신고를 하지 않고 폐업했다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제92조 제3항 제3호",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 과태료를 포함한 법정 벌칙·금전적 제재는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "review_status": "obligation_rechecked_penalty_pending"
+        },
+        {
+          "id": "MED-158",
+          "case": "의료기관 개설자가 관할 시장·군수·구청장에게 신고하지 않고 폐업하였다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_REVOCATION_OR_CLOSURE",
+          "answer": "허가취소 또는 폐쇄",
+          "reference": "의료관계 행정처분 규칙 별표 의료기관 개별기준 11)",
+          "authority": null,
+          "limit": null,
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-013",
+      "title": "당직의료인 미배치",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-070",
+        "MED-094",
+        "MED-160"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-070",
+          "case": "입원환자가 있는 병원이 법정 당직의료인을 두지 않았다.",
+          "category": "administrative",
+          "answer_code": "CORRECTION_OR_USE_RESTRICTION",
+          "answer": "시정명령 또는 시설·장비 사용 제한·금지",
+          "reference": "제63조 제1항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-094",
+          "case": "입원환자가 있는 병원이 법정 당직의료인을 두지 않았다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "해당 행위의 형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-160",
+          "case": "입원환자가 있는 병원에 법정 당직의료인을 두지 않았다.",
+          "category": "administrative",
+          "answer_code": "CORRECTIVE_ORDER",
+          "answer": "시정명령",
+          "reference": "의료관계 행정처분 규칙 별표 의료기관 개별기준 13)",
+          "authority": null,
+          "limit": null,
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-014",
+      "title": "진료거부",
+      "relation": "different_subject",
+      "question_ids": [
+        "MED-056",
+        "MED-063",
+        "MED-152"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-056",
+          "case": "의료인이 정당한 사유 없이 진료를 거부하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제89조 제1호",
+          "authority": null,
+          "limit": "징역 1년 또는 벌금 1000만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-063",
+          "case": "의료기관이 정당한 사유 없이 진료를 거부하였다.",
+          "category": "administrative",
+          "answer_code": "CORRECTION_OR_USE_RESTRICTION",
+          "answer": "시정명령 또는 시설·장비 사용 제한·금지",
+          "reference": "제63조 제1항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-152",
+          "case": "의사가 정당한 이유 없이 진료 요청을 거절했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 3)",
+          "authority": "보건복지부장관",
+          "limit": "1개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-015",
+      "title": "거짓 의료광고",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-059",
+        "MED-076"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-059",
+          "case": "의료인이 금지된 거짓 의료광고를 하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제89조 제1호",
+          "authority": null,
+          "limit": "징역 1년 또는 벌금 1000만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-076",
+          "case": "의료인이 법률에서 금지한 거짓 의료광고를 하였다.",
+          "category": "administrative",
+          "answer_code": "ADVERTISING_CORRECTION_MEASURES",
+          "answer": "위반행위 중지·위반사실 공표·정정광고 명령",
+          "reference": "제63조 제2항",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": null,
+          "question_scope": "의료법 제63조에 따라 보건복지부장관 또는 시장·군수·구청장이 명할 수 있는 조치의 범위는? (개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-016",
+      "title": "복수 의료기관 개설·운영",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-058",
+        "MED-142"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-058",
+          "case": "의료인이 둘 이상의 의료기관을 개설·운영하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제87조의2 제2항 제2호",
+          "authority": null,
+          "limit": "5년 이하 징역 또는 5천만원 이하 벌금",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-142",
+          "case": "의사가 둘 이상의 의료기관을 개설·운영했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 24)",
+          "authority": "보건복지부장관",
+          "limit": "3개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-017",
+      "title": "의료기관 밖 의료업",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-092",
+        "MED-141"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-092",
+          "case": "의료인이 법정 예외 없이 의료기관 밖에서 의료업을 하였다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제90조",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 형사벌는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-141",
+          "case": "의사가 법정 예외 없이 의료기관 밖에서 의료업을 했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 24)",
+          "authority": "보건복지부장관",
+          "limit": "3개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-018",
+      "title": "면허 범위 밖 의료행위",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-114",
+        "MED-135"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-114",
+          "case": "의료인이 면허된 범위를 벗어나 의료행위를 하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제87조의2 제2항 제2호",
+          "authority": null,
+          "limit": "5년 이하 징역 또는 5천만원 이하 벌금",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-135",
+          "case": "의료인이 자신의 면허 범위를 벗어난 의료행위를 했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 19)",
+          "authority": "보건복지부장관",
+          "limit": "3개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-019",
+      "title": "다른 의료인에게 면허 외 행위 지시",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-115",
+        "MED-138"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-115",
+          "case": "의료인이 면허 범위를 벗어난 의료행위를 다른 의료인에게 시켰다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제87조의2 제2항 제3호",
+          "authority": null,
+          "limit": "5년 이하 징역 또는 5천만원 이하 벌금",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-138",
+          "case": "의사가 다른 의료인에게 면허 범위 밖 의료행위를 시켰다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 22)",
+          "authority": "보건복지부장관",
+          "limit": "3개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-020",
+      "title": "비의료인에게 의료행위 지시",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "MED-045",
+        "MED-080",
+        "MED-137"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-045",
+          "case": "의사가 무자격자에게 의료행위를 하게 하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제87조의2 제2항 제3호",
+          "authority": null,
+          "limit": "징역 5년 또는 벌금 5000만원 이하",
+          "question_scope": "이 행위에 대한 의료법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-080",
+          "case": "의료기관 종사자가 비의료인에게 의료행위를 하게 하였다.",
+          "category": "administrative",
+          "answer_code": "MEDICAL_BUSINESS_SUSPENSION_OR_REVOCATION_OR_CLOSURE",
+          "answer": "의료업 정지·개설허가 취소·폐쇄명령",
+          "reference": "제64조 제1항 제2호",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": "의료업 정지 1년 이내; 폐쇄명령은 신고 의료기관에 한정",
+          "question_scope": "의료법 제64조 제1항상 가능한 의료기관 행정처분의 범위는? (별표상 개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850655",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-137",
+          "case": "의사가 비의료인에게 의료행위를 시켰다. 생명이나 신체에 중대한 위해를 발생시킬 우려가 있는 수술 등의 면허취소 사유에는 해당하지 않는다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 21)",
+          "authority": "보건복지부장관",
+          "limit": "6개월",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-021",
+      "title": "태아 성별 감별 목적 검사",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "MED-118",
+        "MED-123"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-118",
+          "case": "의사가 태아의 성별을 알아내는 것 자체를 목적으로 임부를 검사하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제88조의2 제1호",
+          "authority": null,
+          "limit": "2년 이하 징역 또는 2천만원 이하 벌금",
+          "question_scope": "의료법상 해당 행위의 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "MED-123",
+          "case": "면허취소 후 재교부받은 이력이 없는 의사가 태아 성별을 알아내기 위한 목적으로 임부를 검사했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "제66조 제1항 제4호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "의료법 제66조상 가능한 면허 관련 행정처분은? (면허 재교부 후 재위반에 따른 취소 사유는 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031170885",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-022",
+      "title": "일회용 의료용품 재사용 위해 발생 여부",
+      "relation": "threshold",
+      "question_ids": [
+        "MED-121",
+        "MED-122"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-121",
+          "case": "의사가 일회용 주사 의료용품을 재사용했으나 환자의 생명 또는 신체에 중대한 위해가 발생하지 않았다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "제66조 제1항 제2호의2",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "이 행위에 대한 의료법상 보건복지부장관의 면허자격 관련 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031170885",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-122",
+          "case": "의사가 법령상 일회용 주사 의료용품을 재사용하여 환자의 생명 또는 신체에 중대한 위해를 발생시켰다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제6호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "review_status": "article_65_rechecked"
+        }
+      ]
+    },
+    {
+      "id": "REL-023",
+      "title": "위해 우려 수술·전신마취·수혈 지시",
+      "relation": "enumeration",
+      "question_ids": [
+        "MED-029",
+        "MED-125",
+        "MED-126",
+        "MED-127"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-029",
+          "case": "의사가 비의료인에게 환자의 생명에 중대한 위해 우려가 있는 수술을 하게 하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제7호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+          "review_status": "article_65_rechecked"
+        },
+        {
+          "id": "MED-125",
+          "case": "의사가 비의료인에게 생명 또는 신체에 중대한 위해 우려가 있는 전신마취를 하게 하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제7호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "review_status": "article_65_rechecked"
+        },
+        {
+          "id": "MED-126",
+          "case": "의사가 비의료인에게 생명 또는 신체에 중대한 위해 우려가 있는 수혈을 하게 하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제7호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "review_status": "article_65_rechecked"
+        },
+        {
+          "id": "MED-127",
+          "case": "의사가 다른 의료인에게 면허 범위 밖의 중대한 위해 우려가 있는 수술을 하게 하였다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_REVOCATION",
+          "answer": "면허취소",
+          "reference": "제65조 제1항 제7호",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 내릴 수 있는 가장 중한 면허 처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "review_status": "article_65_rechecked"
+        }
+      ]
+    },
+    {
+      "id": "REL-024",
+      "title": "보수교육 최초·반복 위반",
+      "relation": "escalation",
+      "question_ids": [
+        "MED-139",
+        "MED-140"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-139",
+          "case": "의사가 법정 보수교육을 처음 이수하지 않았다.",
+          "category": "administrative",
+          "answer_code": "WARNING",
+          "answer": "경고",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 23)",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-140",
+          "case": "의사가 보수교육 미이수로 경고받은 날부터 2년 이내 다시 미이수했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제2호 가목 23)",
+          "authority": "보건복지부장관",
+          "limit": "7일",
+          "question_scope": "의료관계 행정처분 규칙 별표상 기본 처분은? (별도 가중·감경 및 면허취소 사유 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-025",
+      "title": "경고 후 반복 위반",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "MED-168",
+        "MED-169",
+        "MED-170",
+        "MED-171"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-168",
+          "case": "경고 처분을 받은 의료인이 1년 이내 같은 위반행위를 다시 했다 (별도 개별 반복기준 없음).",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제1호 나목",
+          "authority": null,
+          "limit": "1개월",
+          "question_scope": "행정처분 규칙 별표 공통기준상 처분은? (별도 개별 반복기준 및 가중·감경 예외 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-169",
+          "case": "경고 처분을 받은 의료인이 6개월 이내 다른 경고 대상 행위를 했다 (별도 개별 반복기준 없음).",
+          "category": "administrative",
+          "answer_code": "LICENSE_SUSPENSION",
+          "answer": "면허자격정지",
+          "reference": "의료관계 행정처분 규칙 별표 제1호 나목",
+          "authority": null,
+          "limit": "1개월",
+          "question_scope": "행정처분 규칙 별표 공통기준상 처분은? (별도 개별 반복기준 및 가중·감경 예외 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-170",
+          "case": "경고 처분을 받은 의료기관이 1년 이내 같은 위반행위를 다시 했다 (별도 개별 반복기준 없음).",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION",
+          "answer": "업무정지",
+          "reference": "의료관계 행정처분 규칙 별표 제1호 나목",
+          "authority": null,
+          "limit": "1개월",
+          "question_scope": "행정처분 규칙 별표 공통기준상 처분은? (별도 개별 반복기준 및 가중·감경 예외 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        },
+        {
+          "id": "MED-171",
+          "case": "경고 처분을 받은 의료기관이 6개월 이내 다른 경고 대상 행위를 했다 (별도 개별 반복기준 없음).",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION",
+          "answer": "업무정지",
+          "reference": "의료관계 행정처분 규칙 별표 제1호 나목",
+          "authority": null,
+          "limit": "1개월",
+          "question_scope": "행정처분 규칙 별표 공통기준상 처분은? (별도 개별 반복기준 및 가중·감경 예외 없음)",
+          "mandatory": null,
+          "source": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "review_status": "targeted_source_rechecked_exam_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-026",
+      "title": "업무개시명령 위반",
+      "relation": "different_subject",
+      "question_ids": [
+        "MED-083",
+        "MED-100"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "MED-083",
+          "case": "의료기관 개설자가 정당한 사유 없이 적법한 업무개시명령을 이행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "MEDICAL_BUSINESS_SUSPENSION_OR_REVOCATION_OR_CLOSURE",
+          "answer": "의료업 정지·개설허가 취소·폐쇄명령",
+          "reference": "제64조 제1항 제3호",
+          "authority": "보건복지부장관 또는 시장·군수·구청장",
+          "limit": "의료업 정지 1년 이내; 폐쇄명령은 신고 의료기관에 한정",
+          "question_scope": "의료법 제64조 제1항상 가능한 의료기관 행정처분의 범위는? (별표상 개별 처분기준이 아닌 법률상 범위)",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850655",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "MED-100",
+          "case": "의료인이 보건복지부장관 또는 관할 지방자치단체장의 적법한 업무개시명령을 정당한 사유 없이 거부하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제88조 제1호",
+          "authority": null,
+          "limit": "3년 이하 징역 또는 3천만원 이하 벌금",
+          "question_scope": "해당 행위의 형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-027",
+      "title": "응급의료 거부",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-008",
+        "EMR-045"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-008",
+          "case": "응급의료종사자가 업무 중 정당한 사유 없이 응급의료를 거부했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제60조 제3항 제1호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "EMR-045",
+          "case": "응급의료종사자가 업무 중 정당한 사유 없이 응급의료를 거부했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제1호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-028",
+      "title": "응급구조사 비밀누설",
+      "relation": "different_condition",
+      "question_ids": [
+        "EMR-013",
+        "EMR-047"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-013",
+          "case": "응급구조사가 응급환자 이송 중 알게 된 환자의 비밀을 정당한 사유 없이 누설했다. 환자가 고소하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제60조 제3항 제2호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "EMR-047",
+          "case": "응급구조사가 응급환자 이송 중 알게 된 환자의 비밀을 정당한 사유 없이 누설했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제1호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-029",
+      "title": "응급구조사 성명 사용",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-009",
+        "EMR-052"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-009",
+          "case": "응급구조사가 타인에게 자신의 성명을 사용하여 응급구조사 업무를 하게 했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제60조 제3항 제1의2호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "EMR-052",
+          "case": "응급구조사가 다른 사람에게 자신의 성명으로 응급구조사 업무를 수행하게 했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제3의2호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-030",
+      "title": "응급구조사 자격증 대여",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-010",
+        "EMR-053"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-010",
+          "case": "응급구조사 자격증을 타인에게 빌려주었다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제60조 제3항 제1의3호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "EMR-053",
+          "case": "응급구조사가 자격증을 빌려주었다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제3의2호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-031",
+      "title": "의사 지시 없는 응급처치",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-014",
+        "EMR-055"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-014",
+          "case": "응급구조사가 법정 예외 없이 의사의 구체적 지시 없이 응급처치를 했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제60조 제3항 제3호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "partial_source_recheck_v3_target_version_pending"
+        },
+        {
+          "id": "EMR-055",
+          "case": "응급구조사가 법정 예외 없이 의사 지시 없이 응급처치를 했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제5호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-032",
+      "title": "지정기준 위반 및 후속조치",
+      "relation": "escalation",
+      "question_ids": [
+        "EMR-018",
+        "EMR-058",
+        "EMR-059",
+        "EMR-064",
+        "EMR-065"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-018",
+          "case": "응급의료기관이 지정기준에 따른 시설·인력·장비를 유지하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제62조 제1항 제1호",
+          "authority": "보건복지부장관·시도지사·시장군수구청장 중 법정 권한자",
+          "limit": "300만원 이하",
+          "question_scope": "이 행위에 대한 응급의료법상 과태료 등 법정 금전 제재는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-058",
+          "case": "지역응급의료센터가 지정기준상 필요한 인력을 유지하지 못했다.",
+          "category": "administrative",
+          "answer_code": "DESIGNATION_REVOCATION",
+          "answer": "지정취소",
+          "reference": "제35조 제1항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "지정권자가 재량으로 할 수 있는 지정 자체에 관한 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-059",
+          "case": "지역응급의료센터가 지정기준상 필요한 인력을 유지하지 못했다.",
+          "category": "administrative",
+          "answer_code": "CORRECTIVE_ORDER",
+          "answer": "시정명령",
+          "reference": "제35조 제2항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "관할 행정청이 일정 기간을 정하여 반드시 해야 하는 위반사항 개선 조치는?",
+          "mandatory": true,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-064",
+          "case": "응급의료기관이 지정기준 미달로 시정명령을 받았다.",
+          "category": "administrative",
+          "answer_code": "FUNDING_SUSPENSION",
+          "answer": "재정 지원 전부 또는 일부 중단",
+          "reference": "제35조 제3항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "명령이 이행될 때까지 관할 행정청이 할 수 있는 재정 지원 관련 조치는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-065",
+          "case": "응급의료기관이 지정기준 미달로 시정명령을 받고도 이행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "FEE_REDUCTION",
+          "answer": "응급의료수가 차감",
+          "reference": "제35조 제4항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "보건복지부장관이 일정 기간 동안 할 수 있는 응급의료수가 관련 조치는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "context_revised_sanction_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-033",
+      "title": "이송처치료 과다 징수",
+      "relation": "different_subject",
+      "question_ids": [
+        "EMR-049",
+        "EMR-070"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-049",
+          "case": "응급의료종사자가 이송처치료를 과다 징수했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-070",
+          "case": "이송업자가 이송처치료를 과다하게 징수했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_REVOCATION_OR_CLOSURE_OR_SUSPENSION",
+          "answer": "허가취소·폐쇄 또는 업무정지",
+          "reference": "제55조 제3항 제3호",
+          "authority": "보건복지부장관·시도지사·시장군수구청장(관할에 따름)",
+          "limit": null,
+          "question_scope": "응급의료법에 따라 해당 기관 또는 사업자에게 할 수 있는 개설·영업 관련 행정처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsSc.do?menuId=1&query=응급의료에+관한+법률",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-034",
+      "title": "이송처치료 외 비용 징수",
+      "relation": "different_subject",
+      "question_ids": [
+        "EMR-050",
+        "EMR-071"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-050",
+          "case": "응급의료종사자가 이송처치료 외 별도 비용을 징수했다.",
+          "category": "administrative",
+          "answer_code": "LICENSE_OR_CERTIFICATE_REVOCATION_OR_SUSPENSION",
+          "answer": "면허·자격 취소 또는 정지",
+          "reference": "제55조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "정지 6개월 이내",
+          "question_scope": "이 행위에 대한 응급의료법상 보건복지부장관의 면허·자격 관련 처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-071",
+          "case": "이송업자가 이송처치료 외 별도 비용을 징수했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_REVOCATION_OR_CLOSURE_OR_SUSPENSION",
+          "answer": "허가취소·폐쇄 또는 업무정지",
+          "reference": "제55조 제3항 제3호",
+          "authority": "보건복지부장관·시도지사·시장군수구청장(관할에 따름)",
+          "limit": null,
+          "question_scope": "응급의료법에 따라 해당 기관 또는 사업자에게 할 수 있는 개설·영업 관련 행정처분은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsSc.do?menuId=1&query=응급의료에+관한+법률",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-035",
+      "title": "응급환자 진료 업무 미수행",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-060",
+        "EMR-061"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-060",
+          "case": "응급의료기관이 법률상 맡은 응급환자 진료 업무를 수행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "DESIGNATION_REVOCATION",
+          "answer": "지정취소",
+          "reference": "제35조 제1항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "지정권자가 재량으로 할 수 있는 지정 자체에 관한 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-061",
+          "case": "응급의료기관이 법률상 맡은 응급환자 진료 업무를 수행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "CORRECTIVE_ORDER",
+          "answer": "시정명령",
+          "reference": "제35조 제2항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "관할 행정청이 일정 기간을 정하여 반드시 해야 하는 위반사항 개선 조치는?",
+          "mandatory": true,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-036",
+      "title": "지정권자 시정명령 불이행",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "EMR-062",
+        "EMR-063"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EMR-062",
+          "case": "응급의료기관이 지정권자의 적법한 시정명령을 이행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "DESIGNATION_REVOCATION",
+          "answer": "지정취소",
+          "reference": "제35조 제1항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "지정권자가 재량으로 할 수 있는 지정 자체에 관한 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "EMR-063",
+          "case": "응급의료기관이 지정권자의 적법한 시정명령을 이행하지 않았다.",
+          "category": "administrative",
+          "answer_code": "CORRECTIVE_ORDER",
+          "answer": "시정명령",
+          "reference": "제35조 제2항",
+          "authority": null,
+          "limit": null,
+          "question_scope": "관할 행정청이 일정 기간을 정하여 반드시 해야 하는 위반사항 개선 조치는?",
+          "mandatory": true,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-037",
+      "title": "마약류관리자 미설치",
+      "relation": "escalation",
+      "question_ids": [
+        "NAR-042",
+        "NAR-109",
+        "NAR-118"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-042",
+          "case": "마약류취급의료업자 4명 이상이 근무하고 마약을 취급하는 의료기관의 대표자가 마약류관리자를 두지 않고 마약을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제63조 제1항 제6호",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        },
+        {
+          "id": "NAR-109",
+          "case": "마약을 취급하며 마약류취급의료업자 4명 이상이 근무하는 의료기관의 대표자가 마약류관리자를 두지 않았다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 러목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제1호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        },
+        {
+          "id": "NAR-118",
+          "case": "마약을 취급하며 마약류취급의료업자 4명 이상이 근무하는 의료기관의 대표자가 마약류관리자 설치 의무를 3회 이상 위반했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+          "answer": "허가·지정·승인 취소",
+          "reference": "제44조 제1항 제2호 라목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제2호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-038",
+      "title": "사고마약류 보고 누락",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "NAR-081",
+        "NAR-100",
+        "NAR-117"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-081",
+          "case": "의사가 보유 마약류의 분실 사실을 안 날부터 5일 이내 의료기관 개설허가·신고 관청에 사고마약류 발생 보고서를 제출하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제69조 제1항 제5호",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        },
+        {
+          "id": "NAR-100",
+          "case": "마약류취급자가 사고마약류 발생 사실을 안 날부터 5일 이내 해당 허가관청에 보고하지 않았다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 차목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제1호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        },
+        {
+          "id": "NAR-117",
+          "case": "마약류제조업자가 사고마약류 발생에 따른 관할 관청 보고 의무를 3회 이상 위반했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+          "answer": "허가·지정·승인 취소",
+          "reference": "제44조 제1항 제2호 라목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "법률상 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-039",
+      "title": "마약 임의 폐기",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NAR-048",
+        "NAR-101"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-048",
+          "case": "의원 개설자인 마약류취급의료업자가 사용기한이 지난 마약을 관할 관청에 폐기신청하지 않고 임의로 폐기하였다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제63조 제1항 제9호",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "해당 행위에 대한 마약류관리법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "duty_context_revised_sanction_pending"
+        },
+        {
+          "id": "NAR-101",
+          "case": "의원 개설자인 마약류취급의료업자가 사용기한이 지난 마약을 관할 관청에 폐기신청하지 않고 임의 폐기했다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 차목",
+          "authority": "해당 허가관청",
+          "limit": "1년 이내",
+          "question_scope": "법률상 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-040",
+      "title": "마약 저장 기준 위반",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NAR-069",
+        "NAR-103"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-069",
+          "case": "마약류취급의료업자인 의사가 마약을 이중 잠금장치가 설치된 견고한 금고가 아닌 일반 수납장에 보관했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제64조 제11호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "obligation_checked_penalty_and_target_version_pending"
+        },
+        {
+          "id": "NAR-103",
+          "case": "마약류취급의료업자인 의사가 마약을 이중 잠금장치가 설치된 견고한 금고 대신 일반 수납장에 보관했다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 타목",
+          "authority": "해당 허가관청",
+          "limit": "1년 이내",
+          "question_scope": "법률상 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-041",
+      "title": "마약류 처방전 보존 위반",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NAR-088",
+        "NAR-108"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-088",
+          "case": "마약류취급의료업자가 마약류 처방전을 2년간 보존하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제69조 제1항 제7호",
+          "authority": null,
+          "limit": "500만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+          "review_status": "penalty_clause_checked_context_pending"
+        },
+        {
+          "id": "NAR-108",
+          "case": "의사가 마약류 처방전을 2년간 보존하지 않았다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 더목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제1호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-042",
+      "title": "취급보고 미이행",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "NAR-039",
+        "NAR-057",
+        "NAR-098",
+        "NAR-116"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-039",
+          "case": "의료업자가 식품의약품안전처장에게 취급보고를 하지 않고 마약을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제63조 제1항 제6호",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-057",
+          "case": "식품의약품안전처장에게 취급보고하지 않고 향정신성의약품을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제64조 제2호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-098",
+          "case": "마약류취급자가 식품의약품안전처장에게 취급보고를 하지 않았다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 자목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제1호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-116",
+          "case": "마약류취급자가 취급보고 의무를 3회 이상 위반했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+          "answer": "허가·지정·승인 취소",
+          "reference": "제44조 제1항 제2호 라목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제2호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-043",
+      "title": "거짓 취급보고",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "NAR-043",
+        "NAR-058",
+        "NAR-099"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-043",
+          "case": "식품의약품안전처장에게 거짓 취급보고를 하고 마약을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제63조 제1항 제7호",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-058",
+          "case": "식품의약품안전처장에게 거짓 취급보고를 하고 향정신성의약품을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제64조 제2호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-099",
+          "case": "마약류취급자가 식품의약품안전처장에게 거짓 취급보고를 했다.",
+          "category": "administrative",
+          "answer_code": "HANDLING_OR_BUSINESS_SUSPENSION",
+          "answer": "업무·취급정지",
+          "reference": "제44조 제1항 제1호 자목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제1호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-044",
+      "title": "부정한 제조업 허가 취득",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NAR-024",
+        "NAR-121"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-024",
+          "case": "제약업자가 거짓 자료를 제출하여 식품의약품안전처장에게 마약류제조업 허가를 받았다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제61조 제1항 제8의2호",
+          "authority": null,
+          "limit": "5년 이하 또는 5천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "partial_source_check_pending"
+        },
+        {
+          "id": "NAR-121",
+          "case": "제약업자가 거짓 자료를 제출해 마약류제조업 허가를 받았다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+          "answer": "허가·지정·승인 취소",
+          "reference": "제44조 제1항 제2호 자목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제2호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "sanction_checked_duty_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-045",
+      "title": "업무정지 중 업무",
+      "relation": "different_subject_or_condition",
+      "question_ids": [
+        "NAR-054",
+        "NAR-073",
+        "NAR-074",
+        "NAR-122"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NAR-054",
+          "case": "업무정지 기간 중 업무를 하여 마약을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제63조 제1항 제15호",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-073",
+          "case": "업무정지 기간 중 업무를 하여 향정신성의약품을 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제64조 제18호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-074",
+          "case": "업무정지 기간 중 업무를 하여 대마를 취급했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제64조 제19호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "review_status": "manual_triage_legal_pending"
+        },
+        {
+          "id": "NAR-122",
+          "case": "마약류취급자가 업무정지 기간 중 업무를 했다.",
+          "category": "administrative",
+          "answer_code": "PERMIT_DESIGNATION_APPROVAL_REVOCATION",
+          "answer": "허가·지정·승인 취소",
+          "reference": "제44조 제1항 제2호 카목",
+          "authority": "해당 허가관청",
+          "limit": null,
+          "question_scope": "마약류관리법 제44조 제1항 제2호에 따른 법률상 행정처분 유형은? (개별 위반횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "review_status": "manual_triage_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-046",
+      "title": "소독업 휴업 미신고",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "INF-082",
+        "INF-093"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "INF-082",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 휴업 신고를 하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제83조 제3항 제4호",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 감염병예방법상 형사벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "INF-093",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 휴업 신고를 하지 않았다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION_OR_CLOSURE",
+          "answer": "영업정지 또는 폐쇄명령",
+          "reference": "제59조 제1항 제1호",
+          "authority": "특별자치시장·특별자치도지사 또는 시장·군수·구청장",
+          "limit": "영업정지 6개월 이내 또는 폐쇄",
+          "question_scope": "법률 본문에서 정한 행정처분의 종류는? (개별 위반 횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-047",
+      "title": "소독업 폐업 미신고",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "INF-083",
+        "INF-094"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "INF-083",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 폐업 신고를 하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제83조 제3항 제4호",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 감염병예방법상 형사벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "INF-094",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 폐업 신고를 하지 않았다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION_OR_CLOSURE",
+          "answer": "영업정지 또는 폐쇄명령",
+          "reference": "제59조 제1항 제1호",
+          "authority": "특별자치시장·특별자치도지사 또는 시장·군수·구청장",
+          "limit": "영업정지 6개월 이내 또는 폐쇄",
+          "question_scope": "법률 본문에서 정한 행정처분의 종류는? (개별 위반 횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-048",
+      "title": "소독업 재개업 미신고",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "INF-084",
+        "INF-095"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "INF-084",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 재개업 신고를 하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제83조 제3항 제4호",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 감염병예방법상 형사벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "INF-095",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 재개업 신고를 하지 않았다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION_OR_CLOSURE",
+          "answer": "영업정지 또는 폐쇄명령",
+          "reference": "제59조 제1항 제1호",
+          "authority": "특별자치시장·특별자치도지사 또는 시장·군수·구청장",
+          "limit": "영업정지 6개월 이내 또는 폐쇄",
+          "question_scope": "법률 본문에서 정한 행정처분의 종류는? (개별 위반 횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-049",
+      "title": "소독업 승계 미신고",
+      "relation": "different_condition",
+      "question_ids": [
+        "INF-057",
+        "INF-096"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "INF-057",
+          "case": "소독업을 양수한 사람이 승계일부터 1개월이 지나도록 관할 시장에게 지위승계 신고를 하지 않고 소독업을 운영했다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제80조 제8의2호",
+          "authority": null,
+          "limit": "300만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoR.do?chrClsCd=010202&efYd=20261008&lsiSeq=285325&urlMode=lsInfoR",
+          "review_status": "v35_provisional_approved"
+        },
+        {
+          "id": "INF-096",
+          "case": "소독업자가 특별자치시장·특별자치도지사 또는 시장·군수·구청장에게 지위승계 신고를 하지 않았다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION_OR_CLOSURE",
+          "answer": "영업정지 또는 폐쇄명령",
+          "reference": "제59조 제1항 제1의2호",
+          "authority": "특별자치시장·특별자치도지사 또는 시장·군수·구청장",
+          "limit": "영업정지 6개월 이내 또는 폐쇄",
+          "question_scope": "법률 본문에서 정한 행정처분의 종류는? (개별 위반 횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-050",
+      "title": "소독 기록 미보존",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "INF-085",
+        "INF-098"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "INF-085",
+          "case": "소독업자가 소독 사항을 기록·보존하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제83조 제3항 제5호",
+          "authority": null,
+          "limit": "100만원 이하",
+          "question_scope": "이 행위에 대한 감염병예방법상 형사벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "review_status": "structure_reviewed_legal_pending"
+        },
+        {
+          "id": "INF-098",
+          "case": "소독업자가 소독 실시 사항을 기록·보존하지 않았다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION_OR_CLOSURE",
+          "answer": "영업정지 또는 폐쇄명령",
+          "reference": "제59조 제1항 제2호",
+          "authority": "특별자치시장·특별자치도지사 또는 시장·군수·구청장",
+          "limit": "영업정지 6개월 이내 또는 폐쇄",
+          "question_scope": "법률 본문에서 정한 행정처분의 종류는? (개별 위반 횟수별 처분기준 제외)",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-051",
+      "title": "보건교육사 자격증 대여",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "PRO-011",
+        "PRO-030"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "PRO-011",
+          "case": "보건교육사가 타인에게 자격증을 빌려주었다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제31조의2 제5호",
+          "authority": null,
+          "limit": "1년 이하 또는 1천만원 이하",
+          "question_scope": "국민건강증진법상 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "PRO-030",
+          "case": "보건교육사가 다른 사람에게 자격증을 빌려주었다.",
+          "category": "administrative",
+          "answer_code": "CERTIFICATE_REVOCATION",
+          "answer": "자격취소",
+          "reference": "제12조의5",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "국민건강증진법상 보건교육사 자격에 대한 행정처분은?",
+          "mandatory": true,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-052",
+      "title": "부정한 보험급여 수령",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NHI-009",
+        "NHI-045"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NHI-009",
+          "case": "환자가 거짓으로 보험급여를 받았다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제115조 제4항",
+          "authority": null,
+          "limit": "2년 이하 또는 2천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "NHI-045",
+          "case": "환자가 부정한 방법으로 보험급여를 받았다. 공단이 해당 급여 상당액을 회수하는 조치는?",
+          "category": "administrative",
+          "answer_code": "RECOVERY",
+          "answer": "부당이득 징수",
+          "reference": "제57조 제1항",
+          "authority": "국민건강보험공단",
+          "limit": "급여 상당액",
+          "question_scope": "법률상 가능한 행정조치는?",
+          "mandatory": true,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-053",
+      "title": "요양기관 보험급여 보고명령 위반",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NHI-014",
+        "NHI-037"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NHI-014",
+          "case": "요양기관이 보건복지부장관의 보험급여 관련 보고 명령을 이행하지 않았다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제116조",
+          "authority": null,
+          "limit": "1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "NHI-037",
+          "case": "요양기관이 보건복지부장관의 보험급여 관련 보고 명령에 불응했다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION",
+          "answer": "업무정지",
+          "reference": "제98조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "국민건강보험법상 보건복지부장관이 명할 수 있는 기간을 정한 업무 관련 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-054",
+      "title": "요양기관 거짓 보험급여 서류 제출",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NHI-017",
+        "NHI-038"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NHI-017",
+          "case": "요양기관이 보건복지부장관에게 거짓 보험급여 서류를 제출했다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제116조",
+          "authority": null,
+          "limit": "1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "NHI-038",
+          "case": "요양기관이 보건복지부장관에게 보험급여 관련 거짓 서류를 제출했다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION",
+          "answer": "업무정지",
+          "reference": "제98조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "국민건강보험법상 보건복지부장관이 명할 수 있는 기간을 정한 업무 관련 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-055",
+      "title": "요양기관 공무원 검사 거부",
+      "relation": "parallel_candidate",
+      "question_ids": [
+        "NHI-018",
+        "NHI-039"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "NHI-018",
+          "case": "요양기관이 보건복지부 소속 공무원의 보험급여 관련 검사를 거부했다.",
+          "category": "penalty",
+          "answer_code": "FINE",
+          "answer": "벌금",
+          "reference": "제116조",
+          "authority": null,
+          "limit": "1천만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "NHI-039",
+          "case": "요양기관이 보건복지부 소속 공무원의 보험급여 관련 검사를 거부했다.",
+          "category": "administrative",
+          "answer_code": "BUSINESS_SUSPENSION",
+          "answer": "업무정지",
+          "reference": "제98조 제1항 제2호",
+          "authority": "보건복지부장관",
+          "limit": "1년 이내",
+          "question_scope": "국민건강보험법상 보건복지부장관이 명할 수 있는 기간을 정한 업무 관련 행정처분은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "review_status": "structure_reviewed_legal_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-056",
+      "title": "특정수혈부작용 사망 여부에 따른 신고",
+      "relation": "threshold",
+      "question_ids": [
+        "BLD-042",
+        "BLD-062"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "BLD-042",
+          "case": "의료기관의 장이 사망 이외의 특정수혈부작용 발생을 확인한 날부터 15일 이내에 관할 보건소장을 거쳐 시·도지사에게 신고하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제23조 제1항 제3호",
+          "authority": "보건복지부장관 또는 시·도지사",
+          "limit": "200만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "review_status": "targeted_clause_checked_version_pending"
+        },
+        {
+          "id": "BLD-062",
+          "case": "의료기관의 장이 특정수혈부작용으로 사망한 사실을 확인하고 관할 보건소장을 거쳐 시·도지사에게 지체 없이 신고하지 않았다.",
+          "category": "penalty",
+          "answer_code": "ADMIN_FINE",
+          "answer": "과태료",
+          "reference": "제23조 제1항 제3호",
+          "authority": "보건복지부장관 또는 시·도지사",
+          "limit": "200만원 이하",
+          "question_scope": "형사처벌 또는 과태료는?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "review_status": "targeted_clause_checked_version_pending"
+        }
+      ]
+    },
+    {
+      "id": "REL-057",
+      "title": "임종과정 판단 기록 고의·과실",
+      "relation": "threshold",
+      "question_ids": [
+        "EOL-002",
+        "EOL-033"
+      ],
+      "status": "review_required",
+      "members": [
+        {
+          "id": "EOL-002",
+          "case": "담당의사가 해당 분야 전문의 1명과 확인한 환자의 임종과정 판단 결과를 고의로 허위 기록했다.",
+          "category": "penalty",
+          "answer_code": "PRISON_OR_FINE",
+          "answer": "징역 또는 벌금",
+          "reference": "제39조 제2호",
+          "authority": null,
+          "limit": "3년 이하 또는 3천만원 이하",
+          "question_scope": "이 행위에 대한 연명의료결정법상 기본 형사벌은?",
+          "mandatory": null,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        },
+        {
+          "id": "EOL-033",
+          "case": "의료인이 과실로 임종과정 판단 결과를 허위로 기록했다.",
+          "category": "administrative",
+          "answer_code": "EDUCATION_ORDER",
+          "answer": "교육명령",
+          "reference": "제20조의2 제1항",
+          "authority": "보건복지부장관",
+          "limit": null,
+          "question_scope": "보건복지부장관이 해당 의료기관의 장에게 할 수 있는 교육 관련 명령은?",
+          "mandatory": false,
+          "source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "review_status": "targeted_context_checked_other_requirements_pending"
+        }
+      ]
+    }
+  ]
+}

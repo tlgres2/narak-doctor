@@ -1,0 +1,32 @@
+{
+  "profiles": 139,
+  "active_profiles": 138,
+  "statutory_parent_profiles": 91,
+  "subtypes": {
+    "G": 20,
+    "R": 9,
+    "P": 11
+  },
+  "active_nonstatutory_candidates": 7,
+  "cases_total": 160,
+  "cases_active": 155,
+  "retired_cases": 5,
+  "groups": 25,
+  "case_grade_counts": {
+    "1": 18,
+    "2": 27,
+    "3": 38,
+    "4": 65,
+    "0": 7
+  },
+  "lane_simulations": 15500,
+  "integration": false,
+  "all_clinical_claims_verified": false,
+  "treatment_profiles_enriched": 21,
+  "treatment_structured_rows": 78,
+  "new_sources": 8,
+  "editorial_cases_reviewed": 155,
+  "editorial_profiles_reviewed": 138,
+  "case_rewrites": 32,
+  "profile_field_changes": 9
+}

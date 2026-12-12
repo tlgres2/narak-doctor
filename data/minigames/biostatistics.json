@@ -1,0 +1,1814 @@
+{
+  "records": [
+    {
+      "id": "STAT-001",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "접촉자 50명의 마스크 착용 여부와 감염 여부를 비교한다. 2×2 표의 기대빈도는 충분하다. 적절한 분석법은?",
+      "answer": "카이제곱검정",
+      "answer_code": "STAT-001",
+      "options": [
+        "카이제곱검정",
+        "맥니마 검정",
+        "피셔 정확검정",
+        "독립 t검정"
+      ],
+      "explanation": "독립 관측의 범주형 빈도 비교. 기대빈도가 충분해야 한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "STEX-01",
+          "display_exam": "기출",
+          "topic": "카이제곱검정"
+        }
+      ]
+    },
+    {
+      "id": "STAT-002",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "독립적인 세 지역의 혈액형 분포가 다른지 비교한다. 모든 기대빈도가 충분하다. 적절한 분석법은?",
+      "answer": "카이제곱검정",
+      "answer_code": "STAT-002",
+      "options": [
+        "카이제곱검정",
+        "맥니마 검정",
+        "피셔 정확검정",
+        "독립 t검정"
+      ],
+      "explanation": "독립 관측의 범주형 빈도 비교. 기대빈도가 충분해야 한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-003",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "흡연 여부와 고혈압 유무의 관련성을 2×2 표로 평가한다. 기대빈도는 충분하다. 적절한 분석법은?",
+      "answer": "카이제곱검정",
+      "answer_code": "STAT-003",
+      "options": [
+        "카이제곱검정",
+        "맥니마 검정",
+        "피셔 정확검정",
+        "독립 t검정"
+      ],
+      "explanation": "독립 관측의 범주형 빈도 비교. 기대빈도가 충분해야 한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-004",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "갑상샘항진증 환자 150명을 세 용량군으로 나누어 호르몬 감소량 평균을 비교한다. 정규성·등분산을 충족한다. 적절한 분석법은?",
+      "answer": "일원분산분석(ANOVA)",
+      "answer_code": "STAT-004",
+      "options": [
+        "일원분산분석(ANOVA)",
+        "독립 t검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석"
+      ],
+      "explanation": "독립된 세 집단 이상에서 평균을 비교한다. 정규성과 등분산 가정이 충족된다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "STEX-02",
+          "display_exam": "기출",
+          "topic": "일원분산분석(ANOVA)"
+        }
+      ]
+    },
+    {
+      "id": "STAT-005",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립된 네 식이군의 LDL 평균을 비교한다. 정규성·등분산을 충족한다. 적절한 분석법은?",
+      "answer": "일원분산분석(ANOVA)",
+      "answer_code": "STAT-005",
+      "options": [
+        "일원분산분석(ANOVA)",
+        "독립 t검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석"
+      ],
+      "explanation": "독립된 세 집단 이상에서 평균을 비교한다. 정규성과 등분산 가정이 충족된다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-006",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "서로 다른 세 병원의 환자 평균 재원일수를 비교한다. 정규성·등분산을 충족한다. 적절한 분석법은?",
+      "answer": "일원분산분석(ANOVA)",
+      "answer_code": "STAT-006",
+      "options": [
+        "일원분산분석(ANOVA)",
+        "독립 t검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석"
+      ],
+      "explanation": "독립된 세 집단 이상에서 평균을 비교한다. 정규성과 등분산 가정이 충족된다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-007",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "COPD 환자와 독립적으로 모집한 대조군의 흡연력을 조사했다. 연령·성별을 보정한 COPD 오즈비를 구한다. 적절한 분석법은?",
+      "answer": "로지스틱 회귀분석",
+      "answer_code": "STAT-007",
+      "options": [
+        "로지스틱 회귀분석",
+        "다중선형 회귀분석",
+        "카이제곱검정",
+        "콕스 비례위험모형"
+      ],
+      "explanation": "이분형 결과의 오즈와 설명변수의 관련성을 추정하고 공변량을 보정한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "STEX-03",
+          "display_exam": "기출",
+          "topic": "로지스틱 회귀분석"
+        }
+      ]
+    },
+    {
+      "id": "STAT-008",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "당뇨병 유무와 비만의 관련성을 연령·운동량 보정 후 오즈비로 추정한다. 적절한 분석법은?",
+      "answer": "로지스틱 회귀분석",
+      "answer_code": "STAT-008",
+      "options": [
+        "로지스틱 회귀분석",
+        "다중선형 회귀분석",
+        "카이제곱검정",
+        "콕스 비례위험모형"
+      ],
+      "explanation": "이분형 결과의 오즈와 설명변수의 관련성을 추정하고 공변량을 보정한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-009",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "수술 후 감염 유무에 대한 여러 위험인자의 보정 오즈비를 구한다. 적절한 분석법은?",
+      "answer": "로지스틱 회귀분석",
+      "answer_code": "STAT-009",
+      "options": [
+        "로지스틱 회귀분석",
+        "다중선형 회귀분석",
+        "카이제곱검정",
+        "콕스 비례위험모형"
+      ],
+      "explanation": "이분형 결과의 오즈와 설명변수의 관련성을 추정하고 공변량을 보정한다.",
+      "importance": 3,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-010",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "서로 다른 환자로 구성한 두 약제군의 평균 혈압을 비교한다. 정규성·등분산 충족. 적절한 분석법은?",
+      "answer": "독립 t검정",
+      "answer_code": "STAT-010",
+      "options": [
+        "독립 t검정",
+        "대응 t검정",
+        "만-휘트니 U 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "서로 독립인 두 집단 평균 비교. 이 문항에서는 정규성 및 등분산을 충족한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-011",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "남녀 독립 표본의 평균 혈색소를 비교한다. 정규성·등분산 충족. 적절한 분석법은?",
+      "answer": "독립 t검정",
+      "answer_code": "STAT-011",
+      "options": [
+        "독립 t검정",
+        "대응 t검정",
+        "만-휘트니 U 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "서로 독립인 두 집단 평균 비교. 이 문항에서는 정규성 및 등분산을 충족한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-012",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "두 독립 지역의 평균 출생체중을 비교한다. 정규성·등분산 충족. 적절한 분석법은?",
+      "answer": "독립 t검정",
+      "answer_code": "STAT-012",
+      "options": [
+        "독립 t검정",
+        "대응 t검정",
+        "만-휘트니 U 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "서로 독립인 두 집단 평균 비교. 이 문항에서는 정규성 및 등분산을 충족한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-013",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "동일 환자의 투약 전후 혈압을 비교한다. 개인별 차이는 정규분포다. 적절한 분석법은?",
+      "answer": "대응 t검정",
+      "answer_code": "STAT-013",
+      "options": [
+        "대응 t검정",
+        "독립 t검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "동일 대상 또는 짝지은 관측에서 차이의 평균을 검정한다. 차이가 정규분포를 따른다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-014",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 검체를 두 장비로 측정한 수치의 평균 차이를 검정한다. 차이는 정규분포다. 적절한 분석법은?",
+      "answer": "대응 t검정",
+      "answer_code": "STAT-014",
+      "options": [
+        "대응 t검정",
+        "독립 t검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "동일 대상 또는 짝지은 관측에서 차이의 평균을 검정한다. 차이가 정규분포를 따른다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-015",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "쌍둥이 쌍에서 서로 다른 식이를 적용한 후 체중 차이를 비교한다. 쌍별 차이는 정규분포다. 적절한 분석법은?",
+      "answer": "대응 t검정",
+      "answer_code": "STAT-015",
+      "options": [
+        "대응 t검정",
+        "독립 t검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ],
+      "explanation": "동일 대상 또는 짝지은 관측에서 차이의 평균을 검정한다. 차이가 정규분포를 따른다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-016",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립된 두 치료군의 순서형 통증 점수를 비교한다. 적절한 분석법은?",
+      "answer": "만-휘트니 U 검정",
+      "answer_code": "STAT-016",
+      "options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "독립 t검정",
+        "프리드먼 검정"
+      ],
+      "explanation": "독립 두 집단의 순위 기반 분포 비교. 윌콕슨 순위합 검정과 동등하다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "크루스칼-왈리스 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-017",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "두 독립 집단의 심하게 치우친 소득 분포를 순위로 비교한다. 적절한 분석법은?",
+      "answer": "만-휘트니 U 검정",
+      "answer_code": "STAT-017",
+      "options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "독립 t검정",
+        "프리드먼 검정"
+      ],
+      "explanation": "독립 두 집단의 순위 기반 분포 비교. 윌콕슨 순위합 검정과 동등하다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "크루스칼-왈리스 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-018",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립된 두 병동의 만족도 순위를 비교한다. 적절한 분석법은?",
+      "answer": "만-휘트니 U 검정",
+      "answer_code": "STAT-018",
+      "options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "독립 t검정",
+        "프리드먼 검정"
+      ],
+      "explanation": "독립 두 집단의 순위 기반 분포 비교. 윌콕슨 순위합 검정과 동등하다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "크루스칼-왈리스 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-019",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "동일 환자의 치료 전후 통증 수치 차이가 대칭이지만 비정규분포다. 순위 검정을 한다. 적절한 분석법은?",
+      "answer": "윌콕슨 부호순위 검정",
+      "answer_code": "STAT-019",
+      "options": [
+        "윌콕슨 부호순위 검정",
+        "만-휘트니 U 검정",
+        "대응 t검정",
+        "크루스칼-왈리스 검정"
+      ],
+      "explanation": "대응 두 관측의 차이를 순위로 평가한다. 차이의 분포가 대칭인 상황을 전제한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "프리드먼 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-020",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 검체의 두 측정값 차이가 대칭적 비정규분포다. 부호와 차이의 크기 순위를 이용한다. 적절한 분석법은?",
+      "answer": "윌콕슨 부호순위 검정",
+      "answer_code": "STAT-020",
+      "options": [
+        "윌콕슨 부호순위 검정",
+        "만-휘트니 U 검정",
+        "대응 t검정",
+        "크루스칼-왈리스 검정"
+      ],
+      "explanation": "대응 두 관측의 차이를 순위로 평가한다. 차이의 분포가 대칭인 상황을 전제한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "프리드먼 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-021",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "동일 근로자의 교대 전후 피로 수치 차이가 대칭적 비정규분포다. 순위 기반 비교를 한다. 적절한 분석법은?",
+      "answer": "윌콕슨 부호순위 검정",
+      "answer_code": "STAT-021",
+      "options": [
+        "윌콕슨 부호순위 검정",
+        "만-휘트니 U 검정",
+        "대응 t검정",
+        "크루스칼-왈리스 검정"
+      ],
+      "explanation": "대응 두 관측의 차이를 순위로 평가한다. 차이의 분포가 대칭인 상황을 전제한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "프리드먼 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-022",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립된 세 병동의 순서형 만족도를 비교한다. 적절한 분석법은?",
+      "answer": "크루스칼-왈리스 검정",
+      "answer_code": "STAT-022",
+      "options": [
+        "크루스칼-왈리스 검정",
+        "프리드먼 검정",
+        "일원분산분석(ANOVA)",
+        "만-휘트니 U 검정"
+      ],
+      "explanation": "독립 세 집단 이상의 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-023",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립된 네 약제군의 비정규 통증 수치를 순위로 비교한다. 적절한 분석법은?",
+      "answer": "크루스칼-왈리스 검정",
+      "answer_code": "STAT-023",
+      "options": [
+        "크루스칼-왈리스 검정",
+        "프리드먼 검정",
+        "일원분산분석(ANOVA)",
+        "만-휘트니 U 검정"
+      ],
+      "explanation": "독립 세 집단 이상의 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-024",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "세 직종의 치우친 노출 수치를 비모수적으로 비교한다. 적절한 분석법은?",
+      "answer": "크루스칼-왈리스 검정",
+      "answer_code": "STAT-024",
+      "options": [
+        "크루스칼-왈리스 검정",
+        "프리드먼 검정",
+        "일원분산분석(ANOVA)",
+        "만-휘트니 U 검정"
+      ],
+      "explanation": "독립 세 집단 이상의 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ]
+    },
+    {
+      "id": "STAT-025",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 환자의 세 시점 혈압 평균을 비교한다. 정규성·구형성 충족. 적절한 분석법은?",
+      "answer": "반복측정 분산분석",
+      "answer_code": "STAT-025",
+      "options": [
+        "반복측정 분산분석",
+        "일원분산분석(ANOVA)",
+        "프리드먼 검정",
+        "대응 t검정"
+      ],
+      "explanation": "동일 대상의 세 시점 이상 평균 비교. 정규성 및 구형성 등 전제 충족.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-026",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 근로자의 네 작업조건별 반응시간 평균을 비교한다. 정규성·구형성 충족. 적절한 분석법은?",
+      "answer": "반복측정 분산분석",
+      "answer_code": "STAT-026",
+      "options": [
+        "반복측정 분산분석",
+        "일원분산분석(ANOVA)",
+        "프리드먼 검정",
+        "대응 t검정"
+      ],
+      "explanation": "동일 대상의 세 시점 이상 평균 비교. 정규성 및 구형성 등 전제 충족.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-027",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "동일 대상의 세 식이조건별 혈당 평균을 비교한다. 정규성·구형성 충족. 적절한 분석법은?",
+      "answer": "반복측정 분산분석",
+      "answer_code": "STAT-027",
+      "options": [
+        "반복측정 분산분석",
+        "일원분산분석(ANOVA)",
+        "프리드먼 검정",
+        "대응 t검정"
+      ],
+      "explanation": "동일 대상의 세 시점 이상 평균 비교. 정규성 및 구형성 등 전제 충족.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-028",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 환자의 세 시점 순서형 통증 점수를 비교한다. 적절한 분석법은?",
+      "answer": "프리드먼 검정",
+      "answer_code": "STAT-028",
+      "options": [
+        "프리드먼 검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석",
+        "코크란 Q 검정"
+      ],
+      "explanation": "동일 대상의 세 조건 이상에 대한 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ]
+    },
+    {
+      "id": "STAT-029",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 평가자들이 네 보건교육 자료의 순위를 매겼다. 자료 간 순위 차이를 검정한다. 적절한 분석법은?",
+      "answer": "프리드먼 검정",
+      "answer_code": "STAT-029",
+      "options": [
+        "프리드먼 검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석",
+        "코크란 Q 검정"
+      ],
+      "explanation": "동일 대상의 세 조건 이상에 대한 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ]
+    },
+    {
+      "id": "STAT-030",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "같은 근로자의 세 작업조건별 비정규 피로 수치를 순위로 비교한다. 적절한 분석법은?",
+      "answer": "프리드먼 검정",
+      "answer_code": "STAT-030",
+      "options": [
+        "프리드먼 검정",
+        "크루스칼-왈리스 검정",
+        "반복측정 분산분석",
+        "코크란 Q 검정"
+      ],
+      "explanation": "동일 대상의 세 조건 이상에 대한 순위 기반 비교.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "만-휘트니 U 검정",
+        "윌콕슨 부호순위 검정",
+        "맥니마 검정"
+      ]
+    },
+    {
+      "id": "STAT-031",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "희귀 이상반응을 두 독립 약제군에서 비교한다. 2×2 표의 기대빈도가 매우 작다. 적절한 분석법은?",
+      "answer": "피셔 정확검정",
+      "answer_code": "STAT-031",
+      "options": [
+        "피셔 정확검정",
+        "카이제곱검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "작은 독립 2×2 표에서 정확한 확률을 이용한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-032",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "각 5명인 두 집단에서 감염 여부를 비교한다. 정확한 검정이 필요하다. 적절한 분석법은?",
+      "answer": "피셔 정확검정",
+      "answer_code": "STAT-032",
+      "options": [
+        "피셔 정확검정",
+        "카이제곱검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "작은 독립 2×2 표에서 정확한 확률을 이용한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-033",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "희귀 유전자 보유 여부와 질환 유무의 독립 2×2 표에 빈 셀이 있다. 정확 검정을 한다. 적절한 분석법은?",
+      "answer": "피셔 정확검정",
+      "answer_code": "STAT-033",
+      "options": [
+        "피셔 정확검정",
+        "카이제곱검정",
+        "맥니마 검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "작은 독립 2×2 표에서 정확한 확률을 이용한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-034",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "동일 환자의 교육 전후 흡연 여부를 비교한다. 적절한 분석법은?",
+      "answer": "맥니마 검정",
+      "answer_code": "STAT-034",
+      "options": [
+        "맥니마 검정",
+        "카이제곱검정",
+        "피셔 정확검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "대응된 두 이분형 관측의 불일치 쌍으로 주변 비율 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-035",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "같은 검체에 두 검사를 시행하여 양성률 차이를 평가한다. 적절한 분석법은?",
+      "answer": "맥니마 검정",
+      "answer_code": "STAT-035",
+      "options": [
+        "맥니마 검정",
+        "카이제곱검정",
+        "피셔 정확검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "대응된 두 이분형 관측의 불일치 쌍으로 주변 비율 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-036",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "같은 주민의 캠페인 전후 예방접종 의향(예/아니오)을 비교한다. 적절한 분석법은?",
+      "answer": "맥니마 검정",
+      "answer_code": "STAT-036",
+      "options": [
+        "맥니마 검정",
+        "카이제곱검정",
+        "피셔 정확검정",
+        "코크란 Q 검정"
+      ],
+      "explanation": "대응된 두 이분형 관측의 불일치 쌍으로 주변 비율 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-037",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "같은 검체에 세 진단검사를 실시해 양성률을 비교한다. 적절한 분석법은?",
+      "answer": "코크란 Q 검정",
+      "answer_code": "STAT-037",
+      "options": [
+        "코크란 Q 검정",
+        "맥니마 검정",
+        "프리드먼 검정",
+        "카이제곱검정"
+      ],
+      "explanation": "세 조건 이상의 대응 이분형 자료에서 양성률 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-038",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "동일 대상의 네 시점 금연 성공 여부를 비교한다. 적절한 분석법은?",
+      "answer": "코크란 Q 검정",
+      "answer_code": "STAT-038",
+      "options": [
+        "코크란 Q 검정",
+        "맥니마 검정",
+        "프리드먼 검정",
+        "카이제곱검정"
+      ],
+      "explanation": "세 조건 이상의 대응 이분형 자료에서 양성률 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-039",
+      "game_mode": "biostatistics",
+      "law": "범주형 비교",
+      "case": "같은 환자에게 세 평가법을 적용하여 이상 여부 비율을 비교한다. 적절한 분석법은?",
+      "answer": "코크란 Q 검정",
+      "answer_code": "STAT-039",
+      "options": [
+        "코크란 Q 검정",
+        "맥니마 검정",
+        "프리드먼 검정",
+        "카이제곱검정"
+      ],
+      "explanation": "세 조건 이상의 대응 이분형 자료에서 양성률 차이를 검정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-040",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "정규적인 키와 폐활량의 선형 관련성을 상관계수로 구한다. 적절한 분석법은?",
+      "answer": "피어슨 상관분석",
+      "answer_code": "STAT-040",
+      "options": [
+        "피어슨 상관분석",
+        "스피어만 상관분석",
+        "대응 t검정",
+        "로지스틱 회귀분석"
+      ],
+      "explanation": "두 연속변수의 선형 관련성을 상관계수로 평가한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-041",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "정규적인 두 연속형 검사 수치의 선형 상관을 구한다. 뚜렷한 이상치는 없다. 적절한 분석법은?",
+      "answer": "피어슨 상관분석",
+      "answer_code": "STAT-041",
+      "options": [
+        "피어슨 상관분석",
+        "스피어만 상관분석",
+        "대응 t검정",
+        "로지스틱 회귀분석"
+      ],
+      "explanation": "두 연속변수의 선형 관련성을 상관계수로 평가한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-042",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "기온과 연속형 측정값의 선형 상관계수를 구한다. 이상치는 없고 이변량 정규성 충족. 적절한 분석법은?",
+      "answer": "피어슨 상관분석",
+      "answer_code": "STAT-042",
+      "options": [
+        "피어슨 상관분석",
+        "스피어만 상관분석",
+        "대응 t검정",
+        "로지스틱 회귀분석"
+      ],
+      "explanation": "두 연속변수의 선형 관련성을 상관계수로 평가한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-043",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "소득 순위와 건강만족도 순위의 단조 관련성을 평가한다. 적절한 분석법은?",
+      "answer": "스피어만 상관분석",
+      "answer_code": "STAT-043",
+      "options": [
+        "스피어만 상관분석",
+        "피어슨 상관분석",
+        "독립 t검정",
+        "카이제곱검정"
+      ],
+      "explanation": "순위에 기초한 단조 관련성 평가. 선형 관계를 요구하지 않는다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-044",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "치우친 두 연속형 지표의 단조 관련성을 순위 상관으로 평가한다. 적절한 분석법은?",
+      "answer": "스피어만 상관분석",
+      "answer_code": "STAT-044",
+      "options": [
+        "스피어만 상관분석",
+        "피어슨 상관분석",
+        "독립 t검정",
+        "카이제곱검정"
+      ],
+      "explanation": "순위에 기초한 단조 관련성 평가. 선형 관계를 요구하지 않는다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-045",
+      "game_mode": "biostatistics",
+      "law": "상관분석",
+      "case": "두 평가자의 순서형 중증도 점수 간 순위 상관계수를 구한다. 적절한 분석법은?",
+      "answer": "스피어만 상관분석",
+      "answer_code": "STAT-045",
+      "options": [
+        "스피어만 상관분석",
+        "피어슨 상관분석",
+        "독립 t검정",
+        "카이제곱검정"
+      ],
+      "explanation": "순위에 기초한 단조 관련성 평가. 선형 관계를 요구하지 않는다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-046",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "나이에 따른 평균 수축기혈압 변화량을 단일 설명변수의 선형 기울기로 추정한다. 적절한 분석법은?",
+      "answer": "단순선형 회귀분석",
+      "answer_code": "STAT-046",
+      "options": [
+        "단순선형 회귀분석",
+        "로지스틱 회귀분석",
+        "포아송 회귀분석",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균과 단일 설명변수의 선형 관계를 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-047",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "출생체중을 임신주수 하나로 선형 예측한다. 적절한 분석법은?",
+      "answer": "단순선형 회귀분석",
+      "answer_code": "STAT-047",
+      "options": [
+        "단순선형 회귀분석",
+        "로지스틱 회귀분석",
+        "포아송 회귀분석",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균과 단일 설명변수의 선형 관계를 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-048",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "운동시간 한 변수에 따른 평균 LDL의 선형 변화량을 추정한다. 적절한 분석법은?",
+      "answer": "단순선형 회귀분석",
+      "answer_code": "STAT-048",
+      "options": [
+        "단순선형 회귀분석",
+        "로지스틱 회귀분석",
+        "포아송 회귀분석",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균과 단일 설명변수의 선형 관계를 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-049",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "연령과 성별을 보정한 소금 섭취량과 평균 혈압의 선형 관계를 추정한다. 적절한 분석법은?",
+      "answer": "다중선형 회귀분석",
+      "answer_code": "STAT-049",
+      "options": [
+        "다중선형 회귀분석",
+        "로지스틱 회귀분석",
+        "단순선형 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균을 여러 설명변수로 설명한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-050",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "키·나이·흡연력을 이용해 연속형 폐활량의 조건부 평균을 예측한다. 적절한 분석법은?",
+      "answer": "다중선형 회귀분석",
+      "answer_code": "STAT-050",
+      "options": [
+        "다중선형 회귀분석",
+        "로지스틱 회귀분석",
+        "단순선형 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균을 여러 설명변수로 설명한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-051",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "BMI와 운동량을 보정한 식이와 평균 LDL의 선형 관계를 추정한다. 적절한 분석법은?",
+      "answer": "다중선형 회귀분석",
+      "answer_code": "STAT-051",
+      "options": [
+        "다중선형 회귀분석",
+        "로지스틱 회귀분석",
+        "단순선형 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "연속 결과의 조건부 평균을 여러 설명변수로 설명한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-052",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "경증·중등증·중증의 순서형 결과와 노출의 보정 누적 오즈비를 구한다. 비례오즈 가정 충족. 적절한 분석법은?",
+      "answer": "순서형 로지스틱 회귀분석",
+      "answer_code": "STAT-052",
+      "options": [
+        "순서형 로지스틱 회귀분석",
+        "다항 로지스틱 회귀분석",
+        "다중선형 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "순서형 범주 결과의 누적 오즈를 모델링한다. 비례오즈 가정이 충족된 경우.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-053",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "만족도 1~5단계의 누적 오즈를 공변량 보정 후 분석한다. 비례오즈 가정 충족. 적절한 분석법은?",
+      "answer": "순서형 로지스틱 회귀분석",
+      "answer_code": "STAT-053",
+      "options": [
+        "순서형 로지스틱 회귀분석",
+        "다항 로지스틱 회귀분석",
+        "다중선형 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "순서형 범주 결과의 누적 오즈를 모델링한다. 비례오즈 가정이 충족된 경우.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-054",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "의료기관 선택(의원·병원·보건소)의 관련 요인을 기준 범주 대비 오즈로 분석한다. 적절한 분석법은?",
+      "answer": "다항 로지스틱 회귀분석",
+      "answer_code": "STAT-054",
+      "options": [
+        "다항 로지스틱 회귀분석",
+        "순서형 로지스틱 회귀분석",
+        "포아송 회귀분석",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "순서 없는 세 범주 이상 결과의 범주별 상대 오즈를 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-055",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "통근수단(도보·자동차·버스)의 선택과 여러 공변량의 관련성을 분석한다. 적절한 분석법은?",
+      "answer": "다항 로지스틱 회귀분석",
+      "answer_code": "STAT-055",
+      "options": [
+        "다항 로지스틱 회귀분석",
+        "순서형 로지스틱 회귀분석",
+        "포아송 회귀분석",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "순서 없는 세 범주 이상 결과의 범주별 상대 오즈를 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "콕스 비례위험모형"
+      ]
+    },
+    {
+      "id": "STAT-056",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "지역별 감염 발생 건수를 인년으로 보정해 발생률비를 구한다. 과산포는 없다. 적절한 분석법은?",
+      "answer": "포아송 회귀분석",
+      "answer_code": "STAT-056",
+      "options": [
+        "포아송 회귀분석",
+        "로지스틱 회귀분석",
+        "콕스 비례위험모형",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "사건 건수 및 발생률을 모델링한다. 관찰 인년의 로그를 오프셋으로 사용 가능하며 과산포가 없는 상황이다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "순서형 로지스틱 회귀분석",
+        "다항 로지스틱 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-057",
+      "game_mode": "biostatistics",
+      "law": "회귀분석",
+      "case": "근로자별 사고 횟수를 관찰기간 오프셋으로 분석한다. 과산포는 없다. 적절한 분석법은?",
+      "answer": "포아송 회귀분석",
+      "answer_code": "STAT-057",
+      "options": [
+        "포아송 회귀분석",
+        "로지스틱 회귀분석",
+        "콕스 비례위험모형",
+        "다중선형 회귀분석"
+      ],
+      "explanation": "사건 건수 및 발생률을 모델링한다. 관찰 인년의 로그를 오프셋으로 사용 가능하며 과산포가 없는 상황이다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "순서형 로지스틱 회귀분석",
+        "다항 로지스틱 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-058",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "단일 환자군에서 중도절단을 포함한 5년 생존곡선을 추정한다. 적절한 분석법은?",
+      "answer": "카플란-마이어 방법",
+      "answer_code": "STAT-058",
+      "options": [
+        "카플란-마이어 방법",
+        "로그순위 검정",
+        "콕스 비례위험모형",
+        "로지스틱 회귀분석"
+      ],
+      "explanation": "우측 중도절단을 고려하여 생존함수를 비모수적으로 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "다중선형 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-059",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "추적 중 탈락한 환자를 고려하여 계단형 생존함수를 추정한다. 적절한 분석법은?",
+      "answer": "카플란-마이어 방법",
+      "answer_code": "STAT-059",
+      "options": [
+        "카플란-마이어 방법",
+        "로그순위 검정",
+        "콕스 비례위험모형",
+        "로지스틱 회귀분석"
+      ],
+      "explanation": "우측 중도절단을 고려하여 생존함수를 비모수적으로 추정한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "다중선형 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-060",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "두 치료군의 생존곡선이 다른지 보정 없이 검정한다. 적절한 분석법은?",
+      "answer": "로그순위 검정",
+      "answer_code": "STAT-060",
+      "options": [
+        "로그순위 검정",
+        "카플란-마이어 방법",
+        "콕스 비례위험모형",
+        "카이제곱검정"
+      ],
+      "explanation": "중도절단을 고려해 집단별 생존곡선을 공변량 보정 없이 비교한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "다중선형 회귀분석",
+        "로지스틱 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-061",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "독립된 세 암 치료군의 생존곡선을 공변량 보정 없이 비교한다. 적절한 분석법은?",
+      "answer": "로그순위 검정",
+      "answer_code": "STAT-061",
+      "options": [
+        "로그순위 검정",
+        "카플란-마이어 방법",
+        "콕스 비례위험모형",
+        "카이제곱검정"
+      ],
+      "explanation": "중도절단을 고려해 집단별 생존곡선을 공변량 보정 없이 비교한다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "다중선형 회귀분석",
+        "로지스틱 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-062",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "연령·병기를 보정한 항암제의 사망 위험비를 구한다. 비례위험 가정 충족. 적절한 분석법은?",
+      "answer": "콕스 비례위험모형",
+      "answer_code": "STAT-062",
+      "options": [
+        "콕스 비례위험모형",
+        "로그순위 검정",
+        "로지스틱 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "생존시간의 위험비를 공변량 보정 후 추정한다. 비례위험 가정 충족.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "카플란-마이어 방법",
+        "다중선형 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-063",
+      "game_mode": "biostatistics",
+      "law": "생존분석",
+      "case": "중도절단을 포함한 재발까지의 시간에 대해 흡연의 보정 위험비를 구한다. 비례위험 가정 충족. 적절한 분석법은?",
+      "answer": "콕스 비례위험모형",
+      "answer_code": "STAT-063",
+      "options": [
+        "콕스 비례위험모형",
+        "로그순위 검정",
+        "로지스틱 회귀분석",
+        "포아송 회귀분석"
+      ],
+      "explanation": "생존시간의 위험비를 공변량 보정 후 추정한다. 비례위험 가정 충족.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "카플란-마이어 방법",
+        "다중선형 회귀분석"
+      ]
+    },
+    {
+      "id": "STAT-064",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "환자마다 연령이 같은 대조군 두 명을 개별 매칭했다. 매칭층을 조건화한 보정 오즈비를 구한다. 적절한 분석법은?",
+      "answer": "조건부 로지스틱 회귀분석",
+      "answer_code": "STAT-064",
+      "options": [
+        "조건부 로지스틱 회귀분석",
+        "로지스틱 회귀분석",
+        "콕스 비례위험모형",
+        "맥니마 검정"
+      ],
+      "explanation": "개별 매칭한 환자-대조군의 매칭층을 조건화하여 오즈비를 추정한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-065",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "각 환자와 짝지은 대조군의 여러 노출을 매칭층 내에서 비교하여 오즈비를 추정한다. 적절한 분석법은?",
+      "answer": "조건부 로지스틱 회귀분석",
+      "answer_code": "STAT-065",
+      "options": [
+        "조건부 로지스틱 회귀분석",
+        "로지스틱 회귀분석",
+        "콕스 비례위험모형",
+        "맥니마 검정"
+      ],
+      "explanation": "개별 매칭한 환자-대조군의 매칭층을 조건화하여 오즈비를 추정한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-066",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "환자별 불규칙한 시점의 혈압을 분석한다. 개인별 무작위 절편을 포함한다. 적절한 분석법은?",
+      "answer": "선형 혼합모형",
+      "answer_code": "STAT-066",
+      "options": [
+        "선형 혼합모형",
+        "일원분산분석(ANOVA)",
+        "다중선형 회귀분석",
+        "조건부 로지스틱 회귀분석"
+      ],
+      "explanation": "연속 반복측정 자료의 개인별 무작위 효과를 포함해 상관을 모델링한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-067",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "병원별 환자의 연속형 검사값을 분석하며 병원별 무작위 효과를 포함한다. 적절한 분석법은?",
+      "answer": "선형 혼합모형",
+      "answer_code": "STAT-067",
+      "options": [
+        "선형 혼합모형",
+        "일원분산분석(ANOVA)",
+        "다중선형 회귀분석",
+        "조건부 로지스틱 회귀분석"
+      ],
+      "explanation": "연속 반복측정 자료의 개인별 무작위 효과를 포함해 상관을 모델링한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-068",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "같은 환자의 반복 이분형 결과에서 작업 상관구조를 지정하고 모집단 평균 효과를 추정한다. 적절한 분석법은?",
+      "answer": "일반화추정방정식(GEE)",
+      "answer_code": "STAT-068",
+      "options": [
+        "일반화추정방정식(GEE)",
+        "조건부 로지스틱 회귀분석",
+        "독립 t검정",
+        "카플란-마이어 방법"
+      ],
+      "explanation": "군집·반복 관측 상관을 고려한 모집단 평균 효과를 추정한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-069",
+      "game_mode": "biostatistics",
+      "law": "고급 분석",
+      "case": "학교별 군집된 흡연 여부 자료에서 강건 표준오차와 모집단 평균 효과를 구한다. 적절한 분석법은?",
+      "answer": "일반화추정방정식(GEE)",
+      "answer_code": "STAT-069",
+      "options": [
+        "일반화추정방정식(GEE)",
+        "조건부 로지스틱 회귀분석",
+        "독립 t검정",
+        "카플란-마이어 방법"
+      ],
+      "explanation": "군집·반복 관측 상관을 고려한 모집단 평균 효과를 추정한다.",
+      "importance": 1,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-070",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "두 독립 정규 집단의 평균을 비교한다. 분산이 서로 다르며 등분산을 가정하지 않는다. 적절한 분석법은?",
+      "answer": "웰치 t검정",
+      "answer_code": "STAT-070",
+      "options": [
+        "웰치 t검정",
+        "대응 t검정",
+        "만-휘트니 U 검정",
+        "일원분산분석(ANOVA)"
+      ],
+      "explanation": "독립 두 집단의 평균 비교에서 등분산을 가정하지 않는다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "STAT-071",
+      "game_mode": "biostatistics",
+      "law": "연속형 비교",
+      "case": "독립 두 병동의 평균 혈압 차이를 검정한다. 정규성 충족, 분산 불균등. 적절한 분석법은?",
+      "answer": "웰치 t검정",
+      "answer_code": "STAT-071",
+      "options": [
+        "웰치 t검정",
+        "대응 t검정",
+        "만-휘트니 U 검정",
+        "일원분산분석(ANOVA)"
+      ],
+      "explanation": "독립 두 집단의 평균 비교에서 등분산을 가정하지 않는다.",
+      "importance": 2,
+      "category": "biostatistics",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    }
+  ],
+  "notes": [
+    {
+      "title": "범주형 비교 선택표",
+      "group": "범주형 비교",
+      "rows": [
+        [
+          "카이제곱검정",
+          "독립 관측의 범주형 빈도 비교. 기대빈도가 충분해야 한다."
+        ],
+        [
+          "피셔 정확검정",
+          "작은 독립 2×2 표에서 정확한 확률을 이용한다."
+        ],
+        [
+          "맥니마 검정",
+          "대응된 두 이분형 관측의 불일치 쌍으로 주변 비율 차이를 검정한다."
+        ],
+        [
+          "코크란 Q 검정",
+          "세 조건 이상의 대응 이분형 자료에서 양성률 차이를 검정한다."
+        ]
+      ]
+    },
+    {
+      "title": "연속형 비교 선택표",
+      "group": "연속형 비교",
+      "rows": [
+        [
+          "일원분산분석(ANOVA)",
+          "독립된 세 집단 이상에서 평균을 비교한다. 정규성과 등분산 가정이 충족된다."
+        ],
+        [
+          "독립 t검정",
+          "서로 독립인 두 집단 평균 비교. 이 문항에서는 정규성 및 등분산을 충족한다."
+        ],
+        [
+          "대응 t검정",
+          "동일 대상 또는 짝지은 관측에서 차이의 평균을 검정한다. 차이가 정규분포를 따른다."
+        ],
+        [
+          "만-휘트니 U 검정",
+          "독립 두 집단의 순위 기반 분포 비교. 윌콕슨 순위합 검정과 동등하다."
+        ],
+        [
+          "윌콕슨 부호순위 검정",
+          "대응 두 관측의 차이를 순위로 평가한다. 차이의 분포가 대칭인 상황을 전제한다."
+        ],
+        [
+          "크루스칼-왈리스 검정",
+          "독립 세 집단 이상의 순위 기반 비교."
+        ],
+        [
+          "반복측정 분산분석",
+          "동일 대상의 세 시점 이상 평균 비교. 정규성 및 구형성 등 전제 충족."
+        ],
+        [
+          "프리드먼 검정",
+          "동일 대상의 세 조건 이상에 대한 순위 기반 비교."
+        ],
+        [
+          "웰치 t검정",
+          "독립 두 집단의 평균 비교에서 등분산을 가정하지 않는다."
+        ]
+      ]
+    },
+    {
+      "title": "회귀분석 선택표",
+      "group": "회귀분석",
+      "rows": [
+        [
+          "로지스틱 회귀분석",
+          "이분형 결과의 오즈와 설명변수의 관련성을 추정하고 공변량을 보정한다."
+        ],
+        [
+          "단순선형 회귀분석",
+          "연속 결과의 조건부 평균과 단일 설명변수의 선형 관계를 추정한다."
+        ],
+        [
+          "다중선형 회귀분석",
+          "연속 결과의 조건부 평균을 여러 설명변수로 설명한다."
+        ],
+        [
+          "순서형 로지스틱 회귀분석",
+          "순서형 범주 결과의 누적 오즈를 모델링한다. 비례오즈 가정이 충족된 경우."
+        ],
+        [
+          "다항 로지스틱 회귀분석",
+          "순서 없는 세 범주 이상 결과의 범주별 상대 오즈를 추정한다."
+        ],
+        [
+          "포아송 회귀분석",
+          "사건 건수 및 발생률을 모델링한다. 관찰 인년의 로그를 오프셋으로 사용 가능하며 과산포가 없는 상황이다."
+        ]
+      ]
+    },
+    {
+      "title": "상관분석 선택표",
+      "group": "상관분석",
+      "rows": [
+        [
+          "피어슨 상관분석",
+          "두 연속변수의 선형 관련성을 상관계수로 평가한다."
+        ],
+        [
+          "스피어만 상관분석",
+          "순위에 기초한 단조 관련성 평가. 선형 관계를 요구하지 않는다."
+        ]
+      ]
+    },
+    {
+      "title": "생존분석 선택표",
+      "group": "생존분석",
+      "rows": [
+        [
+          "카플란-마이어 방법",
+          "우측 중도절단을 고려하여 생존함수를 비모수적으로 추정한다."
+        ],
+        [
+          "로그순위 검정",
+          "중도절단을 고려해 집단별 생존곡선을 공변량 보정 없이 비교한다."
+        ],
+        [
+          "콕스 비례위험모형",
+          "생존시간의 위험비를 공변량 보정 후 추정한다. 비례위험 가정 충족."
+        ]
+      ]
+    },
+    {
+      "title": "고급 분석 선택표",
+      "group": "고급 분석",
+      "rows": [
+        [
+          "조건부 로지스틱 회귀분석",
+          "개별 매칭한 환자-대조군의 매칭층을 조건화하여 오즈비를 추정한다."
+        ],
+        [
+          "선형 혼합모형",
+          "연속 반복측정 자료의 개인별 무작위 효과를 포함해 상관을 모델링한다."
+        ],
+        [
+          "일반화추정방정식(GEE)",
+          "군집·반복 관측 상관을 고려한 모집단 평균 효과를 추정한다."
+        ]
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "STEX-01",
+      "exam": "기출 · 연도 미상",
+      "scenario": "접촉자 50명의 마스크 착용 여부와 감염 여부를 비교한다. 2×2 표의 기대빈도는 충분하다.",
+      "reported_answer": "카이제곱검정",
+      "explanation": "독립 관측의 범주형 빈도 비교. 기대빈도가 충분해야 한다.",
+      "question_id": "STAT-001",
+      "source": "user_image",
+      "answer_status": "image_selected_answer_not_official",
+      "caveat": "원문에는 기대빈도 조건이 없어 재구성 문항에 추가함."
+    },
+    {
+      "id": "STEX-02",
+      "exam": "기출 · 연도 미상",
+      "scenario": "갑상샘항진증 환자 150명을 세 용량군으로 나누어 호르몬 감소량 평균을 비교한다. 정규성·등분산을 충족한다.",
+      "reported_answer": "일원분산분석(ANOVA)",
+      "explanation": "독립된 세 집단 이상에서 평균을 비교한다. 정규성과 등분산 가정이 충족된다.",
+      "question_id": "STAT-004",
+      "source": "user_image",
+      "answer_status": "image_selected_answer_not_official",
+      "caveat": "원문에는 정규성·등분산 조건이 없어 재구성 문항에 추가함."
+    },
+    {
+      "id": "STEX-03",
+      "exam": "기출 · 연도 미상",
+      "scenario": "COPD 환자와 독립적으로 모집한 대조군의 흡연력을 조사했다. 연령·성별을 보정한 COPD 오즈비를 구한다.",
+      "reported_answer": "로지스틱 회귀분석",
+      "explanation": "이분형 결과의 오즈와 설명변수의 관련성을 추정하고 공변량을 보정한다.",
+      "question_id": "STAT-007",
+      "source": "user_image",
+      "answer_status": "image_selected_answer_not_official",
+      "caveat": "원문은 거주지역이 같은 대조군을 모집함. 개별 매칭이라면 조건부 로지스틱 회귀가 적절할 수 있어 재구성 문항에서는 독립 모집으로 명시함."
+    }
+  ]
+}

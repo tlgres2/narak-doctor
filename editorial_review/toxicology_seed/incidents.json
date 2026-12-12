@@ -1,0 +1,200 @@
+[
+  {
+    "id": "CASE-01",
+    "event": "2015 광주 조명 제조",
+    "profile_id": "TOX-003",
+    "summary": "조명 제조 근로자의 수은 중독",
+    "source": null,
+    "kind": "historical_candidate_verify",
+    "importance": 2
+  },
+  {
+    "id": "CASE-02",
+    "event": "2016 휴대전화 부품 제조",
+    "profile_id": "TOX-034",
+    "summary": "직업적 노출 후 시력 손상",
+    "source": "MOEL_MEOH",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-03",
+    "event": "2018 라돈 침대",
+    "profile_id": "TOX-059",
+    "summary": "생활제품 방사성 물질 노출",
+    "source": "KITECH",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-04",
+    "event": "2019 익산 장점마을",
+    "profile_id": "TOX-068",
+    "summary": "연초박 가공 관련 TSNA 및 PAH와 암 발생의 역학적 관련성",
+    "source": "NIER_JANG",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-05",
+    "event": "2022~2023 세척제 중독",
+    "profile_id": "TOX-036",
+    "summary": "창원·김해 및 이천 제조업체 독성간염",
+    "source": "MOEL_CHCL3",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-06",
+    "event": "2023 석포제련소",
+    "profile_id": "TOX-016",
+    "summary": "제련업 급성 아르신 중독",
+    "source": "MOEL_ARSINE",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-07",
+    "event": "2011 가습기 살균제 사건",
+    "profile_id": "TOX-066",
+    "summary": "2011년 국내 역학조사로 가습기 살균제 사용과 폐손상의 관련성이 밝혀졌다. PHMG 외 PGH와 CMIT/MIT 등 제품별 성분도 고려한다.",
+    "source": "HD",
+    "kind": "documented_event",
+    "importance": 3
+  },
+  {
+    "id": "CASE-08",
+    "event": "1956 미나마타병",
+    "profile_id": "TOX-004",
+    "summary": "일본 미나마타에서 1956년 공식 보고되었고, 1968년 정부가 오염 어패류 섭취와의 인과관계를 발표했다.",
+    "source": "JP_MINAMATA",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-09",
+    "event": "1955 이타이이타이병 학회 보고",
+    "profile_id": "TOX-002",
+    "summary": "1955년 학회 보고 후 1968년 일본 정부는 광산 폐수의 카드뮴으로 인한 신장장애 및 골연화증을 공식 확인했다.",
+    "source": "JP_ITAI",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-10",
+    "event": "1980년대 후반~1993 원진레이온 직업병",
+    "profile_id": "TOX-031",
+    "summary": "인조견 생산 과정의 이황화탄소 노출로 다수의 직업병이 발생했고 공장은 1993년 폐쇄되었다.",
+    "source": "WONJIN",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-11",
+    "event": "2012 구미 불산 누출",
+    "profile_id": "TOX-050",
+    "summary": "2012 화학물질 누출",
+    "source": "GUMI",
+    "kind": "historical_reference_reviewed",
+    "importance": 2
+  },
+  {
+    "id": "CASE-12",
+    "event": "1976 세베소 사건",
+    "profile_id": "TOX-061",
+    "summary": "이탈리아 세베소 주변의 산업시설 사고로 TCDD가 방출되었다.",
+    "source": "WHO_EVENTS",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-13",
+    "event": "1968 일본 유쇼병",
+    "profile_id": "TOX-062",
+    "summary": "1968년 일본의 식용유 오염 사건이다. PCB뿐 아니라 PCDF 등도 함께 노출되었으므로 PCB 단독 원인으로 단정하지 않는다.",
+    "source": "IARC_PCB",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-14",
+    "event": "국내 전자부품 생식독성 사건",
+    "profile_id": "TOX-049",
+    "summary": "1990년대 생식기능 장애 및 골수억제",
+    "source": null,
+    "kind": "historical_candidate_verify",
+    "importance": 2
+  },
+  {
+    "id": "CASE-15",
+    "event": "1952 런던 스모그",
+    "profile_id": "TOX-021",
+    "summary": "석탄 연소로 발생한 이산화황과 입자상 오염이 결합한 사건으로 1956년 청정대기법 제정의 계기가 되었다.",
+    "source": "LONDON",
+    "kind": "documented_event",
+    "importance": 3
+  },
+  {
+    "id": "CASE-16",
+    "event": "1979 대만 유청병",
+    "profile_id": "TOX-062",
+    "summary": "일본 유쇼병과 유사한 식용유 오염 사건으로 PCB와 PCDF 등이 함께 검출되었다.",
+    "source": "IARC_PCB",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-17",
+    "event": "1984 인도 보팔 사고",
+    "profile_id": "TOX-078",
+    "summary": "1984년 보팔 농약공장의 MIC 누출은 대규모 흡입성 폐손상을 일으켰다. 시안화물 중독으로 단순 분류하지 않는다.",
+    "source": "BHOPAL",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-18",
+    "event": "1978 러브캐널 비상사태",
+    "profile_id": "TOX-097",
+    "summary": "1978년 미국의 환경 비상사태와 주민 이주를 거쳐 1980년 Superfund 법 제정의 계기가 되었다. 특정 단일 물질로 환원할 수 없다.",
+    "source": "LOVE",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-19",
+    "event": "1988 문송면 수은중독 사건",
+    "profile_id": "TOX-003",
+    "summary": "1988년 청소년 근로자의 수은중독은 국내 직업병과 산업안전 문제에 대한 사회적 관심을 높인 사건이다.",
+    "source": "KR_OD",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-20",
+    "event": "1986 체르노빌 사고",
+    "profile_id": "TOX-098",
+    "summary": "체르노빌 사고의 여러 방사성 핵종 중 방사성 요오드는 갑상샘 피폭과 특히 관련된다.",
+    "source": "HIST",
+    "kind": "documented_event",
+    "importance": 2
+  },
+  {
+    "id": "CASE-21",
+    "event": "1950년대 튀르키예 종자곡물 중독",
+    "profile_id": "TOX-089",
+    "summary": "튀르키예에서 식용이 아닌 처리 종자 곡물 섭취와 연관된 집단 포르피린증이 발생했다.",
+    "source": "HIST",
+    "kind": "documented_event",
+    "importance": 1
+  },
+  {
+    "id": "CASE-22",
+    "event": "1980년대 온산병 사건",
+    "profile_id": "TOX-119",
+    "summary": "공단 복합오염 및 주민 건강피해, 단일 원인 미확정. 주민 집단이주로 이어짐.",
+    "source": "ONSAN",
+    "kind": "historical_reference_reviewed",
+    "importance": 2
+  }
+]

@@ -1,0 +1,2166 @@
+{
+  "records": [
+    {
+      "id": "SOC-001",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "부모가 당뇨병이 있어 자신도 당뇨병에 걸릴 가능성이 높다고 생각한다. 해당하는 개념은?",
+      "answer": "인지된 가능성(민감성)",
+      "answer_code": "SOC-001",
+      "options": [
+        "인지된 가능성(민감성)",
+        "인지된 심각성",
+        "인지된 이익",
+        "행동 계기"
+      ],
+      "explanation": "질병에 걸릴 가능성에 대한 개인의 인식이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 장애요인",
+        "자기효능감"
+      ]
+    },
+    {
+      "id": "SOC-002",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "폐암에 걸리면 생명이 위험해질 것이라고 생각한다. 해당하는 개념은?",
+      "answer": "인지된 심각성",
+      "answer_code": "SOC-002",
+      "options": [
+        "인지된 심각성",
+        "인지된 가능성(민감성)",
+        "인지된 장애요인",
+        "자기효능감"
+      ],
+      "explanation": "질병의 결과와 중대성에 대한 인식이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 이익",
+        "행동 계기"
+      ]
+    },
+    {
+      "id": "SOC-003",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "운동하면 혈압이 내려갈 것이라고 믿는다. 해당하는 개념은?",
+      "answer": "인지된 이익",
+      "answer_code": "SOC-003",
+      "options": [
+        "인지된 이익",
+        "인지된 장애요인",
+        "인지된 심각성",
+        "행동 계기"
+      ],
+      "explanation": "건강행동의 기대 이득에 대한 인식이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 가능성(민감성)",
+        "자기효능감"
+      ]
+    },
+    {
+      "id": "SOC-004",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "검진 비용과 시간이 부담되어 검사받지 못한다. 해당하는 개념은?",
+      "answer": "인지된 장애요인",
+      "answer_code": "SOC-004",
+      "options": [
+        "인지된 장애요인",
+        "인지된 이익",
+        "인지된 가능성(민감성)",
+        "자기효능감"
+      ],
+      "explanation": "행동을 방해하는 비용이나 어려움이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 심각성",
+        "행동 계기"
+      ]
+    },
+    {
+      "id": "SOC-005",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "보건소에서 검진 안내 문자를 받고 검진을 결심한다. 해당하는 개념은?",
+      "answer": "행동 계기",
+      "answer_code": "SOC-005",
+      "options": [
+        "행동 계기",
+        "인지된 가능성(민감성)",
+        "자기효능감",
+        "인지된 심각성"
+      ],
+      "explanation": "행동을 촉발하는 외부 또는 내부 자극이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 이익",
+        "인지된 장애요인"
+      ]
+    },
+    {
+      "id": "SOC-006",
+      "game_mode": "socialmedicine",
+      "law": "건강신념모형",
+      "case": "금연을 시작해도 스스로 끝까지 해낼 수 있다고 믿는다. 해당하는 개념은?",
+      "answer": "자기효능감",
+      "answer_code": "SOC-006",
+      "options": [
+        "자기효능감",
+        "인지된 이익",
+        "행동 계기",
+        "인지된 가능성(민감성)"
+      ],
+      "explanation": "행동을 수행할 자신의 능력에 대한 믿음이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "인지된 심각성",
+        "인지된 장애요인"
+      ]
+    },
+    {
+      "id": "SOC-007",
+      "game_mode": "socialmedicine",
+      "law": "행동변화모형",
+      "case": "흡연자가 향후 6개월 이내 금연할 의도가 없다. 해당하는 개념은?",
+      "answer": "고려 전 단계",
+      "answer_code": "SOC-007",
+      "options": [
+        "고려 전 단계",
+        "고려 단계",
+        "준비 단계",
+        "실천 단계"
+      ],
+      "explanation": "범이론적 모형에서 가까운 미래 행동 변화 의도가 없다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "유지 단계"
+      ]
+    },
+    {
+      "id": "SOC-008",
+      "game_mode": "socialmedicine",
+      "law": "행동변화모형",
+      "case": "흡연자가 6개월 이내 금연을 고려하지만 한 달 내 실행 계획은 없다. 해당하는 개념은?",
+      "answer": "고려 단계",
+      "answer_code": "SOC-008",
+      "options": [
+        "고려 단계",
+        "고려 전 단계",
+        "준비 단계",
+        "유지 단계"
+      ],
+      "explanation": "변화의 필요성을 인식하고 고려한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "실천 단계"
+      ]
+    },
+    {
+      "id": "SOC-009",
+      "game_mode": "socialmedicine",
+      "law": "행동변화모형",
+      "case": "흡연자가 다음 주 금연일을 정하고 금연클리닉 예약을 했다. 해당하는 개념은?",
+      "answer": "준비 단계",
+      "answer_code": "SOC-009",
+      "options": [
+        "준비 단계",
+        "고려 전 단계",
+        "고려 단계",
+        "유지 단계"
+      ],
+      "explanation": "가까운 시일 내 실천할 구체적인 준비를 한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "실천 단계"
+      ]
+    },
+    {
+      "id": "SOC-010",
+      "game_mode": "socialmedicine",
+      "law": "행동변화모형",
+      "case": "금연을 시작해 2개월째 흡연하지 않고 있다. 해당하는 개념은?",
+      "answer": "실천 단계",
+      "answer_code": "SOC-010",
+      "options": [
+        "실천 단계",
+        "고려 단계",
+        "준비 단계",
+        "유지 단계"
+      ],
+      "explanation": "행동 변화 후 6개월 미만이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "고려 전 단계"
+      ]
+    },
+    {
+      "id": "SOC-011",
+      "game_mode": "socialmedicine",
+      "law": "행동변화모형",
+      "case": "금연을 시작한 지 1년이 지나 재흡연을 방지하고 있다. 해당하는 개념은?",
+      "answer": "유지 단계",
+      "answer_code": "SOC-011",
+      "options": [
+        "유지 단계",
+        "실천 단계",
+        "준비 단계",
+        "고려 단계"
+      ],
+      "explanation": "행동 변화가 6개월 이상 지속된다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "고려 전 단계"
+      ]
+    },
+    {
+      "id": "SOC-012",
+      "game_mode": "socialmedicine",
+      "law": "계획된 행동이론",
+      "case": "운동을 하는 것이 즐겁고 가치 있다고 생각한다. 계획된 행동이론의 구성요소는?",
+      "answer": "태도",
+      "answer_code": "SOC-012",
+      "options": [
+        "태도",
+        "주관적 규범",
+        "지각된 행동통제",
+        "행동 의도"
+      ],
+      "explanation": "행동 자체에 대한 긍정·부정 평가이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-013",
+      "game_mode": "socialmedicine",
+      "law": "계획된 행동이론",
+      "case": "가족과 친구가 금연을 기대한다고 느낀다. 해당하는 개념은?",
+      "answer": "주관적 규범",
+      "answer_code": "SOC-013",
+      "options": [
+        "주관적 규범",
+        "태도",
+        "지각된 행동통제",
+        "행동 의도"
+      ],
+      "explanation": "중요한 타인의 기대에 대한 지각이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-014",
+      "game_mode": "socialmedicine",
+      "law": "계획된 행동이론",
+      "case": "운동할 시간과 시설이 있어 자신이 실제로 운동을 조절할 수 있다고 생각한다. 해당하는 개념은?",
+      "answer": "지각된 행동통제",
+      "answer_code": "SOC-014",
+      "options": [
+        "지각된 행동통제",
+        "태도",
+        "주관적 규범",
+        "행동 계기"
+      ],
+      "explanation": "행동 실행 가능성과 통제에 대한 인식이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-015",
+      "game_mode": "socialmedicine",
+      "law": "사회인지이론",
+      "case": "동료가 성공적으로 금연하는 모습을 보고 같은 방법을 따라 한다. 해당하는 개념은?",
+      "answer": "관찰학습",
+      "answer_code": "SOC-015",
+      "options": [
+        "관찰학습",
+        "지각된 민감성",
+        "주관적 규범",
+        "계획 단계"
+      ],
+      "explanation": "다른 사람의 행동과 결과를 보고 학습한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-016",
+      "game_mode": "socialmedicine",
+      "law": "사회인지이론",
+      "case": "개인의 신념, 행동, 주변 환경이 서로 영향을 주고받는다고 설명한다. 해당하는 개념은?",
+      "answer": "상호결정론",
+      "answer_code": "SOC-016",
+      "options": [
+        "상호결정론",
+        "관찰학습",
+        "행동 계기",
+        "소인성 요인"
+      ],
+      "explanation": "사회인지이론의 개인-행동-환경 상호작용이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-017",
+      "game_mode": "socialmedicine",
+      "law": "의료이용모형",
+      "case": "앤더슨 모형에서 연령과 성별, 교육수준, 건강신념은?",
+      "answer": "소인성 요인",
+      "answer_code": "SOC-017",
+      "options": [
+        "소인성 요인",
+        "가능성 요인",
+        "필요 요인",
+        "결과 요인"
+      ],
+      "explanation": "의료이용 이전부터 갖고 있는 인구사회학적 특성과 신념이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-018",
+      "game_mode": "socialmedicine",
+      "law": "의료이용모형",
+      "case": "앤더슨 모형에서 건강보험 가입과 의료기관 접근성은?",
+      "answer": "가능성 요인",
+      "answer_code": "SOC-018",
+      "options": [
+        "가능성 요인",
+        "소인성 요인",
+        "필요 요인",
+        "결과 요인"
+      ],
+      "explanation": "의료이용을 가능하게 하는 자원이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-019",
+      "game_mode": "socialmedicine",
+      "law": "의료이용모형",
+      "case": "앤더슨 모형에서 환자가 느끼는 증상의 심각성과 의사의 질병 진단은?",
+      "answer": "필요 요인",
+      "answer_code": "SOC-019",
+      "options": [
+        "필요 요인",
+        "소인성 요인",
+        "가능성 요인",
+        "결과 요인"
+      ],
+      "explanation": "지각된 필요와 전문가가 평가한 필요를 포함한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-020",
+      "game_mode": "socialmedicine",
+      "law": "건강관련행태",
+      "case": "가족력이 있는 건강한 여성이 당뇨병 예방을 위해 운동과 균형 잡힌 식사를 한다. 카슬과 콥의 분류는?",
+      "answer": "예방적 건강행태",
+      "answer_code": "SOC-020",
+      "options": [
+        "예방적 건강행태",
+        "질병행태",
+        "환자역할행태",
+        "건강염려행태"
+      ],
+      "explanation": "건강하다고 생각하는 사람이 질병을 예방하기 위해 행동한다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "SOCEX-01",
+          "display_exam": "2026 국시",
+          "topic": "예방적 건강행태",
+          "number": 63
+        }
+      ]
+    },
+    {
+      "id": "SOC-021",
+      "game_mode": "socialmedicine",
+      "law": "건강관련행태",
+      "case": "복통을 느낀 사람이 원인을 알아보기 위해 병원을 방문한다. 카슬과 콥의 분류는?",
+      "answer": "질병행태",
+      "answer_code": "SOC-021",
+      "options": [
+        "질병행태",
+        "예방적 건강행태",
+        "환자역할행태",
+        "가능성 요인"
+      ],
+      "explanation": "증상을 인식한 사람이 건강상태를 확인하려는 행동이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-022",
+      "game_mode": "socialmedicine",
+      "law": "건강관련행태",
+      "case": "당뇨병으로 진단받은 환자가 회복·관리를 위해 처방약을 복용한다. 카슬과 콥의 분류는?",
+      "answer": "환자역할행태",
+      "answer_code": "SOC-022",
+      "options": [
+        "환자역할행태",
+        "질병행태",
+        "예방적 건강행태",
+        "소인성 요인"
+      ],
+      "explanation": "질병으로 인식한 사람이 회복을 위해 취하는 행동이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-023",
+      "game_mode": "socialmedicine",
+      "law": "건강영향 피라미드",
+      "case": "금연구역 확대, 가공식품 나트륨 제한, 담뱃세 인상은 어느 층인가?",
+      "answer": "건강한 선택을 할 수 있는 환경 조성",
+      "answer_code": "SOC-023",
+      "options": [
+        "건강한 선택을 할 수 있는 환경 조성",
+        "상담과 교육",
+        "임상적 개입",
+        "사회경제적 요인"
+      ],
+      "explanation": "건강한 선택을 기본값으로 만드는 정책이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "SOCEX-02",
+          "display_exam": "2026 국시",
+          "topic": "건강한 선택을 할 수 있는 환경 조성",
+          "number": 61
+        }
+      ]
+    },
+    {
+      "id": "SOC-024",
+      "game_mode": "socialmedicine",
+      "law": "건강영향 피라미드",
+      "case": "빈곤 완화와 주거환경 개선으로 인구집단 건강을 개선한다. 해당하는 개념은?",
+      "answer": "사회경제적 요인",
+      "answer_code": "SOC-024",
+      "options": [
+        "사회경제적 요인",
+        "상담과 교육",
+        "임상적 개입",
+        "장기 지속 예방대책"
+      ],
+      "explanation": "피라미드의 기저에 해당하는 사회경제적 결정요인에 개입한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-025",
+      "game_mode": "socialmedicine",
+      "law": "건강영향 피라미드",
+      "case": "한 번의 예방접종으로 장기간 보호 효과를 얻는다. 해당하는 개념은?",
+      "answer": "장기 지속 예방대책",
+      "answer_code": "SOC-025",
+      "options": [
+        "장기 지속 예방대책",
+        "사회경제적 요인",
+        "상담과 교육",
+        "임상적 개입"
+      ],
+      "explanation": "개인의 반복적 노력 없이 오래 지속되는 보호 중재이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-026",
+      "game_mode": "socialmedicine",
+      "law": "건강영향 피라미드",
+      "case": "고혈압 환자에게 항고혈압제를 처방해 혈압을 관리한다. 해당하는 개념은?",
+      "answer": "임상적 개입",
+      "answer_code": "SOC-026",
+      "options": [
+        "임상적 개입",
+        "사회경제적 요인",
+        "상담과 교육",
+        "환경 조성"
+      ],
+      "explanation": "임상적 치료와 관리에 해당한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-027",
+      "game_mode": "socialmedicine",
+      "law": "건강영향 피라미드",
+      "case": "개인별 영양상담으로 식습관 변화를 권한다. 해당하는 개념은?",
+      "answer": "상담과 교육",
+      "answer_code": "SOC-027",
+      "options": [
+        "상담과 교육",
+        "사회경제적 요인",
+        "환경 조성",
+        "임상적 개입"
+      ],
+      "explanation": "개인 행동변화 노력이 필요한 피라미드 최상층이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-028",
+      "game_mode": "socialmedicine",
+      "law": "예방전략·사업",
+      "case": "혈압이 매우 높은 사람만 찾아 집중 치료를 제공한다. 로즈의 전략은?",
+      "answer": "고위험 전략",
+      "answer_code": "SOC-028",
+      "options": [
+        "고위험 전략",
+        "인구집단 전략",
+        "생애주기별 접근",
+        "주민참여 접근"
+      ],
+      "explanation": "고위험 개인에게 선택적으로 중재한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-029",
+      "game_mode": "socialmedicine",
+      "law": "예방전략·사업",
+      "case": "전체 인구의 평균 소금 섭취량을 줄이는 식품 정책을 시행한다. 로즈의 전략은?",
+      "answer": "인구집단 전략",
+      "answer_code": "SOC-029",
+      "options": [
+        "인구집단 전략",
+        "고위험 전략",
+        "사례관리",
+        "개별 상담"
+      ],
+      "explanation": "전체 위험분포를 이동시키는 접근이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-030",
+      "game_mode": "socialmedicine",
+      "law": "예방전략·사업",
+      "case": "영유아, 청소년, 가임기 여성, 성인, 노인에게 서로 다른 금연사업을 제공한다. 해당하는 개념은?",
+      "answer": "생애주기별 접근",
+      "answer_code": "SOC-030",
+      "options": [
+        "생애주기별 접근",
+        "질병별 접근",
+        "자원기반 접근",
+        "주민참여형 접근"
+      ],
+      "explanation": "생애 단계별 요구에 맞춘 서비스이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "SOCEX-03",
+          "display_exam": "2026 국시",
+          "topic": "생애주기별 접근",
+          "number": 65
+        }
+      ]
+    },
+    {
+      "id": "SOC-031",
+      "game_mode": "socialmedicine",
+      "law": "의료의 질",
+      "case": "병원의 전문의 수, 병상 및 장비 보유 여부를 평가한다. 도나베디안 모형은?",
+      "answer": "구조",
+      "answer_code": "SOC-031",
+      "options": [
+        "구조",
+        "과정",
+        "결과",
+        "효과변경"
+      ],
+      "explanation": "의료 제공에 필요한 자원과 체계이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-032",
+      "game_mode": "socialmedicine",
+      "law": "의료의 질",
+      "case": "심근경색 환자 중 적응증에 맞게 치료받은 비율을 평가한다. 해당하는 개념은?",
+      "answer": "과정",
+      "answer_code": "SOC-032",
+      "options": [
+        "과정",
+        "구조",
+        "결과",
+        "형평"
+      ],
+      "explanation": "실제 제공된 의료행위의 적절성을 측정한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-033",
+      "game_mode": "socialmedicine",
+      "law": "의료의 질",
+      "case": "수술 후 사망률과 환자의 기능 회복 정도를 평가한다. 해당하는 개념은?",
+      "answer": "결과",
+      "answer_code": "SOC-033",
+      "options": [
+        "결과",
+        "구조",
+        "과정",
+        "접근성"
+      ],
+      "explanation": "의료 후 건강상태 변화를 평가한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-034",
+      "game_mode": "socialmedicine",
+      "law": "보건사업 평가",
+      "case": "금연교육에 실제 참여한 주민 수와 교육 실행 횟수를 평가한다. 해당하는 개념은?",
+      "answer": "과정평가",
+      "answer_code": "SOC-034",
+      "options": [
+        "과정평가",
+        "영향평가",
+        "결과평가",
+        "구조평가"
+      ],
+      "explanation": "사업이 계획대로 수행되었는지 확인한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-035",
+      "game_mode": "socialmedicine",
+      "law": "보건사업 평가",
+      "case": "금연교육 직후 흡연 관련 지식과 행동 변화를 평가한다. 해당하는 개념은?",
+      "answer": "영향평가",
+      "answer_code": "SOC-035",
+      "options": [
+        "영향평가",
+        "과정평가",
+        "결과평가",
+        "구조평가"
+      ],
+      "explanation": "중재의 비교적 단기적 변화이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-036",
+      "game_mode": "socialmedicine",
+      "law": "보건사업 평가",
+      "case": "장기 금연사업 후 폐암 발생률과 사망률 변화를 평가한다. 해당하는 개념은?",
+      "answer": "결과평가",
+      "answer_code": "SOC-036",
+      "options": [
+        "결과평가",
+        "과정평가",
+        "구조평가",
+        "요구도 평가"
+      ],
+      "explanation": "장기 건강 결과에 대한 평가이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-037",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "진료한 검사와 처치 각각에 정해진 수가를 지급한다. 해당하는 개념은?",
+      "answer": "행위별수가제",
+      "answer_code": "SOC-037",
+      "options": [
+        "행위별수가제",
+        "포괄수가제",
+        "인두제",
+        "총액계약제"
+      ],
+      "explanation": "개별 서비스 제공량에 따라 지불한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "봉급제"
+      ]
+    },
+    {
+      "id": "SOC-038",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "입원 질병군마다 미리 정해진 금액을 의료기관에 지급한다. 해당하는 개념은?",
+      "answer": "포괄수가제",
+      "answer_code": "SOC-038",
+      "options": [
+        "포괄수가제",
+        "행위별수가제",
+        "인두제",
+        "봉급제"
+      ],
+      "explanation": "질병군·입원 건별로 정해진 금액을 지급한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "총액계약제"
+      ]
+    },
+    {
+      "id": "SOC-039",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "등록 환자 수에 따라 의사에게 일정 금액을 지급한다. 해당하는 개념은?",
+      "answer": "인두제",
+      "answer_code": "SOC-039",
+      "options": [
+        "인두제",
+        "행위별수가제",
+        "포괄수가제",
+        "총액계약제"
+      ],
+      "explanation": "등록 인구를 기준으로 지불한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "봉급제"
+      ]
+    },
+    {
+      "id": "SOC-040",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "보험자와 공급자가 일정 기간 전체 의료비 지급 총액을 미리 협상한다. 해당하는 개념은?",
+      "answer": "총액계약제",
+      "answer_code": "SOC-040",
+      "options": [
+        "총액계약제",
+        "인두제",
+        "행위별수가제",
+        "포괄수가제"
+      ],
+      "explanation": "총 지출 예산을 사전에 정한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "봉급제"
+      ]
+    },
+    {
+      "id": "SOC-041",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "환자가 치료의 필요성을 의사만큼 판단하기 어려워 정보 격차가 발생한다. 해당하는 개념은?",
+      "answer": "정보의 비대칭",
+      "answer_code": "SOC-041",
+      "options": [
+        "정보의 비대칭",
+        "외부효과",
+        "공급의 독점성",
+        "가치재"
+      ],
+      "explanation": "공급자와 소비자 사이의 지식 차이이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-042",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "예방접종을 받은 사람뿐 아니라 주변 사람의 감염 위험도 감소한다. 해당하는 개념은?",
+      "answer": "긍정적 외부효과",
+      "answer_code": "SOC-042",
+      "options": [
+        "긍정적 외부효과",
+        "정보의 비대칭",
+        "도덕적 해이",
+        "역선택"
+      ],
+      "explanation": "거래·행동의 효과가 제3자에게 미친다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-043",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "보험에 가입한 후 본인 부담이 줄어 불필요한 의료이용이 증가한다. 해당하는 개념은?",
+      "answer": "도덕적 해이",
+      "answer_code": "SOC-043",
+      "options": [
+        "도덕적 해이",
+        "역선택",
+        "외부효과",
+        "공급의 독점성"
+      ],
+      "explanation": "보험 이후 행동 변화로 비용이 증가한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-044",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "보험 가입 전 건강위험이 큰 사람이 자발적 보험에 더 많이 가입한다. 해당하는 개념은?",
+      "answer": "역선택",
+      "answer_code": "SOC-044",
+      "options": [
+        "역선택",
+        "도덕적 해이",
+        "외부효과",
+        "가치재"
+      ],
+      "explanation": "보험 가입 단계에서 위험이 높은 사람이 선택적으로 가입한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-045",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "중증·희귀질환 환자의 본인부담률을 낮춰 의료필요가 큰 사람의 접근성을 높인다. 우선순위 원칙은?",
+      "answer": "형평의 원칙",
+      "answer_code": "SOC-045",
+      "options": [
+        "형평의 원칙",
+        "시장 원리",
+        "보험재정 절감",
+        "소득에 따른 배분"
+      ],
+      "explanation": "필요에 따른 의료접근과 경제적 보호를 강조한다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "SOCEX-04",
+          "display_exam": "2026 국시",
+          "topic": "형평의 원칙",
+          "number": 66
+        }
+      ]
+    },
+    {
+      "id": "SOC-046",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "중증 응급질환 치료를 위해 시장 수요만으로 유지하기 어려운 필수 의료시설을 공적으로 지원한다. 의료서비스의 사회적 성격은?",
+      "answer": "가치재",
+      "answer_code": "SOC-046",
+      "options": [
+        "가치재",
+        "정보의 비대칭",
+        "질병 발생의 불확실성",
+        "도덕적 해이"
+      ],
+      "explanation": "사회가 필요하다고 판단한 의료를 시장 구매력과 무관하게 보장한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-047",
+      "game_mode": "socialmedicine",
+      "law": "의료이용 지표",
+      "case": "의료가 필요했던 2만 명 중 1만5천 명이 치료받고 5천 명은 받지 못했다. 의료충족률은?",
+      "answer": "75%",
+      "answer_code": "SOC-047",
+      "options": [
+        "75%",
+        "25%",
+        "7.5%",
+        "80%"
+      ],
+      "explanation": "의료 필요자 중 실제 이용자 비율=15000/20000.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [
+        {
+          "id": "SOCEX-06",
+          "display_exam": "2026 국시",
+          "topic": "75%",
+          "number": 67
+        }
+      ]
+    },
+    {
+      "id": "SOC-048",
+      "game_mode": "socialmedicine",
+      "law": "의료이용 지표",
+      "case": "의료가 필요했던 2만 명 중 5천 명이 치료받지 못했다. 미충족률은?",
+      "answer": "25%",
+      "answer_code": "SOC-048",
+      "options": [
+        "25%",
+        "75%",
+        "2.5%",
+        "20%"
+      ],
+      "explanation": "의료 필요자 중 미이용자 비율이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-049",
+      "game_mode": "socialmedicine",
+      "law": "건강모형",
+      "case": "질병을 병인·숙주·환경 간 균형이 깨진 결과로 설명한다. 해당하는 개념은?",
+      "answer": "역학적 모형",
+      "answer_code": "SOC-049",
+      "options": [
+        "역학적 모형",
+        "사회생태적 모형",
+        "전인적 모형",
+        "웰니스 모형"
+      ],
+      "explanation": "병인, 숙주, 환경을 기본 요소로 삼는 모형이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-050",
+      "game_mode": "socialmedicine",
+      "law": "건강모형",
+      "case": "숙주와 외부환경 외에 흡연·운동 등의 개인행태를 독립 요인으로 강조한다. 해당하는 개념은?",
+      "answer": "사회생태적 모형",
+      "answer_code": "SOC-050",
+      "options": [
+        "사회생태적 모형",
+        "역학적 모형",
+        "전인적 모형",
+        "웰니스 모형"
+      ],
+      "explanation": "숙주 및 외부환경과 함께 개인행태를 독립적인 건강 결정요인으로 본다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-051",
+      "game_mode": "socialmedicine",
+      "law": "건강모형",
+      "case": "건강과 질병을 연속선으로 보고 환경·생활습관·생물학적 특성·보건의료체계를 함께 고려한다. 해당하는 개념은?",
+      "answer": "전인적 모형",
+      "answer_code": "SOC-051",
+      "options": [
+        "전인적 모형",
+        "역학적 모형",
+        "사회생태적 모형",
+        "웰니스 모형"
+      ],
+      "explanation": "복합적 결정요인과 건강-질병 연속성을 강조한다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-052",
+      "game_mode": "socialmedicine",
+      "law": "건강모형",
+      "case": "신체·정신·영적 영역의 통합과 개인의 잠재력을 최대한 실현하는 상태를 강조한다. 해당하는 개념은?",
+      "answer": "웰니스 모형",
+      "answer_code": "SOC-052",
+      "options": [
+        "웰니스 모형",
+        "역학적 모형",
+        "사회생태적 모형",
+        "전인적 모형"
+      ],
+      "explanation": "단순한 질병 부재보다 잠재력 실현과 통합적 기능을 중시한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-053",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "보건사업에 앞서 주민의 건강요구, 소인·강화·가능 요인을 진단하고 중재 후 평가하는 모형은?",
+      "answer": "PRECEDE-PROCEED 모형",
+      "answer_code": "SOC-053",
+      "options": [
+        "PRECEDE-PROCEED 모형",
+        "건강신념모형",
+        "범이론적 모형",
+        "앤더슨 모형"
+      ],
+      "explanation": "교육·생태학적 진단부터 사업 수행 및 평가까지 이어지는 기획 모형이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-054",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "금연사업에서 흡연에 대한 기존 지식과 신념은 PRECEDE 모형의 어떤 요인인가?",
+      "answer": "소인요인",
+      "answer_code": "SOC-054",
+      "options": [
+        "소인요인",
+        "강화요인",
+        "가능요인",
+        "결과요인"
+      ],
+      "explanation": "행동에 앞서 존재하는 지식·태도·신념이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-055",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "금연사업에서 상담시설 접근성과 상담서비스 이용 기술을 갖추도록 한다. 해당하는 개념은?",
+      "answer": "가능요인",
+      "answer_code": "SOC-055",
+      "options": [
+        "가능요인",
+        "소인요인",
+        "강화요인",
+        "결과요인"
+      ],
+      "explanation": "행동을 실제로 수행하게 해 주는 자원과 기술이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-056",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "금연을 시작한 사람에게 가족의 칭찬과 사회적 지지를 제공한다. PRECEDE 모형의 요인은?",
+      "answer": "강화요인",
+      "answer_code": "SOC-056",
+      "options": [
+        "강화요인",
+        "소인요인",
+        "가능요인",
+        "결과요인"
+      ],
+      "explanation": "행동 이후 사회적 보상이나 반응이 행동을 강화한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-057",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "오타와 헌장에 따라 주민 스스로 건강 문제를 정하고 보건사업 계획에 참여하게 한다. 해당하는 개념은?",
+      "answer": "지역사회 활동 강화",
+      "answer_code": "SOC-057",
+      "options": [
+        "지역사회 활동 강화",
+        "개인의 건강기술 개발",
+        "보건의료서비스 방향 재정립",
+        "건강지향적 공공정책"
+      ],
+      "explanation": "주민의 집단적 참여와 의사결정 역량을 강화한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-058",
+      "game_mode": "socialmedicine",
+      "law": "건강증진",
+      "case": "댐 건설 정책의 생태계 변화가 주민 건강에 미칠 영향을 사전 평가한다. 오타와 헌장의 활동영역은?",
+      "answer": "건강지향적 공공정책",
+      "answer_code": "SOC-058",
+      "options": [
+        "건강지향적 공공정책",
+        "개인의 건강기술 개발",
+        "지역사회 활동 강화",
+        "보건의료서비스 방향 재정립"
+      ],
+      "explanation": "보건 외 정책 결정에도 건강을 고려한다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-059",
+      "game_mode": "socialmedicine",
+      "law": "환자역할",
+      "case": "질병으로 업무를 수행하기 어렵게 된 환자가 정상적인 사회적 책임을 일시 면제받는다. 해당하는 개념은?",
+      "answer": "환자역할의 권리",
+      "answer_code": "SOC-059",
+      "options": [
+        "환자역할의 권리",
+        "환자역할의 의무",
+        "의료이용의 필요요인",
+        "환자중심성"
+      ],
+      "explanation": "환자역할의 권리에는 정상적 사회적 역할 면제가 포함된다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-060",
+      "game_mode": "socialmedicine",
+      "law": "환자역할",
+      "case": "환자가 회복을 위해 전문가의 도움을 구하고 치료에 협력한다. 해당하는 개념은?",
+      "answer": "환자역할의 의무",
+      "answer_code": "SOC-060",
+      "options": [
+        "환자역할의 의무",
+        "환자역할의 권리",
+        "환자의 자율성 제한",
+        "의료의 외부효과"
+      ],
+      "explanation": "회복을 위해 노력하고 적절한 전문적 도움을 받는 것은 환자역할의 의무이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-061",
+      "game_mode": "socialmedicine",
+      "law": "환자-의사 관계",
+      "case": "혼수 환자의 응급치료를 의사가 전적으로 수행한다. 해당하는 개념은?",
+      "answer": "시행-수혜 모형",
+      "answer_code": "SOC-061",
+      "options": [
+        "시행-수혜 모형",
+        "지도-협조 모형",
+        "상호참여 모형",
+        "환자-교차 모형"
+      ],
+      "explanation": "환자가 적극적으로 참여하기 어려운 상태이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-062",
+      "game_mode": "socialmedicine",
+      "law": "환자-의사 관계",
+      "case": "급성 폐렴 환자가 의사의 치료 지시를 따라 약을 복용한다. 해당하는 개념은?",
+      "answer": "지도-협조 모형",
+      "answer_code": "SOC-062",
+      "options": [
+        "지도-협조 모형",
+        "시행-수혜 모형",
+        "상호참여 모형",
+        "환자-교차 모형"
+      ],
+      "explanation": "의사가 치료를 지도하고 환자가 협조한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-063",
+      "game_mode": "socialmedicine",
+      "law": "환자-의사 관계",
+      "case": "당뇨병 환자와 의사가 함께 생활관리 목표와 치료 계획을 조정한다. 해당하는 개념은?",
+      "answer": "상호참여 모형",
+      "answer_code": "SOC-063",
+      "options": [
+        "상호참여 모형",
+        "지도-협조 모형",
+        "시행-수혜 모형",
+        "환자-교차 모형"
+      ],
+      "explanation": "장기 관리에서 환자와 의사가 적극적으로 협력한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-064",
+      "game_mode": "socialmedicine",
+      "law": "보건의료 특성",
+      "case": "응급 뇌졸중 환자의 치료 지연과 불필요한 대기 시간을 최소화한다. 해당하는 개념은?",
+      "answer": "적시성",
+      "answer_code": "SOC-064",
+      "options": [
+        "적시성",
+        "효율성",
+        "형평성",
+        "환자중심성"
+      ],
+      "explanation": "필요한 의료가 적절한 시점에 제공되는 특성이다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "효과성",
+        "지속성",
+        "안전성"
+      ]
+    },
+    {
+      "id": "SOC-065",
+      "game_mode": "socialmedicine",
+      "law": "보건의료 특성",
+      "case": "같은 수준의 치료 효과를 더 적은 비용과 인력으로 달성한다. 해당하는 개념은?",
+      "answer": "효율성",
+      "answer_code": "SOC-065",
+      "options": [
+        "효율성",
+        "효과성",
+        "적시성",
+        "지속성"
+      ],
+      "explanation": "같은 산출에 더 적은 투입이 필요한 경우이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "형평성",
+        "환자중심성",
+        "안전성"
+      ]
+    },
+    {
+      "id": "SOC-066",
+      "game_mode": "socialmedicine",
+      "law": "보건의료 특성",
+      "case": "환자의 선호와 가치관을 존중하고 환자와 치료 결정을 공유한다. 해당하는 개념은?",
+      "answer": "환자중심성",
+      "answer_code": "SOC-066",
+      "options": [
+        "환자중심성",
+        "효율성",
+        "적시성",
+        "효과성"
+      ],
+      "explanation": "환자의 요구와 의사결정 참여를 존중한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "형평성",
+        "지속성",
+        "안전성"
+      ]
+    },
+    {
+      "id": "SOC-067",
+      "game_mode": "socialmedicine",
+      "law": "보건의료 특성",
+      "case": "군 지역 주민도 입원 진료를 받을 수 있도록 보건의료원을 운영한다. 지역 간 의료격차 감소의 원칙은?",
+      "answer": "형평성",
+      "answer_code": "SOC-067",
+      "options": [
+        "형평성",
+        "효율성",
+        "안전성",
+        "효과성"
+      ],
+      "explanation": "동등한 건강 필요에 대해 동등한 접근 기회를 보장한다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "적시성",
+        "환자중심성",
+        "지속성"
+      ]
+    },
+    {
+      "id": "SOC-068",
+      "game_mode": "socialmedicine",
+      "law": "보건의료 특성",
+      "case": "고혈압 환자가 여러 시점과 기관에 걸쳐 끊김 없이 관리를 받도록 연계한다. 해당하는 개념은?",
+      "answer": "지속성",
+      "answer_code": "SOC-068",
+      "options": [
+        "지속성",
+        "적시성",
+        "효율성",
+        "안전성"
+      ],
+      "explanation": "시간과 의료기관을 가로질러 진료가 일관되게 이어지는 것이다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": [],
+      "confusion_options": [
+        "효과성",
+        "형평성",
+        "환자중심성"
+      ]
+    },
+    {
+      "id": "SOC-069",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "요양급여 적정성 평가 결과를 공개하여 환자의 의료기관 선택을 돕는다. 완화하려는 문제는?",
+      "answer": "정보의 비대칭",
+      "answer_code": "SOC-069",
+      "options": [
+        "정보의 비대칭",
+        "역선택",
+        "외부효과",
+        "도덕적 해이"
+      ],
+      "explanation": "환자와 의료공급자 간의 정보 격차를 줄인다.",
+      "importance": 3,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-070",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "공급자가 지식 우위를 이용해 환자의 불필요한 진료 수요를 증가시킨다. 해당하는 개념은?",
+      "answer": "공급자 유인수요",
+      "answer_code": "SOC-070",
+      "options": [
+        "공급자 유인수요",
+        "역선택",
+        "외부효과",
+        "위험분산"
+      ],
+      "explanation": "정보의 비대칭을 바탕으로 공급자가 수요에 영향을 미칠 수 있다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-071",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "두 사업의 효과를 생존연수 증가량으로 비교하고 단위 생존연수당 비용을 계산한다. 해당하는 개념은?",
+      "answer": "비용효과분석",
+      "answer_code": "SOC-071",
+      "options": [
+        "비용효과분석",
+        "비용편익분석",
+        "비용효용분석",
+        "비용최소화분석"
+      ],
+      "explanation": "건강 결과를 자연 단위로 표시한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-072",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "두 치료의 효과를 질보정생존연수(QALY)로 비교한다. 해당하는 개념은?",
+      "answer": "비용효용분석",
+      "answer_code": "SOC-072",
+      "options": [
+        "비용효용분석",
+        "비용편익분석",
+        "비용최소화분석",
+        "비용효과분석(자연단위)"
+      ],
+      "explanation": "삶의 질과 생존기간을 합친 효용 단위를 사용한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-073",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "사업의 비용과 건강상 편익을 모두 화폐 단위로 환산하여 비교한다. 해당하는 개념은?",
+      "answer": "비용편익분석",
+      "answer_code": "SOC-073",
+      "options": [
+        "비용편익분석",
+        "비용효용분석",
+        "비용효과분석",
+        "비용최소화분석"
+      ],
+      "explanation": "투입 비용과 편익을 같은 화폐 단위로 평가한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    },
+    {
+      "id": "SOC-074",
+      "game_mode": "socialmedicine",
+      "law": "의료경제",
+      "case": "두 약제의 효과와 안전성이 동등함을 확인하고 더 저렴한 약제를 고른다. 해당하는 개념은?",
+      "answer": "비용최소화분석",
+      "answer_code": "SOC-074",
+      "options": [
+        "비용최소화분석",
+        "비용편익분석",
+        "비용효용분석",
+        "비용효과분석"
+      ],
+      "explanation": "결과가 동등한 대안 중 비용만 비교한다.",
+      "importance": 2,
+      "category": "socialmedicine",
+      "question_scope": "",
+      "question_ready": true,
+      "status": "editorial_review",
+      "exam_evidence": []
+    }
+  ],
+  "notes": [
+    {
+      "group": "건강신념모형",
+      "title": "건강신념모형 핵심 비교",
+      "rows": [
+        [
+          "인지된 가능성(민감성)",
+          "질병에 걸릴 가능성에 대한 개인의 인식이다."
+        ],
+        [
+          "인지된 심각성",
+          "질병의 결과와 중대성에 대한 인식이다."
+        ],
+        [
+          "인지된 이익",
+          "건강행동의 기대 이득에 대한 인식이다."
+        ],
+        [
+          "인지된 장애요인",
+          "행동을 방해하는 비용이나 어려움이다."
+        ],
+        [
+          "행동 계기",
+          "행동을 촉발하는 외부 또는 내부 자극이다."
+        ],
+        [
+          "자기효능감",
+          "행동을 수행할 자신의 능력에 대한 믿음이다."
+        ]
+      ]
+    },
+    {
+      "group": "행동변화모형",
+      "title": "행동변화모형 핵심 비교",
+      "rows": [
+        [
+          "고려 전 단계",
+          "범이론적 모형에서 가까운 미래 행동 변화 의도가 없다."
+        ],
+        [
+          "고려 단계",
+          "변화의 필요성을 인식하고 고려한다."
+        ],
+        [
+          "준비 단계",
+          "가까운 시일 내 실천할 구체적인 준비를 한다."
+        ],
+        [
+          "실천 단계",
+          "행동 변화 후 6개월 미만이다."
+        ],
+        [
+          "유지 단계",
+          "행동 변화가 6개월 이상 지속된다."
+        ]
+      ]
+    },
+    {
+      "group": "계획된 행동이론",
+      "title": "계획된 행동이론 핵심 비교",
+      "rows": [
+        [
+          "태도",
+          "행동 자체에 대한 긍정·부정 평가이다."
+        ],
+        [
+          "주관적 규범",
+          "중요한 타인의 기대에 대한 지각이다."
+        ],
+        [
+          "지각된 행동통제",
+          "행동 실행 가능성과 통제에 대한 인식이다."
+        ]
+      ]
+    },
+    {
+      "group": "사회인지이론",
+      "title": "사회인지이론 핵심 비교",
+      "rows": [
+        [
+          "관찰학습",
+          "다른 사람의 행동과 결과를 보고 학습한다."
+        ],
+        [
+          "상호결정론",
+          "사회인지이론의 개인-행동-환경 상호작용이다."
+        ]
+      ]
+    },
+    {
+      "group": "의료이용모형",
+      "title": "의료이용모형 핵심 비교",
+      "rows": [
+        [
+          "소인성 요인",
+          "의료이용 이전부터 갖고 있는 인구사회학적 특성과 신념이다."
+        ],
+        [
+          "가능성 요인",
+          "의료이용을 가능하게 하는 자원이다."
+        ],
+        [
+          "필요 요인",
+          "지각된 필요와 전문가가 평가한 필요를 포함한다."
+        ]
+      ]
+    },
+    {
+      "group": "건강관련행태",
+      "title": "건강관련행태 핵심 비교",
+      "rows": [
+        [
+          "예방적 건강행태",
+          "건강하다고 생각하는 사람이 질병을 예방하기 위해 행동한다."
+        ],
+        [
+          "질병행태",
+          "증상을 인식한 사람이 건강상태를 확인하려는 행동이다."
+        ],
+        [
+          "환자역할행태",
+          "질병으로 인식한 사람이 회복을 위해 취하는 행동이다."
+        ]
+      ]
+    },
+    {
+      "group": "건강영향 피라미드",
+      "title": "건강영향 피라미드 핵심 비교",
+      "rows": [
+        [
+          "건강한 선택을 할 수 있는 환경 조성",
+          "건강한 선택을 기본값으로 만드는 정책이다."
+        ],
+        [
+          "사회경제적 요인",
+          "피라미드의 기저에 해당하는 사회경제적 결정요인에 개입한다."
+        ],
+        [
+          "장기 지속 예방대책",
+          "개인의 반복적 노력 없이 오래 지속되는 보호 중재이다."
+        ],
+        [
+          "임상적 개입",
+          "임상적 치료와 관리에 해당한다."
+        ],
+        [
+          "상담과 교육",
+          "개인 행동변화 노력이 필요한 피라미드 최상층이다."
+        ]
+      ]
+    },
+    {
+      "group": "예방전략·사업",
+      "title": "예방전략·사업 핵심 비교",
+      "rows": [
+        [
+          "고위험 전략",
+          "고위험 개인에게 선택적으로 중재한다."
+        ],
+        [
+          "인구집단 전략",
+          "전체 위험분포를 이동시키는 접근이다."
+        ],
+        [
+          "생애주기별 접근",
+          "생애 단계별 요구에 맞춘 서비스이다."
+        ]
+      ]
+    },
+    {
+      "group": "의료의 질",
+      "title": "의료의 질 핵심 비교",
+      "rows": [
+        [
+          "구조",
+          "의료 제공에 필요한 자원과 체계이다."
+        ],
+        [
+          "과정",
+          "실제 제공된 의료행위의 적절성을 측정한다."
+        ],
+        [
+          "결과",
+          "의료 후 건강상태 변화를 평가한다."
+        ]
+      ]
+    },
+    {
+      "group": "보건사업 평가",
+      "title": "보건사업 평가 핵심 비교",
+      "rows": [
+        [
+          "과정평가",
+          "사업이 계획대로 수행되었는지 확인한다."
+        ],
+        [
+          "영향평가",
+          "중재의 비교적 단기적 변화이다."
+        ],
+        [
+          "결과평가",
+          "장기 건강 결과에 대한 평가이다."
+        ]
+      ]
+    },
+    {
+      "group": "건강모형",
+      "title": "건강모형 핵심 비교",
+      "rows": [
+        [
+          "역학적 모형",
+          "병인, 숙주, 환경을 기본 요소로 삼는 모형이다."
+        ],
+        [
+          "사회생태적 모형",
+          "숙주 및 외부환경과 함께 개인행태를 독립적인 건강 결정요인으로 본다."
+        ],
+        [
+          "전인적 모형",
+          "복합적 결정요인과 건강-질병 연속성을 강조한다."
+        ],
+        [
+          "웰니스 모형",
+          "단순한 질병 부재보다 잠재력 실현과 통합적 기능을 중시한다."
+        ]
+      ]
+    },
+    {
+      "group": "건강증진",
+      "title": "건강증진 핵심 비교",
+      "rows": [
+        [
+          "PRECEDE-PROCEED 모형",
+          "교육·생태학적 진단부터 사업 수행 및 평가까지 이어지는 기획 모형이다."
+        ],
+        [
+          "소인요인",
+          "행동에 앞서 존재하는 지식·태도·신념이다."
+        ],
+        [
+          "가능요인",
+          "행동을 실제로 수행하게 해 주는 자원과 기술이다."
+        ],
+        [
+          "강화요인",
+          "행동 이후 사회적 보상이나 반응이 행동을 강화한다."
+        ],
+        [
+          "지역사회 활동 강화",
+          "주민의 집단적 참여와 의사결정 역량을 강화한다."
+        ],
+        [
+          "건강지향적 공공정책",
+          "보건 외 정책 결정에도 건강을 고려한다."
+        ]
+      ]
+    },
+    {
+      "group": "환자역할",
+      "title": "환자역할 핵심 비교",
+      "rows": [
+        [
+          "환자역할의 권리",
+          "환자역할의 권리에는 정상적 사회적 역할 면제가 포함된다."
+        ],
+        [
+          "환자역할의 의무",
+          "회복을 위해 노력하고 적절한 전문적 도움을 받는 것은 환자역할의 의무이다."
+        ]
+      ]
+    },
+    {
+      "group": "환자-의사 관계",
+      "title": "환자-의사 관계 핵심 비교",
+      "rows": [
+        [
+          "시행-수혜 모형",
+          "환자가 적극적으로 참여하기 어려운 상태이다."
+        ],
+        [
+          "지도-협조 모형",
+          "의사가 치료를 지도하고 환자가 협조한다."
+        ],
+        [
+          "상호참여 모형",
+          "장기 관리에서 환자와 의사가 적극적으로 협력한다."
+        ]
+      ]
+    },
+    {
+      "group": "보건의료 특성",
+      "title": "보건의료 특성 핵심 비교",
+      "rows": [
+        [
+          "적시성",
+          "필요한 의료가 적절한 시점에 제공되는 특성이다."
+        ],
+        [
+          "효율성",
+          "같은 산출에 더 적은 투입이 필요한 경우이다."
+        ],
+        [
+          "환자중심성",
+          "환자의 요구와 의사결정 참여를 존중한다."
+        ],
+        [
+          "형평성",
+          "동등한 건강 필요에 대해 동등한 접근 기회를 보장한다."
+        ],
+        [
+          "지속성",
+          "시간과 의료기관을 가로질러 진료가 일관되게 이어지는 것이다."
+        ]
+      ]
+    },
+    {
+      "group": "의료경제",
+      "title": "지불제도 비교",
+      "answers": [
+        "행위별수가제",
+        "포괄수가제",
+        "인두제",
+        "총액계약제"
+      ],
+      "rows": [
+        [
+          "행위별",
+          "개별 서비스"
+        ],
+        [
+          "포괄",
+          "질병군·입원 건"
+        ],
+        [
+          "인두",
+          "등록 인구"
+        ],
+        [
+          "총액",
+          "일정 기간 총 지출"
+        ]
+      ]
+    },
+    {
+      "group": "의료경제",
+      "title": "의료시장의 특성",
+      "answers": [
+        "정보의 비대칭",
+        "긍정적 외부효과",
+        "도덕적 해이",
+        "역선택",
+        "가치재",
+        "형평의 원칙",
+        "공급자 유인수요"
+      ],
+      "rows": [
+        [
+          "정보 비대칭",
+          "의사와 환자의 정보 격차"
+        ],
+        [
+          "외부효과",
+          "제3자에게 영향"
+        ],
+        [
+          "도덕적 해이",
+          "보험 가입 후 행동 변화"
+        ],
+        [
+          "역선택",
+          "가입 전 고위험자 편중"
+        ],
+        [
+          "가치재",
+          "사회적으로 보장이 중요하다고 판단"
+        ],
+        [
+          "형평",
+          "필요에 따른 접근"
+        ],
+        [
+          "공급자 유인수요",
+          "공급자가 환자의 수요에 영향"
+        ]
+      ]
+    },
+    {
+      "group": "의료경제",
+      "title": "경제성 평가",
+      "answers": [
+        "비용효과분석",
+        "비용효용분석",
+        "비용편익분석",
+        "비용최소화분석"
+      ],
+      "rows": [
+        [
+          "비용효과",
+          "생존연수 등 자연단위"
+        ],
+        [
+          "비용효용",
+          "QALY 등 효용 단위"
+        ],
+        [
+          "비용편익",
+          "편익과 비용 모두 화폐"
+        ],
+        [
+          "비용최소화",
+          "효과 동등할 때 비용 비교"
+        ]
+      ]
+    },
+    {
+      "group": "의료이용 지표",
+      "title": "의료요구와 충족",
+      "rows": [
+        [
+          "의료충족률",
+          "의료 필요자 중 치료받은 비율"
+        ],
+        [
+          "미충족률",
+          "의료 필요자 중 치료받지 못한 비율"
+        ]
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "SOCEX-01",
+      "exam": "2026 국시",
+      "scenario": "당뇨 가족력이 있는 건강한 여성의 예방 운동·식생활",
+      "reported_answer": "예방적 건강행태",
+      "explanation": "건강하다고 생각하는 사람이 질병을 예방하기 위해 행동한다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "SOC-020",
+      "number": 63,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "SOCEX-02",
+      "exam": "2026 국시",
+      "scenario": "금연구역 확대, 나트륨 제한, 담뱃세 인상",
+      "reported_answer": "건강한 선택을 할 수 있는 환경 조성",
+      "explanation": "건강한 선택을 기본값으로 만드는 정책이다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "SOC-023",
+      "number": 61,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "SOCEX-03",
+      "exam": "2026 국시",
+      "scenario": "연령층별로 차별화한 금연사업",
+      "reported_answer": "생애주기별 접근",
+      "explanation": "생애 단계별 요구에 맞춘 서비스이다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "SOC-030",
+      "number": 65,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "SOCEX-04",
+      "exam": "2026 국시",
+      "scenario": "중증·희귀질환 산정특례",
+      "reported_answer": "형평의 원칙",
+      "explanation": "필요에 따른 의료접근과 경제적 보호를 강조한다.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "SOC-045",
+      "number": 66,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "SOCEX-05",
+      "exam": "2026 국시",
+      "scenario": "권역·지역 심뇌혈관질환센터 지정과 공적 예산 지원",
+      "reported_answer": "가치재",
+      "explanation": "사회가 필요하다고 판단한 의료를 시장 구매력과 무관하게 보장한다.",
+      "caveat": "공식 정답 미확인 · 가치재로 추정하나 원문 문맥에 따라 해석 여지 있음 · 직접 기출 배지 미표시",
+      "question_id": "SOC-046",
+      "number": 64,
+      "original_exam_label": "2026 국시"
+    },
+    {
+      "id": "SOCEX-06",
+      "exam": "2026 국시",
+      "scenario": "의료요구 2만 명 중 1만5천 명 치료",
+      "reported_answer": "75%",
+      "explanation": "의료 필요자 중 실제 이용자 비율=15000/20000.",
+      "caveat": "공식 정답표 미확인",
+      "question_id": "SOC-047",
+      "number": 67,
+      "original_exam_label": "2026 국시"
+    }
+  ]
+}

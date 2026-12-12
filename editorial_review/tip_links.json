@@ -1,0 +1,1149 @@
+{
+  "target_date": "2027-01-08",
+  "source_version": "1.35",
+  "status": "review_only",
+  "publish": false,
+  "note": "기존 정답/법적 검증 상태 변경 없음. 기출 소재 매핑 및 편집적 우선순위 초안. 신규 사실은 검증 전이며 출제 금지.",
+  "links": [
+    {
+      "question_id": "MED-024",
+      "tip_id": "TIP-035",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-025",
+      "tip_id": "TIP-035",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-027",
+      "tip_id": "TIP-035",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-028",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-029",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-040",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-121",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-122",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-125",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-126",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-127",
+      "tip_id": "TIP-036",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-030",
+      "tip_id": "TIP-038",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-031",
+      "tip_id": "TIP-038",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-124",
+      "tip_id": "TIP-039",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-002",
+      "tip_id": "TIP-040",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-002",
+      "tip_id": "TIP-045",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-015",
+      "tip_id": "TIP-041",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-157",
+      "tip_id": "TIP-041",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-158",
+      "tip_id": "TIP-041",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-005",
+      "tip_id": "TIP-042",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-005",
+      "tip_id": "TIP-043",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-067",
+      "tip_id": "TIP-042",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-067",
+      "tip_id": "TIP-043",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-006",
+      "tip_id": "TIP-044",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-014",
+      "tip_id": "TIP-044",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-068",
+      "tip_id": "TIP-044",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-168",
+      "tip_id": "TIP-046",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-169",
+      "tip_id": "TIP-046",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-170",
+      "tip_id": "TIP-046",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-171",
+      "tip_id": "TIP-046",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-093",
+      "tip_id": "TIP-069",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-072",
+      "tip_id": "TIP-083",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-054",
+      "tip_id": "TIP-088",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-054",
+      "tip_id": "TIP-110",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-046",
+      "tip_id": "TIP-090",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-046",
+      "tip_id": "TIP-091",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-046",
+      "tip_id": "TIP-092",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-047",
+      "tip_id": "TIP-090",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-047",
+      "tip_id": "TIP-091",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-047",
+      "tip_id": "TIP-092",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-048",
+      "tip_id": "TIP-090",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-048",
+      "tip_id": "TIP-091",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-048",
+      "tip_id": "TIP-092",
+      "status": "review_required"
+    },
+    {
+      "question_id": "MED-119",
+      "tip_id": "TIP-092",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-038",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-038",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-039",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-039",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-041",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-041",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-042",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-042",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-044",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-044",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-045",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-045",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-103",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-103",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-104",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-104",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-105",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-105",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-107",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-107",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-108",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-108",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-109",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-109",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-111",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-111",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-112",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-112",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-113",
+      "tip_id": "TIP-047",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-113",
+      "tip_id": "TIP-048",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-028",
+      "tip_id": "TIP-097",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-029",
+      "tip_id": "TIP-097",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-024",
+      "tip_id": "TIP-098",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-025",
+      "tip_id": "TIP-098",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-053",
+      "tip_id": "TIP-105",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-054",
+      "tip_id": "TIP-105",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-060",
+      "tip_id": "TIP-108",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-061",
+      "tip_id": "TIP-108",
+      "status": "review_required"
+    },
+    {
+      "question_id": "INF-079",
+      "tip_id": "TIP-101",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-042",
+      "tip_id": "TIP-014",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-042",
+      "tip_id": "TIP-015",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-062",
+      "tip_id": "TIP-014",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-062",
+      "tip_id": "TIP-015",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-060",
+      "tip_id": "TIP-016",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-060",
+      "tip_id": "TIP-017",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-060",
+      "tip_id": "TIP-018",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-061",
+      "tip_id": "TIP-016",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-061",
+      "tip_id": "TIP-017",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-061",
+      "tip_id": "TIP-018",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-003",
+      "tip_id": "TIP-019",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-004",
+      "tip_id": "TIP-019",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-005",
+      "tip_id": "TIP-019",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-009",
+      "tip_id": "TIP-019",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-026",
+      "tip_id": "TIP-063",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-027",
+      "tip_id": "TIP-063",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-028",
+      "tip_id": "TIP-063",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-048",
+      "tip_id": "TIP-064",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-049",
+      "tip_id": "TIP-064",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-050",
+      "tip_id": "TIP-064",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-051",
+      "tip_id": "TIP-064",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-036",
+      "tip_id": "TIP-020",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-036",
+      "tip_id": "TIP-107",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-037",
+      "tip_id": "TIP-020",
+      "status": "review_required"
+    },
+    {
+      "question_id": "BLD-037",
+      "tip_id": "TIP-107",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-081",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-081",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-082",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-082",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-083",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-083",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-084",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-084",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-085",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-085",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-100",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-100",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-117",
+      "tip_id": "TIP-028",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-117",
+      "tip_id": "TIP-070",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-088",
+      "tip_id": "TIP-029",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-089",
+      "tip_id": "TIP-029",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-108",
+      "tip_id": "TIP-029",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-087",
+      "tip_id": "TIP-030",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-062",
+      "tip_id": "TIP-072",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-042",
+      "tip_id": "TIP-073",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-109",
+      "tip_id": "TIP-073",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-118",
+      "tip_id": "TIP-073",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-069",
+      "tip_id": "TIP-033",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-069",
+      "tip_id": "TIP-093",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-086",
+      "tip_id": "TIP-033",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-086",
+      "tip_id": "TIP-093",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-103",
+      "tip_id": "TIP-033",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-103",
+      "tip_id": "TIP-093",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-051",
+      "tip_id": "TIP-111",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-052",
+      "tip_id": "TIP-111",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NAR-013",
+      "tip_id": "TIP-109",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-026",
+      "tip_id": "TIP-049",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-027",
+      "tip_id": "TIP-049",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-028",
+      "tip_id": "TIP-051",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-067",
+      "tip_id": "TIP-051",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-031",
+      "tip_id": "TIP-052",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-032",
+      "tip_id": "TIP-052",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-033",
+      "tip_id": "TIP-052",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-030",
+      "tip_id": "TIP-094",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-030",
+      "tip_id": "TIP-095",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-030",
+      "tip_id": "TIP-096",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-066",
+      "tip_id": "TIP-094",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-066",
+      "tip_id": "TIP-095",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-066",
+      "tip_id": "TIP-096",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-025",
+      "tip_id": "TIP-103",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EMR-036",
+      "tip_id": "TIP-104",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-012",
+      "tip_id": "TIP-021",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-013",
+      "tip_id": "TIP-021",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-014",
+      "tip_id": "TIP-021",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-015",
+      "tip_id": "TIP-021",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-033",
+      "tip_id": "TIP-022",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-033",
+      "tip_id": "TIP-075",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-034",
+      "tip_id": "TIP-023",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-034",
+      "tip_id": "TIP-024",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-035",
+      "tip_id": "TIP-023",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-035",
+      "tip_id": "TIP-024",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-024",
+      "tip_id": "TIP-025",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-025",
+      "tip_id": "TIP-025",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-028",
+      "tip_id": "TIP-025",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-029",
+      "tip_id": "TIP-025",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-002",
+      "tip_id": "TIP-026",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-004",
+      "tip_id": "TIP-074",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-004",
+      "tip_id": "TIP-076",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-005",
+      "tip_id": "TIP-074",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-005",
+      "tip_id": "TIP-076",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-016",
+      "tip_id": "TIP-086",
+      "status": "review_required"
+    },
+    {
+      "question_id": "EOL-016",
+      "tip_id": "TIP-087",
+      "status": "review_required"
+    },
+    {
+      "question_id": "HIV-013",
+      "tip_id": "TIP-058",
+      "status": "review_required"
+    },
+    {
+      "question_id": "HIV-025",
+      "tip_id": "TIP-057",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-015",
+      "tip_id": "TIP-006",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-015",
+      "tip_id": "TIP-054",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-015",
+      "tip_id": "TIP-055",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-016",
+      "tip_id": "TIP-006",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-016",
+      "tip_id": "TIP-054",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-016",
+      "tip_id": "TIP-055",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-017",
+      "tip_id": "TIP-006",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-017",
+      "tip_id": "TIP-054",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-017",
+      "tip_id": "TIP-055",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-013",
+      "tip_id": "TIP-007",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-014",
+      "tip_id": "TIP-007",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-007",
+      "tip_id": "TIP-100",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-018",
+      "tip_id": "TIP-008",
+      "status": "review_required"
+    },
+    {
+      "question_id": "REG-018",
+      "tip_id": "TIP-077",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-011",
+      "tip_id": "TIP-009",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-030",
+      "tip_id": "TIP-009",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-028",
+      "tip_id": "TIP-010",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-019",
+      "tip_id": "TIP-011",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-029",
+      "tip_id": "TIP-011",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-031",
+      "tip_id": "TIP-011",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-018",
+      "tip_id": "TIP-113",
+      "status": "review_required"
+    },
+    {
+      "question_id": "PRO-024",
+      "tip_id": "TIP-113",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-014",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-015",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-016",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-017",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-027",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-028",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-030",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-037",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-038",
+      "tip_id": "TIP-001",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-041",
+      "tip_id": "TIP-002",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-043",
+      "tip_id": "TIP-003",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-044",
+      "tip_id": "TIP-003",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-035",
+      "tip_id": "TIP-004",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-036",
+      "tip_id": "TIP-004",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-045",
+      "tip_id": "TIP-004",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-046",
+      "tip_id": "TIP-004",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-047",
+      "tip_id": "TIP-004",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-031",
+      "tip_id": "TIP-005",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-032",
+      "tip_id": "TIP-005",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-022",
+      "tip_id": "TIP-060",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-023",
+      "tip_id": "TIP-060",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-034",
+      "tip_id": "TIP-061",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-051",
+      "tip_id": "TIP-061",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-050",
+      "tip_id": "TIP-062",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-033",
+      "tip_id": "TIP-066",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-021",
+      "tip_id": "TIP-079",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-021",
+      "tip_id": "TIP-080",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-053",
+      "tip_id": "TIP-079",
+      "status": "review_required"
+    },
+    {
+      "question_id": "NHI-053",
+      "tip_id": "TIP-080",
+      "status": "review_required"
+    }
+  ]
+}

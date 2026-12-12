@@ -1,0 +1,114 @@
+{
+  "exam_count": 120,
+  "new_count": 60,
+  "ethics_count": 2,
+  "excluded_clinical": [
+    "M1-21",
+    "M2-21",
+    "M2-22"
+  ],
+  "promotions": [
+    {
+      "id": "MED-094",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-01"
+    },
+    {
+      "id": "MED-070",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-01"
+    },
+    {
+      "id": "MED-160",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-01"
+    },
+    {
+      "id": "NAR-087",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-05"
+    },
+    {
+      "id": "MED-069",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-07"
+    },
+    {
+      "id": "BLD-028",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-M2-12"
+    },
+    {
+      "id": "MED-002",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-01"
+    },
+    {
+      "id": "MED-090",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-06"
+    },
+    {
+      "id": "MED-134",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-06"
+    },
+    {
+      "id": "MED-024",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-07"
+    },
+    {
+      "id": "EMR-022",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-17"
+    },
+    {
+      "id": "HIV-011",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-19"
+    },
+    {
+      "id": "HIV-012",
+      "from": 2,
+      "to": 3,
+      "exam": "2026-JUL-19"
+    }
+  ],
+  "importance_counts": {
+    "2": 368,
+    "1": 206,
+    "3": 146
+  },
+  "new_direct_questions": 31,
+  "new_related_questions": 47,
+  "all_direct_questions": 62,
+  "all_related_questions": 111,
+  "disputed_ids": [
+    "2024-11",
+    "2026-M1-06",
+    "2026-M1-07"
+  ],
+  "issue_ids": [
+    "2024-11",
+    "2026-M1-06",
+    "2026-M1-07",
+    "2026-M1-14",
+    "2026-M2-16",
+    "2026-JUL-09",
+    "2026-JUL-10"
+  ],
+  "notes": "No full historical or target law verification. Original sanction question cases and answers unchanged."
+}
