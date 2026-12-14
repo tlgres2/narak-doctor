@@ -1,0 +1,31 @@
+{
+  "notes": [
+    {
+      "id": "N-FAC-detail",
+      "rows": [
+        {
+          "subject": "일반 입원실 병상 간격",
+          "value": "1.5m"
+        },
+        {
+          "subject": "중환자실 병상 간격",
+          "value": "2m"
+        },
+        {
+          "subject": "입원실 최대 병상",
+          "value": "일반 4개, 요양병원 6개"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "NUM-TIP-01",
+      "text": "법정 채혈량은 전혈 400mL, 성분 500mL, 다종성분 600mL의 110%까지 허용. 희귀혈액 예외.",
+      "importance": 1,
+      "status": "pending_primary_source",
+      "reference": "혈액관리법 시행규칙"
+    }
+  ],
+  "status": "not_active"
+}

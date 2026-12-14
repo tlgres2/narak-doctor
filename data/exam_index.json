@@ -949,6 +949,9 @@
       "display_order": 1,
       "provided_answer_numbers": [
         1
+      ],
+      "mini_game_ids": [
+        "NUM-006"
       ]
     },
     {
@@ -1262,7 +1265,8 @@
         3
       ],
       "related_mini_game_ids": [
-        "AUTH-084-NAR-MGR"
+        "AUTH-084-NAR-MGR",
+        "NUM-015"
       ]
     },
     {
@@ -3736,7 +3740,7 @@
         2
       ],
       "answer_status": "user_supplied_key_unverified",
-      "explanation": "제공 답안은 5병상이다. 예비병상 확보의무 및 병상 수 산정 기준을 시행규칙과 대조할 필요가 있다.",
+      "explanation": "응급의료기관은 허가병상의 1% 이상을 예비병상으로 확보한다. 병·의원은 1병상 이상이다. 500병상의 1%는 5병상이다.",
       "verification": "exam_date_and_target_law_pending",
       "source_kind": "user_supplied_transcription_and_key",
       "quiz_eligible": false,
@@ -3748,7 +3752,10 @@
       ],
       "issue": null,
       "test_type": "rule",
-      "display_order": 4
+      "display_order": 4,
+      "mini_game_ids": [
+        "NUM-001"
+      ]
     },
     {
       "id": "2026-JUL-18",

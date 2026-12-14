@@ -934,6 +934,14 @@
       "text": "담배자판기는 19세 미만 출입금지 장소, 담배 판매자 점포 내부, 미성년자 이용을 막을 수 있는 흡연실 등에 설치할 수 있습니다.",
       "source": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0015&lsiSeq=283973&urlMode=lsScJoRltInfoR",
       "status": "exam_version_pending"
+    },
+    {
+      "id": "NUM-TIP-02",
+      "law": "국민건강증진법",
+      "reference": "제23조",
+      "text": "일반 궐련 국민건강증진부담금은 20개비당 841원.",
+      "source": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033025289",
+      "status": "source_checked_target_pending"
     }
   ]
 }

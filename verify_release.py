@@ -10,14 +10,14 @@ for name in ['index.html','style.css','engine.js','app.js','audio.js','.nojekyll
     assert (root/name).is_file(), f'Missing {name}'
 page=(root/'index.html').read_text(encoding='utf-8')
 for name in ['style.css','engine.js','audio.js','app.js']:
-    assert re.search(r'''(?:src|href)=["']'''+re.escape(name)+r'''["']''',page), f'Missing reference: {name}'
+    assert re.search(r'''(?:src|href)=["']'''+re.escape(name)+r'''(?:\?[^"']*)?["']''',page), f'Missing reference: {name}'
 data={name:json.loads((root/'data'/f'{name}.json').read_text(encoding='utf-8')) for name in ('questions','unresolved','tips','institutions')}
 records=data['questions']['records']
 ids=[r['id'] for r in records]
 assert len(ids)==len(set(ids))==725, f'Unexpected question IDs: {len(ids)}'
 assert all(r.get('approval_status')=='READY' and r.get('question_ready') is True for r in records)
 assert len(data['unresolved']['records'])==29
-assert len(data['tips']['tips'])==113
+assert len(data['tips']['tips'])==114
 assert len(data['institutions']['institutions'])==50
 codes=data['questions']['answer_codes']
 assert all(codes[r['answer_code']]==r['answer'] for r in records)
@@ -28,7 +28,7 @@ if shutil.which('node'):
     for script in ['engine.js','audio.js','app.js']:
         subprocess.run(['node','--check',str(root/script)],check=True,stdout=subprocess.DEVNULL)
 missing=[f'assets/sprite/{n}' for n in ['banner.png','gameover.png',*(f'player_0{i}.png' for i in range(1,6))] if not (root/'assets'/'sprite'/n).exists()]
-print(f'OK: questions={len(records)}, unresolved=29, tips=113, institutions=50')
+print(f'OK: questions={len(records)}, unresolved=29, tips=114, institutions=50')
 print('Optional image assets not included:',', '.join(missing) if missing else '(all included)')
 
 # v0.8 data integrity
@@ -58,12 +58,12 @@ for mode in ("durations","authorities"):
             assert all(r["id"] in next(e for e in exams if e["id"]==ev["id"])[key] for ev in r[field])
     print(f"OK: {mode}={len(rs)}")
 
-mini_ids={r['id'] for m in ('infections','durations','authorities') for r in offline[m]['records']}
-assert len(mini_ids)==91+129+108 and not mini_ids.intersection(ids)
+mini_ids={r['id'] for m in ('infections','durations','authorities','infectionextra') for r in offline[m]['records']}
+assert len(mini_ids)==91+179+108+155 and not mini_ids.intersection(ids)
 for a in ann:
     assert set(a.get('mini_question_ids',[]))<=mini_ids
 facts={f['id']:a for a in ann for f in a['facts']}
-for m,n in [('durations',129),('authorities',108)]:
+for m,n in [('durations',179),('authorities',108)]:
     assert len(offline[m]['records'])==n
     for q in offline[m]['records']:
         if '-084-' in q['id']:

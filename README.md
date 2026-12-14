@@ -190,3 +190,27 @@ py rebuild_offline.py
 - 최초 의욕도 150 달성 팝업, 새 문제 시작 0.5초간 판정 입력 보호, 최근 이어하기 2개 표시.
 - 클리어 효과음 `assets/audio/clear.mp3` (교체 가능).
 - 제작자 JSON 수정 후 GitHub Pages에서는 배포 후 새로고침. 로컬에서는 `start-local.bat` 실행 후 http://localhost:8000 접속하면 JSON을 직접 읽는다. 파일 직접 열기 방식에서는 안내 페이지의 로컬 프로필 불러오기 또는 `py rebuild_offline.py` 사용.
+
+## v0.9.11 — 숫자의 법칙
+
+기존 기간 129문항에 법정 수치 50문항을 추가 (총 179문항). 기존 `durations` 모드와 ID, 저장 키를 유지한다. 기존 세션은 시작 당시의 문제 풀을 완주하고 새 세션부터 확장 문제은행을 사용한다. 새 문제는 `NUM-` ID로 관리한다. 비교 주석 20개 및 담배 부담금 TIP 1개 추가. 기출 예비병상 해설 수정. 정적 CSS/JS 버전 쿼리 추가. 법령 출처는 각 데이터에 보존했으며 2027년 시험일 시행본 전수 대조는 완료하지 않았다. 미확정 시설 세부 기준 및 110% 채혈량 TIP은 `editorial_review/numerical_pending.json`에 보류. 실제 브라우저 및 GitHub Pages 배포 검증 미실시.
+
+## v0.10.0 — 법규 비교 주석 연결
+
+- 신규 문항 없이 법규 비교 주석 26개 추가(총 71개). 기존 주석의 연결 대상도 보강.
+- 검역 최대 잠복기간, 면허 재교부 제한·자격정지, 형사·행정 제재, 신고·기록·기관 비교를 교차 연결.
+- 감염병 일반/EXTRA에서도 검역 관련 법규 비교표를 판정 후 열람 가능.
+- 첫 법규 비교표만 기본 펼침, 나머지는 접힘. 관련 근거 링크도 접힘.
+- `annotation_audit.json`: 연결 전후 범위 및 신규 연결 ID. `test_annotation_links.js`: 렌더링/참조 검사.
+- 신규 비교표는 기존 문제은행의 법령 및 제재 데이터를 재구성한 것으로, 시험일 시행본에 대한 독립적인 전수 법령 검증은 아님.
+
+## v0.10.1 — Connections refinement
+- 13 additional comparison notes; 124 newly linked sanction questions.
+- Short/narrative notes use prose. Structured license reissue values render as readable text in review and codex.
+- Selective importance adjustments; no new questions. Existing legal data reused, not independently reverified.
+
+## v0.10.2 — Connections III
+
+- Added eight focused legal comparison notes; expanded exact links to existing notes.
+- No new questions or changes to importance, game logic, or assets.
+- See editorial_review/v0102_connections.json for audit.

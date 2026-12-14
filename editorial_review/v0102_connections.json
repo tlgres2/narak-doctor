@@ -1,0 +1,218 @@
+{
+  "version": "0.10.2",
+  "before": 380,
+  "after": 440,
+  "newly_linked": [
+    "BLD-031",
+    "BLD-041",
+    "EMR-021",
+    "EMR-030",
+    "EMR-039",
+    "EMR-040",
+    "EMR-041",
+    "EMR-046",
+    "EMR-049",
+    "EMR-050",
+    "EMR-068",
+    "EMR-069",
+    "EMR-070",
+    "EMR-071",
+    "EOL-007",
+    "EOL-008",
+    "EOL-031",
+    "EOL-032",
+    "HIV-001",
+    "HIV-002",
+    "HIV-004",
+    "HIV-005",
+    "HIV-006",
+    "HIV-007",
+    "INF-007",
+    "INF-008",
+    "INF-063",
+    "INF-064",
+    "INF-065",
+    "INF-070",
+    "INF-077",
+    "INF-078",
+    "INF-079",
+    "INF-102",
+    "MED-002",
+    "MED-011",
+    "MED-049",
+    "MED-056",
+    "MED-058",
+    "MED-062",
+    "MED-063",
+    "MED-065",
+    "MED-082",
+    "MED-091",
+    "MED-092",
+    "MED-100",
+    "NAR-018",
+    "NAR-028",
+    "NAR-053",
+    "NAR-054",
+    "NAR-071",
+    "NAR-072",
+    "NAR-073",
+    "NAR-074",
+    "NAR-110",
+    "NAR-115",
+    "NAR-122",
+    "NHI-013",
+    "QUA-010",
+    "REG-018"
+  ],
+  "annotations": 92,
+  "changes": [
+    {
+      "id": "LINK3-INSPECT",
+      "title": "공무원 검사 거부 — 조사 목적에 따른 제재",
+      "question_ids": [
+        "MED-011",
+        "MED-082",
+        "MED-062",
+        "NHI-018",
+        "NHI-039",
+        "EMR-041",
+        "INF-070",
+        "NAR-053",
+        "NAR-071",
+        "NAR-072",
+        "NAR-110",
+        "NAR-115"
+      ]
+    },
+    {
+      "id": "LINK3-STOP",
+      "title": "정지처분 중 업무 수행",
+      "question_ids": [
+        "MED-024",
+        "NHI-013",
+        "NAR-054",
+        "NAR-073",
+        "NAR-074",
+        "NAR-122",
+        "INF-102"
+      ]
+    },
+    {
+      "id": "LINK3-NAME",
+      "title": "자격·기관 명칭의 무단 사용",
+      "question_ids": [
+        "MED-091",
+        "MED-020",
+        "REG-018",
+        "BLD-041",
+        "EMR-039",
+        "EMR-040",
+        "EOL-031",
+        "EOL-032",
+        "MED-161"
+      ]
+    },
+    {
+      "id": "LINK3-VAX",
+      "title": "예방접종 — 증명서·접종·보고",
+      "question_ids": [
+        "INF-063",
+        "INF-065",
+        "INF-064",
+        "INF-077",
+        "INF-078",
+        "INF-079"
+      ]
+    },
+    {
+      "id": "LINK3-REFUSAL",
+      "title": "진료 거부·업무개시명령·응급의료",
+      "question_ids": [
+        "MED-056",
+        "MED-152",
+        "MED-063",
+        "MED-100",
+        "MED-083",
+        "EMR-008",
+        "EMR-045",
+        "EMR-046",
+        "EMR-021"
+      ]
+    },
+    {
+      "id": "LINK3-PRIVACY",
+      "title": "비밀누설과 진료정보 보호",
+      "question_ids": [
+        "MED-049",
+        "HIV-004",
+        "QUA-010",
+        "BLD-021",
+        "BLD-031",
+        "INF-007",
+        "INF-008",
+        "EOL-007",
+        "EOL-008",
+        "EMR-013",
+        "EMR-047",
+        "MED-002",
+        "MED-065"
+      ]
+    },
+    {
+      "id": "LINK3-FEES",
+      "title": "응급의료 이송처치료와 미수금 대지급",
+      "question_ids": [
+        "EMR-049",
+        "EMR-050",
+        "EMR-070",
+        "EMR-071",
+        "EMR-069",
+        "EMR-068"
+      ]
+    },
+    {
+      "id": "LINK3-HIVBLOOD",
+      "title": "HIV 검사 의무와 감염 혈액·장기 사용",
+      "question_ids": [
+        "HIV-005",
+        "HIV-006",
+        "HIV-007",
+        "HIV-001",
+        "HIV-002"
+      ]
+    },
+    {
+      "id": "N-ERDOC",
+      "added": "EMR-021"
+    },
+    {
+      "id": "LINK-SUSPEND",
+      "added": "MED-092"
+    },
+    {
+      "id": "LINK-SUSPEND",
+      "added": "MED-056"
+    },
+    {
+      "id": "LINK-SUSPEND",
+      "added": "MED-058"
+    },
+    {
+      "id": "LINK-AMB",
+      "added": "EMR-030"
+    },
+    {
+      "id": "LINK-NAR-RX",
+      "added": "NAR-018"
+    },
+    {
+      "id": "LINK-NAR-RX",
+      "added": "NAR-028"
+    },
+    {
+      "id": "LINK-NAR-RX",
+      "added": "MED-146"
+    }
+  ],
+  "verification": "Existing question bank only; no independent legal source revalidation."
+}

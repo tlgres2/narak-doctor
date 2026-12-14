@@ -5,7 +5,10 @@
       "title": "의료법상 기록 보존기간",
       "question_ids": [
         "MED-089",
-        "MED-131"
+        "MED-131",
+        "MED-088",
+        "MED-129",
+        "MED-130"
       ],
       "source": {
         "legal_reference": "의료법 시행규칙 제15조",
@@ -150,7 +153,8 @@
           "quiz_eligible": false
         }
       ],
-      "extra": "필수 진료과목마다 전속 전문의 필요. 추가 진료과목은 비전속 전문의 가능."
+      "extra": "필수 진료과목마다 전속 전문의 필요. 추가 진료과목은 비전속 전문의 가능.",
+      "display_layout": "prose"
     },
     {
       "id": "ANN-021",
@@ -211,7 +215,10 @@
           "quiz_eligible": false
         }
       ],
-      "extra": ""
+      "extra": "",
+      "mini_question_ids": [
+        "NUM-015"
+      ]
     },
     {
       "id": "ANN-022",
@@ -219,7 +226,9 @@
       "question_ids": [
         "EOL-006",
         "EOL-016",
-        "EOL-017"
+        "EOL-017",
+        "EOL-010",
+        "EOL-011"
       ],
       "exam_refs": [
         "2024-11",
@@ -1002,7 +1011,11 @@
           "quiz_eligible": false
         }
       ],
-      "extra": "전담근무 인원 기준과 감염관리실 설치 대상 및 전체 배치인력 기준은 서로 다르다."
+      "extra": "전담근무 인원 기준과 감염관리실 설치 대상 및 전체 배치인력 기준은 서로 다르다.",
+      "mini_question_ids": [
+        "NUM-002"
+      ],
+      "display_layout": "prose"
     },
     {
       "id": "EXAM-2026-06",
@@ -1165,7 +1178,13 @@
         "2026-M1-14",
         "2026-M2-16"
       ],
-      "display_extra": "의료법 적용 직종 기준. 실형 종료 후 5년과 취소 후 3년은 기산점이 다르며 모두 충족해야 한다. 면허는 자동 회복되지 않는다. 간호사는 간호법 적용."
+      "display_extra": "의료법 적용 직종 기준. 실형 종료 후 5년과 취소 후 3년은 기산점이 다르며 모두 충족해야 한다. 면허는 자동 회복되지 않는다. 간호사는 간호법 적용.",
+      "mini_question_ids": [
+        "TIME-ANN-057-F01",
+        "TIME-ANN-057-F02",
+        "TIME-ANN-057-F05",
+        "TIME-ANN-057-F06"
+      ]
     },
     {
       "id": "ANN-058",
@@ -1266,14 +1285,16 @@
       "extra": "단순 환자 유인과 특정 약국 담합의 근거 조문을 구별한다. 법정 상한과 실제 개별 처분기준은 동일하지 않다.",
       "exam_refs": [
         "2026-M1-15"
-      ]
+      ],
+      "display_layout": "prose"
     },
     {
       "id": "ANN-060",
       "title": "기관 외 건강검진 신고",
       "question_ids": [
         "REG-015",
-        "REG-016"
+        "REG-016",
+        "REG-017"
       ],
       "source": {
         "legal_reference": "지역보건법 제23조·시행규칙 제9조",
@@ -1326,7 +1347,12 @@
         "2026-M2-06",
         "2026-JUL-02"
       ],
-      "display_extra": "지자체장의 요청에 따른 기관 외 진료도 주민 다수 대상 건강검진 신고 의무를 면제하지 않는다."
+      "display_extra": "지자체장의 요청에 따른 기관 외 진료도 주민 다수 대상 건강검진 신고 의무를 면제하지 않는다.",
+      "mini_question_ids": [
+        "TIME-ANN-060-F02",
+        "TIME-ANN-060-F03",
+        "AUTH-ANN-060-F01"
+      ]
     },
     {
       "id": "ANN-084-PLANS",
@@ -2966,6 +2992,6085 @@
       ],
       "exam_refs": [],
       "extra": "위원회 안에 분야별 전문위원회를 두며, 각 전문위원회는 위원장 포함 25명 이내로 구성한다. 위원장 임명·위원 위촉 주체 및 심의 결과의 보고 대상을 구별한다."
+    },
+    {
+      "id": "N-ER",
+      "title": "응급환자 예비병상·체류",
+      "question_ids": [
+        "EMR-022",
+        "EMR-023"
+      ],
+      "mini_question_ids": [
+        "NUM-001",
+        "NUM-002"
+      ],
+      "source": {
+        "legal_reference": "응급의료법 시행규칙 제20조·제20조의2",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=007858"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "예비병상": "허가병상 1% 이상 (병·의원 1병상 이상)",
+        "사용 예외": "오후 10시 이후 입원 필요성이 높은 응급환자 우선 가능",
+        "24시간 초과 체류 비율": "권역·지역응급의료센터 연 5% 이하"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-ER-F1",
+          "subject": "예비병상",
+          "predicate": "기준",
+          "object": "허가병상 1% 이상 (병·의원 1병상 이상)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ER-F2",
+          "subject": "사용 예외",
+          "predicate": "기준",
+          "object": "오후 10시 이후 입원 필요성이 높은 응급환자 우선 가능",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ER-F3",
+          "subject": "24시간 초과 체류 비율",
+          "predicate": "기준",
+          "object": "권역·지역응급의료센터 연 5% 이하",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-DUTY",
+      "title": "당직의료인",
+      "question_ids": [
+        "MED-160",
+        "MED-181",
+        "MED-070",
+        "MED-094"
+      ],
+      "mini_question_ids": [
+        "NUM-003",
+        "NUM-004",
+        "NUM-005"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 제39조의18",
+        "url": "https://www.law.go.kr/LSW/lumLsLinkPop.do?chrClsCd=010202&lspttninfSeq=141666"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "일반 병원 입원환자 200명당": "의사·치과의사·한의사 1명, 간호사 2명",
+        "요양병원": "의사·치과의사·한의사 300명당 1명, 간호사 80명당 1명"
+      },
+      "extra": "정신병원, 일부 의료재활시설 및 국립 특수병원 등은 자체 기준 적용 가능.",
+      "facts": [
+        {
+          "id": "N-DUTY-F1",
+          "subject": "일반 병원 입원환자 200명당",
+          "predicate": "기준",
+          "object": "의사·치과의사·한의사 1명, 간호사 2명",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DUTY-F2",
+          "subject": "요양병원",
+          "predicate": "기준",
+          "object": "의사·치과의사·한의사 300명당 1명, 간호사 80명당 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-IC",
+      "title": "감염관리실 전담인력",
+      "question_ids": [
+        "MED-072"
+      ],
+      "mini_question_ids": [
+        "NUM-006",
+        "NUM-007",
+        "AUTH-ORG-029",
+        "AUTH-ORG-030"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 제46조",
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=61723"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "종합병원": "전담인력 1명 이상",
+        "병원·치과병원·한방병원": "150병상 이상이면 전담인력 1명 이상"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-IC-F1",
+          "subject": "종합병원",
+          "predicate": "기준",
+          "object": "전담인력 1명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-IC-F2",
+          "subject": "병원·치과병원·한방병원",
+          "predicate": "기준",
+          "object": "150병상 이상이면 전담인력 1명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-TRANS",
+      "title": "수혈관리위원회·수혈관리실",
+      "question_ids": [
+        "BLD-060",
+        "BLD-061"
+      ],
+      "mini_question_ids": [
+        "NUM-008",
+        "NUM-009",
+        "TIME-T018"
+      ],
+      "source": {
+        "legal_reference": "혈액관리법 시행규칙 제12조의3·제12조의4",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=287857"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "공통 병상 조건": "100병상 이상",
+        "위원회": "전년도 혈액제제 1,000단위 이상 사용",
+        "관리실": "전년도 혈액제제 5,000단위 이상 사용",
+        "위원회 구성": "7~15명"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-TRANS-F1",
+          "subject": "공통 병상 조건",
+          "predicate": "기준",
+          "object": "100병상 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-TRANS-F2",
+          "subject": "위원회",
+          "predicate": "기준",
+          "object": "전년도 혈액제제 1,000단위 이상 사용",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-TRANS-F3",
+          "subject": "관리실",
+          "predicate": "기준",
+          "object": "전년도 혈액제제 5,000단위 이상 사용",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-TRANS-F4",
+          "subject": "위원회 구성",
+          "predicate": "기준",
+          "object": "7~15명",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-EPI",
+      "title": "역학조사관 배치",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-010",
+        "NUM-011",
+        "NUM-012"
+      ],
+      "source": {
+        "legal_reference": "감염병예방법 제60조의2·시행규칙 제42조의2",
+        "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033655273"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "질병관리청": "100명 이상",
+        "시·도": "2명 이상 (의사 1명 이상)",
+        "인구 10만 명 이상 시·군·구": "1명 이상"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-EPI-F1",
+          "subject": "질병관리청",
+          "predicate": "기준",
+          "object": "100명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-EPI-F2",
+          "subject": "시·도",
+          "predicate": "기준",
+          "object": "2명 이상 (의사 1명 이상)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-EPI-F3",
+          "subject": "인구 10만 명 이상 시·군·구",
+          "predicate": "기준",
+          "object": "1명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-SMOKE",
+      "title": "금연구역",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-013"
+      ],
+      "source": {
+        "legal_reference": "국민건강증진법 제9조·시행규칙 제6조",
+        "url": "https://law.go.kr/lsInfoP.do?ancYnChk=0&efYd=20240817&lsiSeq=254053&urlMode=lsEfInfoR&viewCls=lsRvsDocInfoR"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "어린이집·유치원·초중등학교": "경계선 30m 이내 공중 통행·이용 구역",
+        "일반음식점·휴게음식점·제과점": "면적과 무관하게 전체"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-SMOKE-F1",
+          "subject": "어린이집·유치원·초중등학교",
+          "predicate": "기준",
+          "object": "경계선 30m 이내 공중 통행·이용 구역",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-SMOKE-F2",
+          "subject": "일반음식점·휴게음식점·제과점",
+          "predicate": "기준",
+          "object": "면적과 무관하게 전체",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-AED",
+      "title": "공동주택 AED",
+      "question_ids": [
+        "EMR-024",
+        "EMR-067"
+      ],
+      "mini_question_ids": [
+        "NUM-014",
+        "AUTH-T049",
+        "TIME-T050",
+        "TIME-T051"
+      ],
+      "source": {
+        "legal_reference": "응급의료법 시행령 제26조의7",
+        "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=07&joNo=0026&lsiSeq=282889&urlMode=lsScJoRltInfoR"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "공동주택 AED 설치": "500세대 이상"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-AED-F1",
+          "subject": "공동주택 AED 설치",
+          "predicate": "기준",
+          "object": "500세대 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-NARC",
+      "title": "마약류관리자",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-015",
+        "AUTH-084-NAR-MGR"
+      ],
+      "source": {
+        "legal_reference": "마약류관리법 제33조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031762107"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "마약류취급의료업자": "4명 이상이면 관리자 설치",
+        "향정신성의약품만 취급": "예외"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-NARC-F1",
+          "subject": "마약류취급의료업자",
+          "predicate": "기준",
+          "object": "4명 이상이면 관리자 설치",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NARC-F2",
+          "subject": "향정신성의약품만 취급",
+          "predicate": "기준",
+          "object": "예외",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-NHIS",
+      "title": "산정특례",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-016",
+        "NUM-017",
+        "NUM-018",
+        "NUM-019"
+      ],
+      "source": {
+        "legal_reference": "국민건강보험법 시행령 별표 2·본인일부부담금 산정특례 기준",
+        "url": "https://www.nhis.or.kr/renewal_popup/poster/20260608_poster_longdesc_1.html"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "암": "5% · 5년",
+        "희귀·중증난치질환": "10% · 5년 (상세불명 희귀질환 1년)",
+        "결핵": "0% · 치료기간",
+        "잠복결핵": "0% · 1년 (6개월 연장 가능)",
+        "중증화상": "5% · 1년",
+        "뇌혈관·심장질환·중증외상": "5% · 최대 30일 (복잡선천성 심기형·심장이식 60일)",
+        "중증치매": "10% · 유형별 기간"
+      },
+      "extra": "뇌혈관·심장질환·중증외상은 별도 등록 없이 요건 충족 시 적용. 해당 질환 및 관련 합병증의 특례 대상 급여 진료에 적용.",
+      "facts": [
+        {
+          "id": "N-NHIS-F1",
+          "subject": "암",
+          "predicate": "기준",
+          "object": "5% · 5년",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F2",
+          "subject": "희귀·중증난치질환",
+          "predicate": "기준",
+          "object": "10% · 5년 (상세불명 희귀질환 1년)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F3",
+          "subject": "결핵",
+          "predicate": "기준",
+          "object": "0% · 치료기간",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F4",
+          "subject": "잠복결핵",
+          "predicate": "기준",
+          "object": "0% · 1년 (6개월 연장 가능)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F5",
+          "subject": "중증화상",
+          "predicate": "기준",
+          "object": "5% · 1년",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F6",
+          "subject": "뇌혈관·심장질환·중증외상",
+          "predicate": "기준",
+          "object": "5% · 최대 30일 (복잡선천성 심기형·심장이식 60일)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-NHIS-F7",
+          "subject": "중증치매",
+          "predicate": "기준",
+          "object": "10% · 유형별 기간",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-FAC",
+      "title": "병상·시설",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-020",
+        "NUM-037"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 별표 4",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=149741599"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "300병상 이상 종합병원 중환자실": "입원실 병상 5% 이상",
+        "300병상 이상 종합병원": "음압격리병실 1개 이상, 300병상 기준 100병상 초과마다 추가 1개",
+        "300병상 이상 요양병원": "격리병실 1개 이상"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-FAC-F1",
+          "subject": "300병상 이상 종합병원 중환자실",
+          "predicate": "기준",
+          "object": "입원실 병상 5% 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-FAC-F2",
+          "subject": "300병상 이상 종합병원",
+          "predicate": "기준",
+          "object": "음압격리병실 1개 이상, 300병상 기준 100병상 초과마다 추가 1개",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-FAC-F3",
+          "subject": "300병상 이상 요양병원",
+          "predicate": "기준",
+          "object": "격리병실 1개 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-DON",
+      "title": "헌혈 적격",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-021",
+        "NUM-022",
+        "NUM-027",
+        "NUM-028",
+        "NUM-029",
+        "NUM-030",
+        "NUM-031"
+      ],
+      "source": {
+        "legal_reference": "대한적십자사 헌혈과정",
+        "url": "https://www.bloodinfo.net/knrcbs/cm/cntnts/cntntsView.do?cntntsId=1124&mi=1048"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "전혈 320mL": "16~69세, Hb 12.5 g/dL, 남 50kg·여 45kg 이상",
+        "전혈 400mL": "17~69세, 50kg 이상",
+        "성분헌혈": "Hb 12.0 g/dL",
+        "혈소판성분헌혈": "혈소판 15만/μL 이상",
+        "65세 이상": "60~64세 헌혈 경험",
+        "전혈 횟수": "최근 1년 5회",
+        "혈소판 관련 성분헌혈": "최근 1년 24회",
+        "일반 혈장·혈소판 헌혈": "혈장 17~69세, 혈소판 17~59세",
+        "일반 헌혈 간격": "전혈 8주, 성분 2주"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-DON-F1",
+          "subject": "전혈 320mL",
+          "predicate": "기준",
+          "object": "16~69세, Hb 12.5 g/dL, 남 50kg·여 45kg 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F2",
+          "subject": "전혈 400mL",
+          "predicate": "기준",
+          "object": "17~69세, 50kg 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F3",
+          "subject": "성분헌혈",
+          "predicate": "기준",
+          "object": "Hb 12.0 g/dL",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F4",
+          "subject": "혈소판성분헌혈",
+          "predicate": "기준",
+          "object": "혈소판 15만/μL 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F5",
+          "subject": "65세 이상",
+          "predicate": "기준",
+          "object": "60~64세 헌혈 경험",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F6",
+          "subject": "전혈 횟수",
+          "predicate": "기준",
+          "object": "최근 1년 5회",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F7",
+          "subject": "혈소판 관련 성분헌혈",
+          "predicate": "기준",
+          "object": "최근 1년 24회",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F8",
+          "subject": "일반 혈장·혈소판 헌혈",
+          "predicate": "기준",
+          "object": "혈장 17~69세, 혈소판 17~59세",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-DON-F9",
+          "subject": "일반 헌혈 간격",
+          "predicate": "기준",
+          "object": "전혈 8주, 성분 2주",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-BLOOD",
+      "title": "혈액제제 보존",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-023",
+        "NUM-032",
+        "NUM-033",
+        "NUM-034",
+        "NUM-035",
+        "NUM-036"
+      ],
+      "source": {
+        "legal_reference": "혈액관리법 시행규칙 별표 2의2",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=166497625"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "농축적혈구": "1~6℃",
+        "농축혈소판": "20~24℃ · 5일",
+        "신선동결혈장": "-18℃ 이하 · 1년",
+        "FFP 해동 후": "3시간 이내, 1~6℃ 보관 시 24시간",
+        "전혈·농축적혈구 보존기간": "CPD 21일, CPDA-1·ADD/M 35일",
+        "세척적혈구": "1~6℃ · 제조 후 24시간",
+        "세척혈소판": "20~24℃ · 제조 후 4시간"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-BLOOD-F1",
+          "subject": "농축적혈구",
+          "predicate": "기준",
+          "object": "1~6℃",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F2",
+          "subject": "농축혈소판",
+          "predicate": "기준",
+          "object": "20~24℃ · 5일",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F3",
+          "subject": "신선동결혈장",
+          "predicate": "기준",
+          "object": "-18℃ 이하 · 1년",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F4",
+          "subject": "FFP 해동 후",
+          "predicate": "기준",
+          "object": "3시간 이내, 1~6℃ 보관 시 24시간",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F5",
+          "subject": "전혈·농축적혈구 보존기간",
+          "predicate": "기준",
+          "object": "CPD 21일, CPDA-1·ADD/M 35일",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F6",
+          "subject": "세척적혈구",
+          "predicate": "기준",
+          "object": "1~6℃ · 제조 후 24시간",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-BLOOD-F7",
+          "subject": "세척혈소판",
+          "predicate": "기준",
+          "object": "20~24℃ · 제조 후 4시간",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-LIFE",
+      "title": "연명의료",
+      "question_ids": [
+        "EOL-016"
+      ],
+      "mini_question_ids": [
+        "NUM-024",
+        "NUM-039",
+        "NUM-040",
+        "AUTH-ORG-033",
+        "TIME-T086"
+      ],
+      "source": {
+        "legal_reference": "연명의료결정법 제17조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1023879669"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "환자가족 일치 진술": "2명 이상 (가족 1명뿐이면 1명)",
+        "의료기관윤리위원회": "5~20명, 비의료인 2명 이상",
+        "일반 의결": "재적 과반 출석·출석 과반 찬성",
+        "연명의료 관련 요청·담당의사 교체 심의": "재적위원 과반 찬성"
+      },
+      "extra": "환자가족의 진술은 환자의 의사를 확인하는 절차. 환자 의사를 알 수 없을 때 가족 전원 합의와 구별한다.",
+      "facts": [
+        {
+          "id": "N-LIFE-F1",
+          "subject": "환자가족 일치 진술",
+          "predicate": "기준",
+          "object": "2명 이상 (가족 1명뿐이면 1명)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-LIFE-F2",
+          "subject": "의료기관윤리위원회",
+          "predicate": "기준",
+          "object": "5~20명, 비의료인 2명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-LIFE-F3",
+          "subject": "일반 의결",
+          "predicate": "기준",
+          "object": "재적 과반 출석·출석 과반 찬성",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-LIFE-F4",
+          "subject": "연명의료 관련 요청·담당의사 교체 심의",
+          "predicate": "기준",
+          "object": "재적위원 과반 찬성",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-REG",
+      "title": "보건소",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-025"
+      ],
+      "source": {
+        "legal_reference": "지역보건법 제10조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031065761"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "인구 기준 추가 설치": "30만 명 초과"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-REG-F1",
+          "subject": "인구 기준 추가 설치",
+          "predicate": "기준",
+          "object": "30만 명 초과",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-COPAY",
+      "title": "일반 본인부담",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-026",
+        "NUM-041",
+        "NUM-042",
+        "NUM-043"
+      ],
+      "source": {
+        "legal_reference": "국민건강보험공단 급여비용 부담",
+        "url": "https://www.nhis.or.kr/static/html/wbma/c/wbmac0103.html"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "일반 입원": "20%",
+        "동지역 외래": "의원 30%, 병원 40%, 종합병원 50%",
+        "상급종합병원 외래": "진찰료 전액 + 나머지 급여비용 60%",
+        "약국 조제": "30% (경증질환 종합병원 처방 40%, 상급종합병원 50%)"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-COPAY-F1",
+          "subject": "일반 입원",
+          "predicate": "기준",
+          "object": "20%",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-COPAY-F2",
+          "subject": "동지역 외래",
+          "predicate": "기준",
+          "object": "의원 30%, 병원 40%, 종합병원 50%",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-COPAY-F3",
+          "subject": "상급종합병원 외래",
+          "predicate": "기준",
+          "object": "진찰료 전액 + 나머지 급여비용 60%",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-COPAY-F4",
+          "subject": "약국 조제",
+          "predicate": "기준",
+          "object": "30% (경증질환 종합병원 처방 40%, 상급종합병원 50%)",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-ENDROOM",
+      "title": "임종실 설치",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-038"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 별표 3·4",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=149763445"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "종합병원·요양병원": "300병상 이상: 임종실 1개",
+        "임종실 면적": "10㎡ 이상 (벽·기둥·화장실 제외)",
+        "수용 인원": "환자 1명"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-ENDROOM-F1",
+          "subject": "종합병원·요양병원",
+          "predicate": "기준",
+          "object": "300병상 이상: 임종실 1개",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ENDROOM-F2",
+          "subject": "임종실 면적",
+          "predicate": "기준",
+          "object": "10㎡ 이상 (벽·기둥·화장실 제외)",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ENDROOM-F3",
+          "subject": "수용 인원",
+          "predicate": "기준",
+          "object": "환자 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-HOUSE",
+      "title": "공동주택 안전·금연",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-044",
+        "NUM-014"
+      ],
+      "source": {
+        "legal_reference": "국민건강증진법 제9조",
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1024369487"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "금연구역 지정 신청": "거주 세대 1/2 이상",
+        "대상 공용공간": "복도·계단·엘리베이터·지하주차장"
+      },
+      "extra": "",
+      "facts": [
+        {
+          "id": "N-HOUSE-F1",
+          "subject": "금연구역 지정 신청",
+          "predicate": "기준",
+          "object": "거주 세대 1/2 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-HOUSE-F2",
+          "subject": "대상 공용공간",
+          "predicate": "기준",
+          "object": "복도·계단·엘리베이터·지하주차장",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "N-ERDOC",
+      "title": "응급의료기관 당직전문의",
+      "question_ids": [
+        "EMR-021"
+      ],
+      "mini_question_ids": [
+        "NUM-045",
+        "NUM-046"
+      ],
+      "source": {
+        "legal_reference": "응급의료법 시행규칙 제19조",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=007858"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "지역응급의료기관": "내과계열·외과계열 각 1명",
+        "지역응급의료센터": "내과·외과·산부인과·소아청소년과·마취통증의학과 각 1명",
+        "권역응급의료센터": "지역센터 5과목 + 정형외과·신경외과·심장혈관흉부외과·신경과·영상의학과 각 1명"
+      },
+      "extra": "권역센터 이외에는 해당 과목을 설치·운영하지 않는 경우 예외가 있다.",
+      "facts": [
+        {
+          "id": "N-ERDOC-F1",
+          "subject": "지역응급의료기관",
+          "predicate": "기준",
+          "object": "내과계열·외과계열 각 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ERDOC-F2",
+          "subject": "지역응급의료센터",
+          "predicate": "기준",
+          "object": "내과·외과·산부인과·소아청소년과·마취통증의학과 각 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-ERDOC-F3",
+          "subject": "권역응급의료센터",
+          "predicate": "기준",
+          "object": "지역센터 5과목 + 정형외과·신경외과·심장혈관흉부외과·신경과·영상의학과 각 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-STAFF",
+      "title": "상근 의료인 정원",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-047",
+        "NUM-048",
+        "NUM-049"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 별표 5",
+        "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164913793"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "병원·종합병원 의사": "연평균 1일 입원환자 20명당 1명, 소수점 올림",
+        "요양병원 의사·한의사": "80명까지 2명, 이후 40명마다 1명",
+        "의사 정원 외래환자 환산": "외래 3명 = 입원 1명"
+      },
+      "facts": [
+        {
+          "id": "N-STAFF-F1",
+          "subject": "병원·종합병원 의사",
+          "predicate": "기준",
+          "object": "연평균 1일 입원환자 20명당 1명, 소수점 올림",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-STAFF-F2",
+          "subject": "요양병원 의사·한의사",
+          "predicate": "기준",
+          "object": "80명까지 2명, 이후 40명마다 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-STAFF-F3",
+          "subject": "의사 정원 외래환자 환산",
+          "predicate": "기준",
+          "object": "외래 3명 = 입원 1명",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "N-PHARM",
+      "title": "약사·한약사 정원",
+      "question_ids": [],
+      "mini_question_ids": [
+        "NUM-050"
+      ],
+      "source": {
+        "legal_reference": "의료법 시행규칙 별표 5의2",
+        "url": "https://www.law.go.kr/법령별표서식/(의료법 시행규칙,20260612,별표5의2)"
+      },
+      "status": "source_checked_target_pending",
+      "publish": true,
+      "display_summaries": {
+        "상급종합병원": "연평균 1일 입원환자 ÷ 30 + 원내조제 처방전 ÷ 75",
+        "500병상 이상 종합병원": "입원환자 ÷ 50 + 처방전 ÷ 75",
+        "300~499병상 종합병원": "입원환자 ÷ 80 + 처방전 ÷ 75",
+        "300병상 미만 종합병원": "약사 1명 이상",
+        "시간제 허용": "병원·30병상 이상 치과병원·한방병원 100병상 이하, 요양병원 200병상 이하: 주 16시간 이상",
+        "정원 산정": "1 미만은 1명, 1 이상은 소수점 반올림"
+      },
+      "facts": [
+        {
+          "id": "N-PHARM-F1",
+          "subject": "상급종합병원",
+          "predicate": "기준",
+          "object": "연평균 1일 입원환자 ÷ 30 + 원내조제 처방전 ÷ 75",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-PHARM-F2",
+          "subject": "500병상 이상 종합병원",
+          "predicate": "기준",
+          "object": "입원환자 ÷ 50 + 처방전 ÷ 75",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-PHARM-F3",
+          "subject": "300~499병상 종합병원",
+          "predicate": "기준",
+          "object": "입원환자 ÷ 80 + 처방전 ÷ 75",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-PHARM-F4",
+          "subject": "300병상 미만 종합병원",
+          "predicate": "기준",
+          "object": "약사 1명 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-PHARM-F5",
+          "subject": "시간제 허용",
+          "predicate": "기준",
+          "object": "병원·30병상 이상 치과병원·한방병원 100병상 이하, 요양병원 200병상 이하: 주 16시간 이상",
+          "conditions": "",
+          "quiz_eligible": false
+        },
+        {
+          "id": "N-PHARM-F6",
+          "subject": "정원 산정",
+          "predicate": "기준",
+          "object": "1 미만은 1명, 1 이상은 소수점 반올림",
+          "conditions": "",
+          "quiz_eligible": false
+        }
+      ]
+    },
+    {
+      "id": "LINK-QUAR",
+      "title": "검역감염병 최대 잠복기간",
+      "question_ids": [
+        "QUA-008",
+        "QUA-009",
+        "QUA-019"
+      ],
+      "mini_question_ids": [
+        "TIME-QUA-01",
+        "TIME-QUA-03",
+        "TIME-QUA-02",
+        "TIME-QUA-04",
+        "TIME-QUA-05",
+        "TIME-QUA-06",
+        "TIME-QUA-07",
+        "CLASS-1-01",
+        "CLASS-1-08",
+        "CLASS-1-13",
+        "CLASS-1-14",
+        "CLASS-1-15",
+        "CLASS-2-04",
+        "CLASS-3-17",
+        "EXTRA-CLASS-1-01-01",
+        "EXTRA-CLASS-1-08-01",
+        "EXTRA-CLASS-1-13-01",
+        "EXTRA-CLASS-1-14-01",
+        "EXTRA-CLASS-1-15-01",
+        "EXTRA-CLASS-2-04-01",
+        "EXTRA-CLASS-3-17-01"
+      ],
+      "facts": [
+        {
+          "id": "LINK-QUAR-F01",
+          "subject": "5일",
+          "predicate": "비교",
+          "object": "콜레라",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-01"
+          ]
+        },
+        {
+          "id": "LINK-QUAR-F02",
+          "subject": "6일",
+          "predicate": "비교",
+          "object": "황열",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-03"
+          ]
+        },
+        {
+          "id": "LINK-QUAR-F03",
+          "subject": "7일",
+          "predicate": "비교",
+          "object": "페스트",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-02"
+          ]
+        },
+        {
+          "id": "LINK-QUAR-F04",
+          "subject": "10일",
+          "predicate": "비교",
+          "object": "SARS · 동물인플루엔자 인체감염증",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-04",
+            "TIME-QUA-05"
+          ]
+        },
+        {
+          "id": "LINK-QUAR-F05",
+          "subject": "14일",
+          "predicate": "비교",
+          "object": "MERS",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-06"
+          ]
+        },
+        {
+          "id": "LINK-QUAR-F06",
+          "subject": "21일",
+          "predicate": "비교",
+          "object": "에볼라바이러스병",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-QUA-07"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "5일": "콜레라",
+        "6일": "황열",
+        "7일": "페스트",
+        "10일": "SARS · 동물인플루엔자 인체감염증",
+        "14일": "MERS",
+        "21일": "에볼라바이러스병"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "검역법상 최대 잠복기간 기준. 임상 잠복기간과 구별.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0014&lsiSeq=289275&urlMode=lsScJoRltInfoR",
+        "legal_reference": "검역법 · 검역법 시행규칙 제14조의3"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-REISSUE",
+      "title": "면허취소 후 재교부 제한",
+      "question_ids": [
+        "MED-027",
+        "MED-024",
+        "MED-025",
+        "MED-026",
+        "MED-028",
+        "MED-029",
+        "MED-122",
+        "MED-125",
+        "MED-126",
+        "MED-127",
+        "MED-178",
+        "MED-179",
+        "MED-180",
+        "MED-030",
+        "MED-031",
+        "MED-124"
+      ],
+      "mini_question_ids": [
+        "TIME-T035A",
+        "TIME-T035B",
+        "TIME-T035C",
+        "TIME-T036A",
+        "TIME-T036B",
+        "TIME-T036C",
+        "TIME-ANN-057-F05",
+        "TIME-ANN-057-F06",
+        "TIME-T038"
+      ],
+      "facts": [
+        {
+          "id": "LINK-REISSUE-F01",
+          "subject": "1년",
+          "predicate": "비교",
+          "object": "조건부 면허의 조건 불이행",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-027",
+            "TIME-T035A"
+          ]
+        },
+        {
+          "id": "LINK-REISSUE-F02",
+          "subject": "2년",
+          "predicate": "비교",
+          "object": "자격정지 중 의료행위 · 자격정지 3회 이상 · 재교부 후 다시 자격정지 사유 발생",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-024",
+            "MED-025",
+            "MED-026",
+            "TIME-T035B",
+            "TIME-T035C"
+          ]
+        },
+        {
+          "id": "LINK-REISSUE-F03",
+          "subject": "3년",
+          "predicate": "비교",
+          "object": "면허 대여 · 일회용 주사 의료용품 재사용으로 중대한 위해 · 중대한 위해 우려가 있는 무면허 수술·수혈·전신마취 지시 · 금고 이상 형에 따른 결격",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-028",
+            "MED-029",
+            "MED-122",
+            "MED-125",
+            "MED-126",
+            "MED-127",
+            "MED-178",
+            "MED-179",
+            "MED-180",
+            "TIME-T036A",
+            "TIME-T036B",
+            "TIME-T036C",
+            "TIME-ANN-057-F05"
+          ]
+        },
+        {
+          "id": "LINK-REISSUE-F04",
+          "subject": "10년",
+          "predicate": "비교",
+          "object": "금고 이상 실형으로 취소된 후 같은 실형 사유로 재취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-057-F06"
+          ]
+        },
+        {
+          "id": "LINK-REISSUE-F05",
+          "subject": "재교부 불가",
+          "predicate": "비교",
+          "object": "부정한 면허 발급 요건 취득 · 부정한 국가시험 합격",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-030",
+            "MED-031",
+            "TIME-T038"
+          ]
+        },
+        {
+          "id": "LINK-REISSUE-F06",
+          "subject": "고정기간 없음",
+          "predicate": "비교",
+          "object": "마약 중독 등 해당 결격사유 해소 및 재교부 요건 충족 필요",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-124"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "1년": "조건부 면허의 조건 불이행",
+        "2년": "자격정지 중 의료행위 · 자격정지 3회 이상 · 재교부 후 다시 자격정지 사유 발생",
+        "3년": "면허 대여 · 일회용 주사 의료용품 재사용으로 중대한 위해 · 중대한 위해 우려가 있는 무면허 수술·수혈·전신마취 지시 · 금고 이상 형에 따른 결격",
+        "10년": "금고 이상 실형으로 취소된 후 같은 실형 사유로 재취소",
+        "재교부 불가": "부정한 면허 발급 요건 취득 · 부정한 국가시험 합격",
+        "고정기간 없음": "마약 중독 등 해당 결격사유 해소 및 재교부 요건 충족 필요"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "취소일부터 계산. 실형 종료 후 5년·집행유예 종료 후 2년의 결격기간은 별도 충족해야 한다. 자동 회복되지 않는다.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+        "legal_reference": "의료법 · 제65조 제1항 제3호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1028287313",
+          "legal_reference": "의료법 · 제65조 제2항"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "legal_reference": "의료법 · 제65조 제1항 제6호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032850557",
+          "legal_reference": "의료법 · 제65조 제1항 제1호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-SUSPEND",
+      "title": "면허자격정지 기간 — 개별 처분기준",
+      "question_ids": [
+        "MED-140",
+        "MED-129",
+        "MED-154",
+        "MED-131",
+        "MED-145",
+        "MED-150",
+        "MED-152",
+        "MED-153",
+        "MED-136",
+        "MED-151",
+        "MED-135",
+        "MED-138",
+        "MED-141",
+        "MED-142",
+        "MED-146",
+        "MED-147",
+        "MED-148",
+        "MED-137",
+        "MED-132",
+        "MED-133",
+        "MED-032",
+        "MED-033",
+        "MED-034",
+        "MED-035",
+        "MED-036",
+        "MED-037",
+        "MED-038",
+        "MED-039",
+        "MED-121",
+        "MED-182",
+        "MED-092",
+        "MED-056",
+        "MED-058"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-SUSPEND-F01",
+          "subject": "7일",
+          "predicate": "비교",
+          "object": "보수교육 경고 후 2년 이내 재위반",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-140"
+          ]
+        },
+        {
+          "id": "LINK-SUSPEND-F02",
+          "subject": "15일",
+          "predicate": "비교",
+          "object": "진료기록 미작성 · 처방전 미발급(1차)",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-129",
+            "MED-154"
+          ]
+        },
+        {
+          "id": "LINK-SUSPEND-F03",
+          "subject": "1개월",
+          "predicate": "비교",
+          "object": "진료기록 미보존 · 진료 거부 · 진단서 발급 거부 · 학문적으로 인정되지 않는 진료 · 부당한 진료비 요구(1차)",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-131",
+            "MED-145",
+            "MED-150",
+            "MED-152",
+            "MED-153"
+          ]
+        },
+        {
+          "id": "LINK-SUSPEND-F04",
+          "subject": "2개월",
+          "predicate": "비교",
+          "object": "영리 목적 환자 유인 · 전공의 선발 관련 부당 금품",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-136",
+            "MED-151"
+          ]
+        },
+        {
+          "id": "LINK-SUSPEND-F05",
+          "subject": "3개월",
+          "predicate": "비교",
+          "object": "면허 범위 밖 의료행위 및 지시 · 복수 의료기관 개설 · 의료기관 외 의료업 · 마약류 처방전과 다른 투약 · 사용기한 경과 또는 무허가 의약품 사용",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-135",
+            "MED-138",
+            "MED-141",
+            "MED-142",
+            "MED-146",
+            "MED-147",
+            "MED-148"
+          ]
+        },
+        {
+          "id": "LINK-SUSPEND-F06",
+          "subject": "6개월",
+          "predicate": "비교",
+          "object": "비의료인에게 의료행위 지시(취소 사유 제외) · 주된 집도의 변경 서면통지 위반",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-137",
+            "MED-132"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "7일": "보수교육 경고 후 2년 이내 재위반",
+        "15일": "진료기록 미작성 · 처방전 미발급(1차)",
+        "1개월": "진료기록 미보존 · 진료 거부 · 진단서 발급 거부 · 학문적으로 인정되지 않는 진료 · 부당한 진료비 요구(1차)",
+        "2개월": "영리 목적 환자 유인 · 전공의 선발 관련 부당 금품",
+        "3개월": "면허 범위 밖 의료행위 및 지시 · 복수 의료기관 개설 · 의료기관 외 의료업 · 마약류 처방전과 다른 투약 · 사용기한 경과 또는 무허가 의약품 사용",
+        "6개월": "비의료인에게 의료행위 지시(취소 사유 제외) · 주된 집도의 변경 서면통지 위반"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "일반 자격정지 법정 상한은 1년. 면허신고 미이행에 따른 효력정지는 신고할 때까지. 반복 위반은 별도 기준 적용.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+        "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 23)"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-BOUNDARY",
+      "title": "면허취소와 자격정지의 경계",
+      "question_ids": [
+        "MED-121",
+        "MED-122",
+        "MED-137",
+        "MED-138",
+        "MED-029",
+        "MED-125",
+        "MED-126",
+        "MED-127",
+        "MED-035",
+        "MED-026",
+        "MED-124",
+        "MED-030",
+        "MED-031",
+        "MED-040",
+        "MED-043",
+        "MED-045",
+        "MED-080",
+        "MED-081",
+        "MED-114",
+        "MED-115",
+        "MED-135"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-BOUNDARY-F01",
+          "subject": "일회용 주사 의료용품",
+          "predicate": "비교",
+          "object": "재사용: 자격정지 / 중대한 위해 발생: 면허취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-121",
+            "MED-122"
+          ]
+        },
+        {
+          "id": "LINK-BOUNDARY-F02",
+          "subject": "무면허 의료행위 지시",
+          "predicate": "비교",
+          "object": "일반: 자격정지 / 중대한 위해 우려가 있는 수술·수혈·전신마취: 면허취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-137",
+            "MED-138",
+            "MED-029",
+            "MED-125",
+            "MED-126",
+            "MED-127"
+          ]
+        },
+        {
+          "id": "LINK-BOUNDARY-F03",
+          "subject": "허위 기록",
+          "predicate": "비교",
+          "object": "고의적 허위 기록: 자격정지 / 면허 재교부 후 다시 자격정지 사유 발생: 면허취소 가능",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-035",
+            "MED-026"
+          ]
+        },
+        {
+          "id": "LINK-BOUNDARY-F04",
+          "subject": "마약 중독",
+          "predicate": "비교",
+          "object": "결격사유에 따른 필요적 면허취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-124"
+          ]
+        },
+        {
+          "id": "LINK-BOUNDARY-F05",
+          "subject": "부정 면허 취득",
+          "predicate": "비교",
+          "object": "필요적 면허취소, 재교부 불가",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-030",
+            "MED-031"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "일회용 주사 의료용품": "재사용: 자격정지 / 중대한 위해 발생: 면허취소",
+        "무면허 의료행위 지시": "일반: 자격정지 / 중대한 위해 우려가 있는 수술·수혈·전신마취: 면허취소",
+        "허위 기록": "고의적 허위 기록: 자격정지 / 면허 재교부 후 다시 자격정지 사유 발생: 면허취소 가능",
+        "마약 중독": "결격사유에 따른 필요적 면허취소",
+        "부정 면허 취득": "필요적 면허취소, 재교부 불가"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "결격사유 발생과 부정 면허 취득은 필요적 취소. 위 표의 나머지 취소 사유는 재량적 취소.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031170885",
+        "legal_reference": "의료법 · 제66조 제1항 제2호의2"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "legal_reference": "의료법 · 제65조 제1항 제6호"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 21)"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+          "legal_reference": "의료법 · 제65조 제1항 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035278697",
+          "legal_reference": "의료법 · 제66조 제1항 제3호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-RECORD",
+      "title": "진료기록 위반 — 형사·행정 제재",
+      "question_ids": [
+        "MED-088",
+        "MED-129",
+        "MED-089",
+        "MED-131",
+        "MED-035",
+        "MED-051",
+        "MED-130",
+        "MED-064",
+        "MED-087",
+        "MED-016",
+        "MED-159"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-RECORD-F01",
+          "subject": "미작성",
+          "predicate": "비교",
+          "object": "벌금 / 자격정지 15일",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-088",
+            "MED-129"
+          ]
+        },
+        {
+          "id": "LINK-RECORD-F02",
+          "subject": "미보존",
+          "predicate": "비교",
+          "object": "벌금 / 자격정지 1개월",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-089",
+            "MED-131"
+          ]
+        },
+        {
+          "id": "LINK-RECORD-F03",
+          "subject": "고의적 허위 수정",
+          "predicate": "비교",
+          "object": "벌금 또는 징역 / 자격정지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-035",
+            "MED-051"
+          ]
+        },
+        {
+          "id": "LINK-RECORD-F04",
+          "subject": "서명 누락",
+          "predicate": "비교",
+          "object": "경고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-130"
+          ]
+        },
+        {
+          "id": "LINK-RECORD-F05",
+          "subject": "본인 열람 요구 거부",
+          "predicate": "비교",
+          "object": "벌금 / 시정명령 등",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-064",
+            "MED-087"
+          ]
+        },
+        {
+          "id": "LINK-RECORD-F06",
+          "subject": "폐업 시 기록 미인계",
+          "predicate": "비교",
+          "object": "과태료 / 경고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-016",
+            "MED-159"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "미작성": "벌금 / 자격정지 15일",
+        "미보존": "벌금 / 자격정지 1개월",
+        "고의적 허위 수정": "벌금 또는 징역 / 자격정지",
+        "서명 누락": "경고",
+        "본인 열람 요구 거부": "벌금 / 시정명령 등",
+        "폐업 시 기록 미인계": "과태료 / 경고"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+        "legal_reference": "의료법 · 제90조"
+      },
+      "sources": [
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 13)"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1035278697",
+          "legal_reference": "의료법 · 제66조 제1항 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "legal_reference": "의료법 · 제88조 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "legal_reference": "의료법 · 제63조 제1항"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제3항 제3호의2"
+        }
+      ]
+    },
+    {
+      "id": "LINK-CLOSE",
+      "title": "의료기관 개설·휴업·폐업",
+      "question_ids": [
+        "MED-093",
+        "MED-099",
+        "MED-013",
+        "MED-015",
+        "MED-157",
+        "MED-158",
+        "MED-016",
+        "MED-159",
+        "MED-060",
+        "MED-017",
+        "MED-018",
+        "MED-019",
+        "MED-174",
+        "MED-078",
+        "MED-079",
+        "MED-083",
+        "MED-084",
+        "MED-085",
+        "MED-086",
+        "MED-101",
+        "MED-102",
+        "MED-103"
+      ],
+      "mini_question_ids": [
+        "AUTH-E-2024-19",
+        "AUTH-E-2026-M2-10",
+        "AUTH-T041",
+        "TIME-T041",
+        "AUTH-E-2026-M1-08"
+      ],
+      "facts": [
+        {
+          "id": "LINK-CLOSE-F01",
+          "subject": "개설",
+          "predicate": "비교",
+          "object": "의원 신고 · 병원 허가 없이 개설: 벌금",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-093",
+            "MED-099"
+          ]
+        },
+        {
+          "id": "LINK-CLOSE-F02",
+          "subject": "변경",
+          "predicate": "비교",
+          "object": "의원 변경신고: 시장·군수·구청장 / 병원급 허가사항 변경 사전심의 신청: 시·도지사",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-013",
+            "AUTH-E-2024-19",
+            "AUTH-E-2026-M2-10"
+          ]
+        },
+        {
+          "id": "LINK-CLOSE-F03",
+          "subject": "휴업·폐업",
+          "predicate": "비교",
+          "object": "시장·군수·구청장에게 신고. 입원환자가 없는 경우 1개월 이상 휴업 시 신고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T041",
+            "TIME-T041"
+          ]
+        },
+        {
+          "id": "LINK-CLOSE-F04",
+          "subject": "신고 누락",
+          "predicate": "비교",
+          "object": "휴업 최초 위반: 경고 / 폐업: 과태료 및 허가취소 또는 폐쇄",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-015",
+            "MED-157",
+            "MED-158"
+          ]
+        },
+        {
+          "id": "LINK-CLOSE-F05",
+          "subject": "기록 인계",
+          "predicate": "비교",
+          "object": "보건소장에게 인계. 직접 보관은 보건소장 허가",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-016",
+            "MED-159",
+            "AUTH-E-2026-M1-08"
+          ]
+        },
+        {
+          "id": "LINK-CLOSE-F06",
+          "subject": "환자 보호",
+          "predicate": "비교",
+          "object": "폐업 시 입원환자 권익보호 조치 위반: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-060"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "개설": "의원 신고 · 병원 허가 없이 개설: 벌금",
+        "변경": "의원 변경신고: 시장·군수·구청장 / 병원급 허가사항 변경 사전심의 신청: 시·도지사",
+        "휴업·폐업": "시장·군수·구청장에게 신고. 입원환자가 없는 경우 1개월 이상 휴업 시 신고",
+        "신고 누락": "휴업 최초 위반: 경고 / 폐업: 과태료 및 허가취소 또는 폐쇄",
+        "기록 인계": "보건소장에게 인계. 직접 보관은 보건소장 허가",
+        "환자 보호": "폐업 시 입원환자 권익보호 조치 위반: 벌금 또는 징역"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+        "legal_reference": "의료법 · 제90조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "legal_reference": "의료법 · 제90조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제33조 제5항 및 제92조 제3항 제2호, 시행규칙 제26조"
+        },
+        {
+          "url": "https://www.law.go.kr/법령/의료법",
+          "legal_reference": "의료법 · 의료법 제33조"
+        },
+        {
+          "url": "https://www.law.go.kr/법령/의료법시행규칙",
+          "legal_reference": "의료법 · 의료법 시행규칙 제28조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제40조"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료법 제40조 제1항 및 의료관계 행정처분 규칙 별표 제2호 의료기관 개별기준 10)"
+        },
+        {
+          "url": "https://www.law.go.kr/법령/의료법/제40조",
+          "legal_reference": "의료법 · 의료법 제40조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+          "legal_reference": "의료법 · 제89조 제2호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-XRAY",
+      "title": "진단용 방사선 발생장치 신고·관리",
+      "question_ids": [
+        "MED-005",
+        "MED-067",
+        "MED-006",
+        "MED-068",
+        "MED-014",
+        "MED-007",
+        "MED-008"
+      ],
+      "mini_question_ids": [
+        "TIME-T042",
+        "AUTH-T042",
+        "TIME-T043A",
+        "TIME-T043B",
+        "TIME-T044"
+      ],
+      "facts": [
+        {
+          "id": "LINK-XRAY-F01",
+          "subject": "설치",
+          "predicate": "비교",
+          "object": "사용 3일 전까지 시장·군수·구청장 신고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T042",
+            "AUTH-T042",
+            "MED-005",
+            "MED-067"
+          ]
+        },
+        {
+          "id": "LINK-XRAY-F02",
+          "subject": "사용 중지",
+          "predicate": "비교",
+          "object": "중지일부터 3일 이내 신고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T043A"
+          ]
+        },
+        {
+          "id": "LINK-XRAY-F03",
+          "subject": "양도·폐기·관할 밖 이전",
+          "predicate": "비교",
+          "object": "사유 발생일부터 45일 이내 신고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T043B"
+          ]
+        },
+        {
+          "id": "LINK-XRAY-F04",
+          "subject": "안전관리책임자",
+          "predicate": "비교",
+          "object": "선임 의무 · 선임 후 1년 이내 최초 교육",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-006",
+            "MED-068",
+            "MED-014",
+            "TIME-T044"
+          ]
+        },
+        {
+          "id": "LINK-XRAY-F05",
+          "subject": "검사·피폭관리",
+          "predicate": "비교",
+          "object": "정기검사·측정 및 종사자 피폭관리 위반: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-007",
+            "MED-008"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "설치": "사용 3일 전까지 시장·군수·구청장 신고",
+        "사용 중지": "중지일부터 3일 이내 신고",
+        "양도·폐기·관할 밖 이전": "사유 발생일부터 45일 이내 신고",
+        "안전관리책임자": "선임 의무 · 선임 후 1년 이내 최초 교육",
+        "검사·피폭관리": "정기검사·측정 및 종사자 피폭관리 위반: 과태료"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025770155",
+        "legal_reference": "의료법 · 진단용 방사선 발생장치의 안전관리에 관한 규칙 제3조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제1항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "legal_reference": "의료법 · 제63조 제1항"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034062547",
+          "legal_reference": "의료법 · 제37조 제3항"
+        }
+      ]
+    },
+    {
+      "id": "LINK-RETENTION",
+      "title": "법률별 기록 보존기간",
+      "question_ids": [
+        "MED-089",
+        "MED-131",
+        "NAR-088",
+        "NAR-108",
+        "NHI-034",
+        "NHI-051",
+        "EOL-012",
+        "EOL-013",
+        "EOL-014",
+        "EOL-015",
+        "EMR-066",
+        "NHI-050",
+        "NHI-052",
+        "NHI-053",
+        "NHI-054",
+        "NAR-089"
+      ],
+      "mini_question_ids": [
+        "TIME-ANN-002-F01",
+        "TIME-T029A",
+        "TIME-T029B",
+        "TIME-ANN-002-F02",
+        "TIME-INF-01",
+        "TIME-T095",
+        "TIME-T092",
+        "TIME-T061B",
+        "TIME-ANN-002-F03",
+        "TIME-ANN-002-F04",
+        "TIME-ANN-002-F05",
+        "TIME-ANN-002-F06",
+        "TIME-ANN-002-F07",
+        "TIME-T061A",
+        "TIME-ANN-002-F08",
+        "TIME-ANN-002-F09",
+        "TIME-T065",
+        "TIME-INF-02",
+        "TIME-T021"
+      ],
+      "facts": [
+        {
+          "id": "LINK-RETENTION-F01",
+          "subject": "2년",
+          "predicate": "비교",
+          "object": "처방전 · 마약류 처방전 및 직접 투약 관련 기록(마약류관리법상)",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-002-F01",
+            "TIME-T029A",
+            "TIME-T029B"
+          ]
+        },
+        {
+          "id": "LINK-RETENTION-F02",
+          "subject": "3년",
+          "predicate": "비교",
+          "object": "진단서 등 부본 · 감염병환자 명부 · 구급차 출동·처치 기록 · 수술영상 관련 대장 · 약국 급여청구 처방전",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-002-F02",
+            "TIME-INF-01",
+            "TIME-T095",
+            "TIME-T092",
+            "TIME-T061B"
+          ]
+        },
+        {
+          "id": "LINK-RETENTION-F03",
+          "subject": "5년",
+          "predicate": "비교",
+          "object": "환자명부 · 검사기록 · 방사선 영상 · 간호·조산기록 · 요양급여비용 청구 서류",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-002-F03",
+            "TIME-ANN-002-F04",
+            "TIME-ANN-002-F05",
+            "TIME-ANN-002-F06",
+            "TIME-ANN-002-F07",
+            "TIME-T061A"
+          ]
+        },
+        {
+          "id": "LINK-RETENTION-F04",
+          "subject": "10년",
+          "predicate": "비교",
+          "object": "진료기록부 · 수술기록 · 혈액관리업무 기록 · 예방접종 후 이상반응자 명부 · 연명의료결정 및 이행 기록",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-002-F08",
+            "TIME-ANN-002-F09",
+            "TIME-T065",
+            "TIME-INF-02",
+            "TIME-T021"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "2년": "처방전 · 마약류 처방전 및 직접 투약 관련 기록(마약류관리법상)",
+        "3년": "진단서 등 부본 · 감염병환자 명부 · 구급차 출동·처치 기록 · 수술영상 관련 대장 · 약국 급여청구 처방전",
+        "5년": "환자명부 · 검사기록 · 방사선 영상 · 간호·조산기록 · 요양급여비용 청구 서류",
+        "10년": "진료기록부 · 수술기록 · 혈액관리업무 기록 · 예방접종 후 이상반응자 명부 · 연명의료결정 및 이행 기록"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "수술영상 관련 대장과 영상 자체는 구별. 마약류 기록의 2년 기준은 의료법상 진료기록부 보존의무를 대체하지 않는다.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030743783",
+        "legal_reference": "의료법 · 의료법 시행규칙 제15조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031762209",
+          "legal_reference": "마약류관리법 · 제32조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0012&lsiSeq=282387&urlMode=lsScJoRltInfoR",
+          "legal_reference": "감염병예방법 · 감염병예방법 시행규칙 제12조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292067",
+          "legal_reference": "응급의료법 시행규칙 · 제40조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=182419",
+          "legal_reference": "의료법 시행규칙 · 제39조의11·16"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285273",
+          "legal_reference": "국민건강보험법 · 제96조의4"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287857",
+          "legal_reference": "혈액관리법 · 시행규칙 제14조"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "legal_reference": "연명의료결정법 · 제20조"
+        }
+      ]
+    },
+    {
+      "id": "LINK-ERORG",
+      "title": "응급의료기관 지정·설치 주체",
+      "question_ids": [],
+      "mini_question_ids": [
+        "AUTH-ORG-022",
+        "AUTH-ORG-023",
+        "AUTH-T081A",
+        "AUTH-ORG-024",
+        "AUTH-T081B",
+        "AUTH-ORG-025",
+        "AUTH-ORG-020",
+        "AUTH-ORG-021"
+      ],
+      "facts": [
+        {
+          "id": "LINK-ERORG-F01",
+          "subject": "보건복지부장관",
+          "predicate": "비교",
+          "object": "권역응급의료센터 · 전문응급의료센터 · 권역외상센터 지정",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-022",
+            "AUTH-ORG-023",
+            "AUTH-T081A"
+          ]
+        },
+        {
+          "id": "LINK-ERORG-F02",
+          "subject": "시·도지사",
+          "predicate": "비교",
+          "object": "지역응급의료센터 · 지역외상센터 지정",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-024",
+            "AUTH-T081B"
+          ]
+        },
+        {
+          "id": "LINK-ERORG-F03",
+          "subject": "시장·군수·구청장",
+          "predicate": "비교",
+          "object": "지역응급의료기관 지정",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-025"
+          ]
+        },
+        {
+          "id": "LINK-ERORG-F04",
+          "subject": "보건복지부장관(설치·운영)",
+          "predicate": "비교",
+          "object": "중앙응급의료센터 · 응급의료지원센터",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-020",
+            "AUTH-ORG-021"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "보건복지부장관": "권역응급의료센터 · 전문응급의료센터 · 권역외상센터 지정",
+        "시·도지사": "지역응급의료센터 · 지역외상센터 지정",
+        "시장·군수·구청장": "지역응급의료기관 지정",
+        "보건복지부장관(설치·운영)": "중앙응급의료센터 · 응급의료지원센터"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?efYd=20261210&lsiSeq=286763",
+        "legal_reference": "응급의료법 · 제26조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=259517",
+          "legal_reference": "응급의료법 · 제30조의2·제30조의3"
+        }
+      ]
+    },
+    {
+      "id": "LINK-REPORT",
+      "title": "감염병·특정수혈부작용 신고",
+      "question_ids": [
+        "INF-103",
+        "INF-105",
+        "INF-107",
+        "INF-109",
+        "INF-111",
+        "INF-113",
+        "BLD-062",
+        "BLD-042"
+      ],
+      "mini_question_ids": [
+        "TIME-T047A",
+        "TIME-T047B",
+        "TIME-T047C",
+        "TIME-ANN-012-F01",
+        "TIME-T058",
+        "AUTH-ANN-012-F01",
+        "AUTH-ANN-012-F02",
+        "TIME-T014B",
+        "TIME-T014A",
+        "AUTH-T014A",
+        "AUTH-T014B",
+        "AUTH-T015",
+        "TIME-T015"
+      ],
+      "facts": [
+        {
+          "id": "LINK-REPORT-F01",
+          "subject": "즉시",
+          "predicate": "비교",
+          "object": "1급감염병: 질병관리청장 또는 관할 보건소장",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T047A",
+            "INF-103",
+            "INF-105"
+          ]
+        },
+        {
+          "id": "LINK-REPORT-F02",
+          "subject": "24시간",
+          "predicate": "비교",
+          "object": "2·3급감염병: 질병관리청장 또는 관할 보건소장",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T047B",
+            "TIME-T047C",
+            "INF-107",
+            "INF-109",
+            "INF-111",
+            "INF-113"
+          ]
+        },
+        {
+          "id": "LINK-REPORT-F03",
+          "subject": "24시간(HIV)",
+          "predicate": "비교",
+          "object": "진단·검안·사망 처리: 관할 보건소장",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-ANN-012-F01",
+            "TIME-T058",
+            "AUTH-ANN-012-F01",
+            "AUTH-ANN-012-F02"
+          ]
+        },
+        {
+          "id": "LINK-REPORT-F04",
+          "subject": "지체 없이",
+          "predicate": "비교",
+          "object": "특정수혈부작용 사망",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T014B",
+            "BLD-062"
+          ]
+        },
+        {
+          "id": "LINK-REPORT-F05",
+          "subject": "15일",
+          "predicate": "비교",
+          "object": "특정수혈부작용 사망 외",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T014A",
+            "BLD-042"
+          ]
+        },
+        {
+          "id": "LINK-REPORT-F06",
+          "subject": "수혈부작용 신고 경로",
+          "predicate": "비교",
+          "object": "의료기관장 → 소재지 보건소장 경유 → 시·도지사. 사망 외 발생현황은 다음 달 10일까지 복지부장관에게 제출",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T014A",
+            "AUTH-T014B",
+            "AUTH-T015",
+            "TIME-T015"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "즉시": "1급감염병: 질병관리청장 또는 관할 보건소장",
+        "24시간": "2·3급감염병: 질병관리청장 또는 관할 보건소장",
+        "24시간(HIV)": "진단·검안·사망 처리: 관할 보건소장",
+        "지체 없이": "특정수혈부작용 사망",
+        "15일": "특정수혈부작용 사망 외",
+        "수혈부작용 신고 경로": "의료기관장 → 소재지 보건소장 경유 → 시·도지사. 사망 외 발생현황은 다음 달 10일까지 복지부장관에게 제출"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260624&lsiSeq=280445&urlMode=lsInfoP",
+        "legal_reference": "감염병예방법 · 제11조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의4 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=220905",
+          "legal_reference": "에이즈예방법 · 후천성면역결핍증 예방법 제5조"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=287857",
+          "legal_reference": "혈액관리법 · 시행규칙 제13조"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제23조 제1항 제3호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-NONCOVER",
+      "title": "비급여 고지·보고·징수",
+      "question_ids": [
+        "MED-071",
+        "MED-163",
+        "MED-164",
+        "MED-165",
+        "MED-166",
+        "MED-167",
+        "MED-009",
+        "MED-010",
+        "MED-155",
+        "MED-156"
+      ],
+      "mini_question_ids": [
+        "AUTH-E-2024-05"
+      ],
+      "facts": [
+        {
+          "id": "LINK-NONCOVER-F01",
+          "subject": "고지·게시",
+          "predicate": "비교",
+          "object": "비급여 및 제증명수수료 미고지·미게시, 홈페이지 미표시: 시정명령",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-071",
+            "MED-163",
+            "MED-164",
+            "MED-165",
+            "MED-166"
+          ]
+        },
+        {
+          "id": "LINK-NONCOVER-F02",
+          "subject": "초과 징수",
+          "predicate": "비교",
+          "object": "고지·게시 금액 초과 징수: 시정명령",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-167"
+          ]
+        },
+        {
+          "id": "LINK-NONCOVER-F03",
+          "subject": "보고",
+          "predicate": "비교",
+          "object": "보건복지부장관에게 항목·기준·금액·진료내역 보고. 거짓 보고 및 자료제출 명령 불응: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-E-2024-05",
+            "MED-009",
+            "MED-010"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "고지·게시": "비급여 및 제증명수수료 미고지·미게시, 홈페이지 미표시: 시정명령",
+        "초과 징수": "고지·게시 금액 초과 징수: 시정명령",
+        "보고": "보건복지부장관에게 항목·기준·금액·진료내역 보고. 거짓 보고 및 자료제출 명령 불응: 과태료"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+        "legal_reference": "의료법 · 제63조 제1항"
+      },
+      "sources": [
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 의료기관 개별기준 16)"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850257",
+          "legal_reference": "의료법 · 의료법 제45조의2"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제2항 제2호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-CCTV",
+      "title": "수술실 CCTV — 촬영·열람·제재",
+      "question_ids": [
+        "MED-054",
+        "MED-046",
+        "MED-047",
+        "MED-048",
+        "MED-119"
+      ],
+      "mini_question_ids": [
+        "TIME-T091",
+        "TIME-T092"
+      ],
+      "facts": [
+        {
+          "id": "LINK-CCTV-F01",
+          "subject": "임의 촬영",
+          "predicate": "비교",
+          "object": "법정 요청·동의 없는 촬영: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-054"
+          ]
+        },
+        {
+          "id": "LINK-CCTV-F02",
+          "subject": "영상 불법 제공·유출·목적 외 사용",
+          "predicate": "비교",
+          "object": "벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-046",
+            "MED-047",
+            "MED-048"
+          ]
+        },
+        {
+          "id": "LINK-CCTV-F03",
+          "subject": "안전성 확보 조치 위반",
+          "predicate": "비교",
+          "object": "영상 유출 발생 시 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-119"
+          ]
+        },
+        {
+          "id": "LINK-CCTV-F04",
+          "subject": "10일",
+          "predicate": "비교",
+          "object": "열람·제공 방법 또는 거부사유 통지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T091"
+          ]
+        },
+        {
+          "id": "LINK-CCTV-F05",
+          "subject": "3년",
+          "predicate": "비교",
+          "object": "촬영 요청 처리대장 및 열람·제공대장 보존",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T092"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "임의 촬영": "법정 요청·동의 없는 촬영: 벌금 또는 징역",
+        "영상 불법 제공·유출·목적 외 사용": "벌금 또는 징역",
+        "안전성 확보 조치 위반": "영상 유출 발생 시 벌금 또는 징역",
+        "10일": "열람·제공 방법 또는 거부사유 통지",
+        "3년": "촬영 요청 처리대장 및 열람·제공대장 보존"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+        "legal_reference": "의료법 · 제88조 제3호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "legal_reference": "의료법 · 제87조의2 제2항 제3호의2"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제88조의2 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=182419",
+          "legal_reference": "의료법 시행규칙 · 제39조의15"
+        }
+      ]
+    },
+    {
+      "id": "LINK-NHI",
+      "title": "건강보험 기관별 역할·부당청구",
+      "question_ids": [
+        "NHI-045",
+        "NHI-046",
+        "NHI-047",
+        "NHI-035",
+        "NHI-036",
+        "NHI-041",
+        "NHI-043",
+        "NHI-044"
+      ],
+      "mini_question_ids": [
+        "AUTH-T004A",
+        "AUTH-T004B",
+        "AUTH-E-2024-09",
+        "AUTH-E-2025-12",
+        "AUTH-ORG-032",
+        "AUTH-ORG-031"
+      ],
+      "facts": [
+        {
+          "id": "LINK-NHI-F01",
+          "subject": "국민건강보험공단",
+          "predicate": "비교",
+          "object": "부당이득 징수. 환자에게 부당하게 받은 비용은 징수 후 환자에게 지급",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T004A",
+            "NHI-045",
+            "NHI-046",
+            "NHI-047"
+          ]
+        },
+        {
+          "id": "LINK-NHI-F02",
+          "subject": "보건복지부장관",
+          "predicate": "비교",
+          "object": "요양기관 업무정지 또는 과징금. 부당청구 업무정지 대체 과징금은 부당금액 5배 이하",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T004B",
+            "NHI-035",
+            "NHI-036",
+            "NHI-041"
+          ]
+        },
+        {
+          "id": "LINK-NHI-F03",
+          "subject": "건강보험심사평가원",
+          "predicate": "비교",
+          "object": "최초 청구 시 시설·장비·인력 신고, 심사 처분에 대한 이의신청",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-E-2024-09",
+            "AUTH-E-2025-12"
+          ]
+        },
+        {
+          "id": "LINK-NHI-F04",
+          "subject": "건강보험분쟁조정위원회",
+          "predicate": "비교",
+          "object": "이의신청 결정에 대한 심판청구 심리·의결",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-032"
+          ]
+        },
+        {
+          "id": "LINK-NHI-F05",
+          "subject": "건강보험정책심의위원회",
+          "predicate": "비교",
+          "object": "보험료율·요양급여 기준 심의·의결",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-ORG-031"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "국민건강보험공단": "부당이득 징수. 환자에게 부당하게 받은 비용은 징수 후 환자에게 지급",
+        "보건복지부장관": "요양기관 업무정지 또는 과징금. 부당청구 업무정지 대체 과징금은 부당금액 5배 이하",
+        "건강보험심사평가원": "최초 청구 시 시설·장비·인력 신고, 심사 처분에 대한 이의신청",
+        "건강보험분쟁조정위원회": "이의신청 결정에 대한 심판청구 심리·의결",
+        "건강보험정책심의위원회": "보험료율·요양급여 기준 심의·의결"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027871917",
+        "legal_reference": "국민건강보험법 · 제57조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제57조 제1항"
+        },
+        {
+          "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1021008525",
+          "legal_reference": "국민건강보험법 · 국민건강보험법 제43조"
+        },
+        {
+          "url": "https://www.law.go.kr/법령/국민건강보험법",
+          "legal_reference": "국민건강보험법 · 국민건강보험법 제87조"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제89조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280447",
+          "legal_reference": "국민건강보험법 · 제4조"
+        }
+      ]
+    },
+    {
+      "id": "LINK-WARN",
+      "title": "경고 후 반복 위반",
+      "question_ids": [
+        "MED-168",
+        "MED-170",
+        "MED-169",
+        "MED-171",
+        "MED-139",
+        "MED-140",
+        "MED-154"
+      ],
+      "mini_question_ids": [
+        "TIME-T046A",
+        "TIME-T046B"
+      ],
+      "facts": [
+        {
+          "id": "LINK-WARN-F01",
+          "subject": "같은 위반",
+          "predicate": "비교",
+          "object": "경고 후 1년 이내",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-168",
+            "MED-170",
+            "TIME-T046A"
+          ]
+        },
+        {
+          "id": "LINK-WARN-F02",
+          "subject": "다른 경고 대상 위반",
+          "predicate": "비교",
+          "object": "경고 후 6개월 이내",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-169",
+            "MED-171",
+            "TIME-T046B"
+          ]
+        },
+        {
+          "id": "LINK-WARN-F03",
+          "subject": "의료인 / 의료기관",
+          "predicate": "비교",
+          "object": "자격정지 1개월 / 업무정지 1개월",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-168",
+            "MED-169",
+            "MED-170",
+            "MED-171"
+          ]
+        },
+        {
+          "id": "LINK-WARN-F04",
+          "subject": "보수교육 특례",
+          "predicate": "비교",
+          "object": "경고 후 2년 이내 재위반: 자격정지 7일",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-139",
+            "MED-140"
+          ]
+        },
+        {
+          "id": "LINK-WARN-F05",
+          "subject": "처방전 미발급 특례",
+          "predicate": "비교",
+          "object": "1차 15일, 2년 이내 2차 1개월",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-154"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "같은 위반": "경고 후 1년 이내",
+        "다른 경고 대상 위반": "경고 후 6개월 이내",
+        "의료인 / 의료기관": "자격정지 1개월 / 업무정지 1개월",
+        "보수교육 특례": "경고 후 2년 이내 재위반: 자격정지 7일",
+        "처방전 미발급 특례": "1차 15일, 2년 이내 2차 1개월"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "일반 반복기준은 별도 개별기준이 없는 경우에 적용.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+        "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제1호 나목"
+      },
+      "sources": [
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제1호 나목"
+        }
+      ]
+    },
+    {
+      "id": "LINK-NARLOSS",
+      "title": "마약류취급 자격 상실 후 처리",
+      "question_ids": [
+        "NAR-062"
+      ],
+      "mini_question_ids": [
+        "TIME-T071",
+        "TIME-T034",
+        "AUTH-T072"
+      ],
+      "facts": [
+        {
+          "id": "LINK-NARLOSS-F01",
+          "subject": "20일",
+          "predicate": "비교",
+          "object": "폐기·양도 승인 신청",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T071"
+          ]
+        },
+        {
+          "id": "LINK-NARLOSS-F02",
+          "subject": "20일(처리 후)",
+          "predicate": "비교",
+          "object": "폐기·양도 결과 보고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T034",
+            "NAR-062"
+          ]
+        },
+        {
+          "id": "LINK-NARLOSS-F03",
+          "subject": "보고처",
+          "predicate": "비교",
+          "object": "식품의약품안전처장",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T072",
+            "NAR-062"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "20일": "폐기·양도 승인 신청",
+        "20일(처리 후)": "폐기·양도 결과 보고",
+        "보고처": "식품의약품안전처장"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261112&lsiSeq=291867",
+        "legal_reference": "마약류관리법 · 시행규칙 제24조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20261110&lsiSeq=291867",
+          "legal_reference": "마약류관리법 · 제13조 및 시행규칙 제24조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제3의2호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-NARTREAT",
+      "title": "마약류 중독 판별·치료보호",
+      "question_ids": [
+        "NAR-049",
+        "NAR-050",
+        "NAR-051",
+        "NAR-052"
+      ],
+      "mini_question_ids": [
+        "TIME-T111A",
+        "TIME-T111B",
+        "TIME-T112"
+      ],
+      "facts": [
+        {
+          "id": "LINK-NARTREAT-F01",
+          "subject": "1개월",
+          "predicate": "비교",
+          "object": "중독 여부 판별검사 최대 기간",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T111A"
+          ]
+        },
+        {
+          "id": "LINK-NARTREAT-F02",
+          "subject": "12개월",
+          "predicate": "비교",
+          "object": "치료보호 최대 기간",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T111B"
+          ]
+        },
+        {
+          "id": "LINK-NARTREAT-F03",
+          "subject": "3년",
+          "predicate": "비교",
+          "object": "치료보호기관 평가·재지정 주기",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T112"
+          ]
+        },
+        {
+          "id": "LINK-NARTREAT-F04",
+          "subject": "거부·이탈",
+          "predicate": "비교",
+          "object": "법정 판별검사·치료보호 거부, 정당한 이유 없는 이탈·은닉: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-049",
+            "NAR-050",
+            "NAR-051",
+            "NAR-052"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "1개월": "중독 여부 판별검사 최대 기간",
+        "12개월": "치료보호 최대 기간",
+        "3년": "치료보호기관 평가·재지정 주기",
+        "거부·이탈": "법정 판별검사·치료보호 거부, 정당한 이유 없는 이탈·은닉: 벌금 또는 징역"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1017643597",
+        "legal_reference": "마약류관리법 · 제40조 제7·8항"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제63조 제1항 제12호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-AD",
+      "title": "의료광고와 진료과목 표시",
+      "question_ids": [
+        "MED-059",
+        "MED-076",
+        "MED-077",
+        "MED-162",
+        "MED-144",
+        "MED-020",
+        "MED-021",
+        "MED-095",
+        "MED-096",
+        "MED-161"
+      ],
+      "mini_question_ids": [
+        "AUTH-E-2026-02"
+      ],
+      "facts": [
+        {
+          "id": "LINK-AD-F01",
+          "subject": "거짓 의료광고",
+          "predicate": "비교",
+          "object": "벌금 또는 징역 / 중지·공표·정정광고 명령",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-059",
+            "MED-076"
+          ]
+        },
+        {
+          "id": "LINK-AD-F02",
+          "subject": "치료경험담 광고",
+          "predicate": "비교",
+          "object": "치료효과 오인 우려: 중지·공표·정정광고 명령",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-077"
+          ]
+        },
+        {
+          "id": "LINK-AD-F03",
+          "subject": "현수막 사전심의",
+          "predicate": "비교",
+          "object": "의사의 의료광고: 의사회",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-E-2026-02"
+          ]
+        },
+        {
+          "id": "LINK-AD-F04",
+          "subject": "진료과목 표시",
+          "predicate": "비교",
+          "object": "시설·장비·인력 미확보: 시정명령 / 전문의 아닌 의사의 위법 전문과목 표시: 경고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-162",
+            "MED-144"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "거짓 의료광고": "벌금 또는 징역 / 중지·공표·정정광고 명령",
+        "치료경험담 광고": "치료효과 오인 우려: 중지·공표·정정광고 명령",
+        "현수막 사전심의": "의사의 의료광고: 의사회",
+        "진료과목 표시": "시설·장비·인력 미확보: 시정명령 / 전문의 아닌 의사의 위법 전문과목 표시: 경고"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+        "legal_reference": "의료법 · 제89조 제1호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+          "legal_reference": "의료법 · 제63조 제2항"
+        },
+        {
+          "url": "https://www.law.go.kr/법령/의료법",
+          "legal_reference": "의료법 · 의료법 제57조"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료법 제43조 및 시행규칙 제41조 제3항, 의료관계 행정처분 규칙 별표 의료기관 개별기준 15)"
+        }
+      ]
+    },
+    {
+      "id": "LINK-EOLREC",
+      "title": "연명의료 기록·등록기관 관리",
+      "question_ids": [
+        "EOL-001",
+        "EOL-003",
+        "EOL-005",
+        "EOL-006",
+        "EOL-012",
+        "EOL-013",
+        "EOL-014",
+        "EOL-015",
+        "EOL-028",
+        "EOL-029",
+        "EOL-030",
+        "EOL-034",
+        "EOL-036",
+        "EOL-037",
+        "EOL-038",
+        "EOL-018",
+        "EOL-019",
+        "EOL-020",
+        "EOL-024",
+        "EOL-025",
+        "EOL-026",
+        "EOL-027"
+      ],
+      "mini_question_ids": [
+        "TIME-T021",
+        "TIME-T025",
+        "AUTH-T025",
+        "TIME-T023"
+      ],
+      "facts": [
+        {
+          "id": "LINK-EOLREC-F01",
+          "subject": "고의 허위 기록",
+          "predicate": "비교",
+          "object": "벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-001",
+            "EOL-003",
+            "EOL-005",
+            "EOL-006"
+          ]
+        },
+        {
+          "id": "LINK-EOLREC-F02",
+          "subject": "이행 후 10년",
+          "predicate": "비교",
+          "object": "계획서·임종 판단·의사 확인·이행 기록 보존. 위반: 벌금",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-012",
+            "EOL-013",
+            "EOL-014",
+            "EOL-015",
+            "TIME-T021"
+          ]
+        },
+        {
+          "id": "LINK-EOLREC-F03",
+          "subject": "등록기관 휴업",
+          "predicate": "비교",
+          "object": "1개월 이상: 복지부장관 신고",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T025",
+            "AUTH-T025"
+          ]
+        },
+        {
+          "id": "LINK-EOLREC-F04",
+          "subject": "기록 이관",
+          "predicate": "비교",
+          "object": "폐업·휴업 예정일 3일 전까지 국립연명의료관리기관장에게 이관(휴업 직접보관 허가 예외)",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-028",
+            "EOL-029",
+            "EOL-030"
+          ]
+        },
+        {
+          "id": "LINK-EOLREC-F05",
+          "subject": "지정취소",
+          "predicate": "비교",
+          "object": "2년 이내 재지정 불가",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-034",
+            "EOL-036",
+            "EOL-037",
+            "EOL-038",
+            "TIME-T023"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "고의 허위 기록": "벌금 또는 징역",
+        "이행 후 10년": "계획서·임종 판단·의사 확인·이행 기록 보존. 위반: 벌금",
+        "등록기관 휴업": "1개월 이상: 복지부장관 신고",
+        "기록 이관": "폐업·휴업 예정일 3일 전까지 국립연명의료관리기관장에게 이관(휴업 직접보관 허가 예외)",
+        "지정취소": "2년 이내 재지정 불가"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+        "legal_reference": "연명의료결정법 · 제39조 제2호"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-AMB",
+      "title": "구급차 기록·변경 신고",
+      "question_ids": [
+        "EMR-066",
+        "EMR-030"
+      ],
+      "mini_question_ids": [
+        "TIME-T095",
+        "TIME-T096",
+        "AUTH-T096",
+        "TIME-T052",
+        "AUTH-T052"
+      ],
+      "facts": [
+        {
+          "id": "LINK-AMB-F01",
+          "subject": "3년",
+          "predicate": "비교",
+          "object": "출동·처치 기록 보존",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T095",
+            "EMR-066"
+          ]
+        },
+        {
+          "id": "LINK-AMB-F02",
+          "subject": "다음 달 10일",
+          "predicate": "비교",
+          "object": "출동·처치 기록 정기 제출: 관할 응급의료지원센터",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T096",
+            "AUTH-T096"
+          ]
+        },
+        {
+          "id": "LINK-AMB-F03",
+          "subject": "10일",
+          "predicate": "비교",
+          "object": "소유자 등 중요사항 변경 신고·통보: 시장·군수·구청장",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T052",
+            "AUTH-T052"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "3년": "출동·처치 기록 보존",
+        "다음 달 10일": "출동·처치 기록 정기 제출: 관할 응급의료지원센터",
+        "10일": "소유자 등 중요사항 변경 신고·통보: 시장·군수·구청장"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292067",
+        "legal_reference": "응급의료법 시행규칙 · 제40조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제50조 제1항"
+        }
+      ]
+    },
+    {
+      "id": "LINK-QUA-DUTY",
+      "title": "검역조사·건강상태 신고·격리",
+      "question_ids": [
+        "QUA-001",
+        "QUA-002",
+        "QUA-003",
+        "QUA-004",
+        "QUA-005",
+        "QUA-006",
+        "QUA-017",
+        "QUA-018",
+        "QUA-019",
+        "QUA-008",
+        "QUA-009",
+        "QUA-026"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-QUA-DUTY-F01",
+          "subject": "검역조사",
+          "predicate": "비교",
+          "object": "조사 없이 입출국·화물 반입, 요구 서류 제출 거부·거짓 제출: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "QUA-001",
+            "QUA-002",
+            "QUA-003",
+            "QUA-004",
+            "QUA-005",
+            "QUA-006"
+          ]
+        },
+        {
+          "id": "LINK-QUA-DUTY-F02",
+          "subject": "건강상태 신고",
+          "predicate": "비교",
+          "object": "최대 잠복기간 이내 검역관리지역 유증상자, 중점검역관리지역 입국자: 미신고·거짓 신고는 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "QUA-017",
+            "QUA-018",
+            "QUA-019"
+          ]
+        },
+        {
+          "id": "LINK-QUA-DUTY-F03",
+          "subject": "격리",
+          "predicate": "비교",
+          "object": "환자·의심자 격리조치 불응: 벌금 또는 징역 / 격리 중 타인 접촉: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "QUA-008",
+            "QUA-009",
+            "QUA-026"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "검역조사": "조사 없이 입출국·화물 반입, 요구 서류 제출 거부·거짓 제출: 벌금 또는 징역",
+        "건강상태 신고": "최대 잠복기간 이내 검역관리지역 유증상자, 중점검역관리지역 입국자: 미신고·거짓 신고는 과태료",
+        "격리": "환자·의심자 격리조치 불응: 벌금 또는 징역 / 격리 중 타인 접촉: 과태료"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281917",
+        "legal_reference": "검역법 · 제39조 제1항 제1호"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-ERQUAL",
+      "title": "응급구조사 자격·업무",
+      "question_ids": [
+        "EMR-038",
+        "EMR-006",
+        "EMR-009",
+        "EMR-010",
+        "EMR-011",
+        "EMR-012",
+        "EMR-052",
+        "EMR-053",
+        "EMR-013",
+        "EMR-014",
+        "EMR-047",
+        "EMR-055",
+        "EMR-056",
+        "EMR-057"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-ERQUAL-F01",
+          "subject": "무자격자",
+          "predicate": "비교",
+          "object": "명칭 사칭만: 과태료 / 실제 응급구조사 업무: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-038",
+            "EMR-006"
+          ]
+        },
+        {
+          "id": "LINK-ERQUAL-F02",
+          "subject": "자격증 대여",
+          "predicate": "비교",
+          "object": "대여·차용·알선: 벌금 또는 징역 / 대여자 자격 취소 또는 정지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-009",
+            "EMR-010",
+            "EMR-011",
+            "EMR-012",
+            "EMR-052",
+            "EMR-053"
+          ]
+        },
+        {
+          "id": "LINK-ERQUAL-F03",
+          "subject": "비밀 누설·의사 지시 없는 처치",
+          "predicate": "비교",
+          "object": "벌금 또는 징역 및 면허·자격 취소 또는 정지(법정 예외 제외)",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-013",
+            "EMR-014",
+            "EMR-047",
+            "EMR-055"
+          ]
+        },
+        {
+          "id": "LINK-ERQUAL-F04",
+          "subject": "보수교육·신고",
+          "predicate": "비교",
+          "object": "보수교육 미이수: 취소 또는 정지 / 실태·취업상황 미신고: 신고할 때까지 자격정지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-056",
+            "EMR-057"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "무자격자": "명칭 사칭만: 과태료 / 실제 응급구조사 업무: 벌금 또는 징역",
+        "자격증 대여": "대여·차용·알선: 벌금 또는 징역 / 대여자 자격 취소 또는 정지",
+        "비밀 누설·의사 지시 없는 처치": "벌금 또는 징역 및 면허·자격 취소 또는 정지(법정 예외 제외)",
+        "보수교육·신고": "보수교육 미이수: 취소 또는 정지 / 실태·취업상황 미신고: 신고할 때까지 자격정지"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+        "legal_reference": "응급의료법 · 제62조 제1항 제6호"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-ERDES",
+      "title": "응급의료기관 지정기준 위반",
+      "question_ids": [
+        "EMR-018",
+        "EMR-058",
+        "EMR-059",
+        "EMR-060",
+        "EMR-061",
+        "EMR-062",
+        "EMR-063",
+        "EMR-065",
+        "EMR-064"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK-ERDES-F01",
+          "subject": "시설·인력·장비 미유지",
+          "predicate": "비교",
+          "object": "과태료 / 시정명령 또는 지정취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-018",
+            "EMR-058",
+            "EMR-059"
+          ]
+        },
+        {
+          "id": "LINK-ERDES-F02",
+          "subject": "법정 진료 업무 미수행",
+          "predicate": "비교",
+          "object": "시정명령 또는 지정취소",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-060",
+            "EMR-061"
+          ]
+        },
+        {
+          "id": "LINK-ERDES-F03",
+          "subject": "시정명령 불이행",
+          "predicate": "비교",
+          "object": "지정취소 가능 · 응급의료수가 차감",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-062",
+            "EMR-063",
+            "EMR-065"
+          ]
+        },
+        {
+          "id": "LINK-ERDES-F04",
+          "subject": "재정 지원",
+          "predicate": "비교",
+          "object": "지정기준 미달로 시정명령 시 전부 또는 일부 중단",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-064"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "시설·인력·장비 미유지": "과태료 / 시정명령 또는 지정취소",
+        "법정 진료 업무 미수행": "시정명령 또는 지정취소",
+        "시정명령 불이행": "지정취소 가능 · 응급의료수가 차감",
+        "재정 지원": "지정기준 미달로 시정명령 시 전부 또는 일부 중단"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+        "legal_reference": "응급의료법 · 제62조 제1항 제1호"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK-AED",
+      "title": "AED 설치·관리 의무",
+      "question_ids": [
+        "EMR-024",
+        "EMR-026",
+        "EMR-027",
+        "EMR-028",
+        "EMR-067",
+        "EMR-044"
+      ],
+      "mini_question_ids": [
+        "NUM-014",
+        "AUTH-T049",
+        "TIME-T051",
+        "TIME-T050"
+      ],
+      "facts": [
+        {
+          "id": "LINK-AED-F01",
+          "subject": "설치",
+          "predicate": "비교",
+          "object": "500세대 이상 공동주택 등 법정 시설. 설치 의무 위반: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NUM-014",
+            "EMR-024"
+          ]
+        },
+        {
+          "id": "LINK-AED-F02",
+          "subject": "신고",
+          "predicate": "비교",
+          "object": "설치·폐기 변경: 시장·군수·구청장. 미신고: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "AUTH-T049",
+            "EMR-026",
+            "EMR-027"
+          ]
+        },
+        {
+          "id": "LINK-AED-F03",
+          "subject": "점검",
+          "predicate": "비교",
+          "object": "매월 1회 이상. 점검결과 미통보: 과태료 / 점검 미실시 확인 시 시정명령 등",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T051",
+            "EMR-028",
+            "EMR-067"
+          ]
+        },
+        {
+          "id": "LINK-AED-F04",
+          "subject": "안내표지",
+          "predicate": "비교",
+          "object": "보기 쉬운 곳에 부착. 위반: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-044"
+          ]
+        },
+        {
+          "id": "LINK-AED-F05",
+          "subject": "연간 보고",
+          "predicate": "비교",
+          "object": "시장·군수·구청장: 다음 해 1월 31일까지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T050"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "설치": "500세대 이상 공동주택 등 법정 시설. 설치 의무 위반: 과태료",
+        "신고": "설치·폐기 변경: 시장·군수·구청장. 미신고: 과태료",
+        "점검": "매월 1회 이상. 점검결과 미통보: 과태료 / 점검 미실시 확인 시 시정명령 등",
+        "안내표지": "보기 쉬운 곳에 부착. 위반: 과태료",
+        "연간 보고": "시장·군수·구청장: 다음 해 1월 31일까지"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?chrClsCd=010202&docCls=jo&joBrNo=07&joNo=0026&lsiSeq=282889&urlMode=lsScJoRltInfoR",
+        "legal_reference": "응급의료법 · 응급의료법 시행령 제26조의7"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제62조 제1항 제3의2호"
+        },
+        {
+          "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=148490",
+          "legal_reference": "응급의료법 · 시행규칙 제38조의2"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=288097",
+          "legal_reference": "응급의료법 · 시행규칙 제38조의3"
+        }
+      ]
+    },
+    {
+      "id": "LINK-HIVWORK",
+      "title": "HIV 검진과 취업 제한",
+      "question_ids": [
+        "HIV-008",
+        "HIV-021",
+        "HIV-022"
+      ],
+      "mini_question_ids": [
+        "TIME-E-2026-19"
+      ],
+      "facts": [
+        {
+          "id": "LINK-HIVWORK-F01",
+          "subject": "정기검진",
+          "predicate": "비교",
+          "object": "법정 대상 업소 종사자: 6개월마다",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-E-2026-19"
+          ]
+        },
+        {
+          "id": "LINK-HIVWORK-F02",
+          "subject": "취업 제한",
+          "predicate": "비교",
+          "object": "감염인의 해당 업소 취업 및 사업주의 고용: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "HIV-008",
+            "HIV-021"
+          ]
+        },
+        {
+          "id": "LINK-HIVWORK-F03",
+          "subject": "검진 미이행",
+          "predicate": "비교",
+          "object": "검진받지 않은 사람을 해당 업소에 종사시킨 사업주: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "HIV-022"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "정기검진": "법정 대상 업소 종사자: 6개월마다",
+        "취업 제한": "감염인의 해당 업소 취업 및 사업주의 고용: 벌금 또는 징역",
+        "검진 미이행": "검진받지 않은 사람을 해당 업소에 종사시킨 사업주: 벌금 또는 징역"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/법령/후천성면역결핍증예방법시행령/제11조",
+        "legal_reference": "에이즈예방법 · 후천성면역결핍증 예방법 시행령 제11조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20200912&lsiSeq=220905",
+          "legal_reference": "에이즈예방법 · 제26조 제3호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-NAR-RX",
+      "title": "마약류 처방·직접 투약",
+      "question_ids": [
+        "NAR-019",
+        "NAR-029",
+        "NAR-040",
+        "NAR-065",
+        "NAR-041",
+        "NAR-045",
+        "NAR-066",
+        "NAR-067",
+        "NAR-107",
+        "NAR-106",
+        "NAR-088",
+        "NAR-108",
+        "NAR-018",
+        "NAR-028",
+        "MED-146"
+      ],
+      "mini_question_ids": [
+        "TIME-T029A",
+        "TIME-T029B"
+      ],
+      "facts": [
+        {
+          "id": "LINK-NAR-RX-F01",
+          "subject": "진료 목적 외 처방",
+          "predicate": "비교",
+          "object": "마약·향정신성의약품 모두 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-019",
+            "NAR-029"
+          ]
+        },
+        {
+          "id": "LINK-NAR-RX-F02",
+          "subject": "처방전 없이 투약",
+          "predicate": "비교",
+          "object": "법정 예외 제외: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-040",
+            "NAR-065"
+          ]
+        },
+        {
+          "id": "LINK-NAR-RX-F03",
+          "subject": "면허번호 누락·거짓 기재",
+          "predicate": "비교",
+          "object": "벌금 또는 징역. 거짓 기재는 취급정지도 가능",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-041",
+            "NAR-045",
+            "NAR-066",
+            "NAR-067",
+            "NAR-107"
+          ]
+        },
+        {
+          "id": "LINK-NAR-RX-F04",
+          "subject": "직접 투약",
+          "predicate": "비교",
+          "object": "직접 조제 가능한 의사는 진료기록부에 품명·수량 기록. 위반: 취급정지 등",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-106"
+          ]
+        },
+        {
+          "id": "LINK-NAR-RX-F05",
+          "subject": "2년",
+          "predicate": "비교",
+          "object": "마약류 처방전 및 직접 투약 관련 기록 보존. 처방전 미보존: 과태료·취급정지",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "TIME-T029A",
+            "TIME-T029B",
+            "NAR-088",
+            "NAR-108"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "진료 목적 외 처방": "마약·향정신성의약품 모두 벌금 또는 징역",
+        "처방전 없이 투약": "법정 예외 제외: 벌금 또는 징역",
+        "면허번호 누락·거짓 기재": "벌금 또는 징역. 거짓 기재는 취급정지도 가능",
+        "직접 투약": "직접 조제 가능한 의사는 진료기록부에 품명·수량 기록. 위반: 취급정지 등",
+        "2년": "마약류 처방전 및 직접 투약 관련 기록 보존. 처방전 미보존: 과태료·취급정지"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1030421999",
+        "legal_reference": "마약류관리법 · 제60조 제1항 제4호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제61조 제1항 제11호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제1호 더목"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1031762209",
+          "legal_reference": "마약류관리법 · 제32조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+          "legal_reference": "마약류관리법 · 제69조 제1항 제7호"
+        }
+      ]
+    },
+    {
+      "id": "LINK-REGINFO",
+      "title": "지역보건의료 정보 보호",
+      "question_ids": [
+        "REG-001",
+        "REG-002",
+        "REG-003",
+        "REG-004",
+        "REG-005",
+        "REG-006",
+        "REG-007",
+        "REG-008",
+        "REG-009",
+        "REG-010",
+        "REG-011",
+        "REG-012",
+        "REG-013",
+        "REG-014"
+      ],
+      "mini_question_ids": [
+        "TIME-T007"
+      ],
+      "facts": [
+        {
+          "id": "LINK-REGINFO-F01",
+          "subject": "정보 훼손·멸실·변경·위조·유출",
+          "predicate": "비교",
+          "object": "벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "REG-001",
+            "REG-002",
+            "REG-003",
+            "REG-004",
+            "REG-005"
+          ]
+        },
+        {
+          "id": "LINK-REGINFO-F02",
+          "subject": "업무 외 사용·제공·누설",
+          "predicate": "비교",
+          "object": "벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "REG-006",
+            "REG-007",
+            "REG-008"
+          ]
+        },
+        {
+          "id": "LINK-REGINFO-F03",
+          "subject": "위법 정보 수령",
+          "predicate": "비교",
+          "object": "위법 제공 사실을 알고 영리·협박 목적으로 수령: 벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "REG-009",
+            "REG-010"
+          ]
+        },
+        {
+          "id": "LINK-REGINFO-F04",
+          "subject": "무권한 검색·복제",
+          "predicate": "비교",
+          "object": "벌금 또는 징역",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "REG-011",
+            "REG-012"
+          ]
+        },
+        {
+          "id": "LINK-REGINFO-F05",
+          "subject": "5년",
+          "predicate": "비교",
+          "object": "법정 제공 자료·정보 파기 기한. 위반: 과태료",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "REG-013",
+            "REG-014",
+            "TIME-T007"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "정보 훼손·멸실·변경·위조·유출": "벌금 또는 징역",
+        "업무 외 사용·제공·누설": "벌금 또는 징역",
+        "위법 정보 수령": "위법 제공 사실을 알고 영리·협박 목적으로 수령: 벌금 또는 징역",
+        "무권한 검색·복제": "벌금 또는 징역",
+        "5년": "법정 제공 자료·정보 파기 기한. 위반: 과태료"
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=265479",
+        "legal_reference": "지역보건법 · 제32조 제1항 제1호"
+      },
+      "sources": []
+    },
+    {
+      "id": "LINK2-CONSENT",
+      "title": "수술 설명·동의와 집도의 변경",
+      "question_ids": [
+        "MED-003",
+        "MED-173",
+        "MED-004",
+        "MED-132"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-CONSENT-F01",
+          "subject": "설명 및 서면동의",
+          "predicate": "비교",
+          "object": "중대한 위해 우려가 있는 수술의 설명 또는 서면동의 누락: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-003",
+            "MED-173"
+          ]
+        },
+        {
+          "id": "LINK2-CONSENT-F02",
+          "subject": "주된 집도의 변경",
+          "predicate": "비교",
+          "object": "변경 사유와 내용의 서면통지 누락: 과태료 및 자격정지 6개월.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-004",
+            "MED-132"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "설명 및 서면동의": "중대한 위해 우려가 있는 수술의 설명 또는 서면동의 누락: 과태료.",
+        "주된 집도의 변경": "변경 사유와 내용의 서면통지 누락: 과태료 및 자격정지 6개월."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+        "legal_reference": "의료법 · 제92조 제1항 제1호의3"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=286719",
+          "legal_reference": "의료법 · 제92조 제1항 제1호의3"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제1항 제1호의4"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 16)의2"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-DEATH",
+      "title": "변사 의심 시 신고",
+      "question_ids": [
+        "MED-090",
+        "MED-134"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-DEATH-F01",
+          "subject": "변사 의심",
+          "predicate": "비교",
+          "object": "시체 검안 중 변사가 의심되면 관할 경찰서장에게 신고. 미신고: 벌금 및 경고.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-090",
+            "MED-134"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "변사 의심": "시체 검안 중 변사가 의심되면 관할 경찰서장에게 신고. 미신고: 벌금 및 경고."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+        "legal_reference": "의료법 · 제90조"
+      },
+      "sources": [
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 18)"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-PRACTICE",
+      "title": "무면허·면허 범위 밖 의료행위",
+      "question_ids": [
+        "MED-043",
+        "MED-045",
+        "MED-137",
+        "MED-029",
+        "MED-125",
+        "MED-126",
+        "MED-127",
+        "MED-114",
+        "MED-115",
+        "MED-135",
+        "MED-138",
+        "MED-080",
+        "MED-081"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-PRACTICE-F01",
+          "subject": "무면허 의료행위",
+          "predicate": "비교",
+          "object": "비의료인의 의료행위 및 의사의 무자격자 지시: 벌금. 일반적인 무면허 지시는 자격정지, 중대한 위해 우려가 있는 수술 등의 지시는 면허취소 사유.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-043",
+            "MED-045",
+            "MED-137",
+            "MED-029",
+            "MED-125",
+            "MED-126",
+            "MED-127"
+          ]
+        },
+        {
+          "id": "LINK2-PRACTICE-F02",
+          "subject": "면허 범위 밖",
+          "predicate": "비교",
+          "object": "직접 시행 또는 다른 의료인에게 지시: 벌금 및 자격정지.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-114",
+            "MED-115",
+            "MED-135",
+            "MED-138"
+          ]
+        },
+        {
+          "id": "LINK2-PRACTICE-F03",
+          "subject": "의료기관 종사자의 지시",
+          "predicate": "비교",
+          "object": "무면허 또는 면허 범위 밖 의료행위 지시: 의료업 정지·개설허가 취소·폐쇄명령 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-080",
+            "MED-081"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "무면허 의료행위": "비의료인의 의료행위 및 의사의 무자격자 지시: 벌금. 일반적인 무면허 지시는 자격정지, 중대한 위해 우려가 있는 수술 등의 지시는 면허취소 사유.",
+        "면허 범위 밖": "직접 시행 또는 다른 의료인에게 지시: 벌금 및 자격정지.",
+        "의료기관 종사자의 지시": "무면허 또는 면허 범위 밖 의료행위 지시: 의료업 정지·개설허가 취소·폐쇄명령 대상."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+        "legal_reference": "의료법 · 제87조의2 제2항 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "legal_reference": "의료법 · 제87조의2 제2항 제3호"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 21)"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+          "legal_reference": "의료법 · 제65조 제1항 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032850557",
+          "legal_reference": "의료법 · 제65조 제1항 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제87조의2 제2항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제87조의2 제2항 제3호"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 19)"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 22)"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850655",
+          "legal_reference": "의료법 · 제64조 제1항 제2호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-VIOLENCE",
+      "title": "의료행위 방해와 폭행",
+      "question_ids": [
+        "MED-044",
+        "MED-104",
+        "MED-105",
+        "MED-106",
+        "MED-113",
+        "EMR-001",
+        "EMR-002",
+        "EMR-003",
+        "EMR-004",
+        "EMR-005"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-VIOLENCE-F01",
+          "subject": "일반 진료",
+          "predicate": "비교",
+          "object": "폭행 또는 의료기기 파괴에 의한 진료 방해: 벌금. 폭행으로 상해가 발생한 경우 가중, 중상해·사망은 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-044",
+            "MED-104",
+            "MED-105",
+            "MED-106",
+            "MED-113"
+          ]
+        },
+        {
+          "id": "LINK2-VIOLENCE-F02",
+          "subject": "응급의료",
+          "predicate": "비교",
+          "object": "응급의료 방해·폭행: 벌금. 상해 발생 시 가중, 중상해·사망은 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-001",
+            "EMR-002",
+            "EMR-003",
+            "EMR-004",
+            "EMR-005"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "일반 진료": "폭행 또는 의료기기 파괴에 의한 진료 방해: 벌금. 폭행으로 상해가 발생한 경우 가중, 중상해·사망은 징역.",
+        "응급의료": "응급의료 방해·폭행: 벌금. 상해 발생 시 가중, 중상해·사망은 징역."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+        "legal_reference": "의료법 · 제87조의2 제2항 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제87조의2 제1항"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290667",
+          "legal_reference": "의료법 · 제87조의2 제2항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제60조 제1항"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제60조 제2항 제1호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-NARREPORT",
+      "title": "마약류 취급보고와 재고 불일치",
+      "question_ids": [
+        "NAR-039",
+        "NAR-043",
+        "NAR-057",
+        "NAR-058",
+        "NAR-098",
+        "NAR-099",
+        "NAR-116",
+        "NAR-078",
+        "NAR-079",
+        "NAR-080",
+        "NAR-044",
+        "NAR-059"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-NARREPORT-F01",
+          "subject": "취급보고",
+          "predicate": "비교",
+          "object": "마약·향정신성의약품 미보고 또는 거짓 보고: 벌금. 취급보고 의무 위반은 업무·취급정지, 3회 이상 위반은 허가·지정·승인 취소 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-039",
+            "NAR-043",
+            "NAR-057",
+            "NAR-058",
+            "NAR-098",
+            "NAR-099",
+            "NAR-116"
+          ]
+        },
+        {
+          "id": "LINK2-NARREPORT-F02",
+          "subject": "재고 불일치",
+          "predicate": "비교",
+          "object": "진료·조제 목적 향정신성의약품의 재고량과 보고량 불일치: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-078",
+            "NAR-079",
+            "NAR-080"
+          ]
+        },
+        {
+          "id": "LINK2-NARREPORT-F03",
+          "subject": "변경보고",
+          "predicate": "비교",
+          "object": "마약 거짓 변경보고 및 향정신성의약품 변경보고 누락: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-044",
+            "NAR-059"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "취급보고": "마약·향정신성의약품 미보고 또는 거짓 보고: 벌금. 취급보고 의무 위반은 업무·취급정지, 3회 이상 위반은 허가·지정·승인 취소 대상.",
+        "재고 불일치": "진료·조제 목적 향정신성의약품의 재고량과 보고량 불일치: 과태료.",
+        "변경보고": "마약 거짓 변경보고 및 향정신성의약품 변경보고 누락: 벌금."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+        "legal_reference": "마약류관리법 · 제63조 제1항 제6호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제63조 제1항 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제1호 자목"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제2호 라목"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+          "legal_reference": "마약류관리법 · 제69조 제1항 제3호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-NARSTORE",
+      "title": "마약과 향정신성의약품 보관",
+      "question_ids": [
+        "NAR-069",
+        "NAR-103",
+        "NAR-086"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-NARSTORE-F01",
+          "subject": "마약",
+          "predicate": "비교",
+          "object": "이중 잠금장치가 있는 견고한 금고. 위반: 벌금 및 업무·취급정지.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-069",
+            "NAR-103"
+          ]
+        },
+        {
+          "id": "LINK2-NARSTORE-F02",
+          "subject": "향정신성의약품",
+          "predicate": "비교",
+          "object": "잠금장치가 있는 장소에 보관. 업무시간 중 조제대 비치 예외. 위반: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-086"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "마약": "이중 잠금장치가 있는 견고한 금고. 위반: 벌금 및 업무·취급정지.",
+        "향정신성의약품": "잠금장치가 있는 장소에 보관. 업무시간 중 조제대 비치 예외. 위반: 과태료."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+        "legal_reference": "마약류관리법 · 제64조 제11호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제1호 타목"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290787",
+          "legal_reference": "마약류관리법 · 제69조 제1항 제6호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-INFREPORT",
+      "title": "감염병 보고·신고와 방해",
+      "question_ids": [
+        "INF-038",
+        "INF-039",
+        "INF-040",
+        "INF-041",
+        "INF-042",
+        "INF-043",
+        "INF-044",
+        "INF-045",
+        "INF-046",
+        "INF-103",
+        "INF-104",
+        "INF-105",
+        "INF-107",
+        "INF-108",
+        "INF-109",
+        "INF-111",
+        "INF-112",
+        "INF-113",
+        "INF-047",
+        "INF-048",
+        "INF-049"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-INFREPORT-F01",
+          "subject": "의료기관 소속 의사",
+          "predicate": "비교",
+          "object": "제1~3급 진단 사실을 의료기관장에게 보고. 미보고·거짓 보고 및 법정 보고 방해: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-038",
+            "INF-039",
+            "INF-040",
+            "INF-041",
+            "INF-042",
+            "INF-043",
+            "INF-044",
+            "INF-045",
+            "INF-046"
+          ]
+        },
+        {
+          "id": "LINK2-INFREPORT-F02",
+          "subject": "의료기관장·확인기관장 및 비소속 의사",
+          "predicate": "비교",
+          "object": "제1급 즉시, 제2·3급 24시간 이내 신고. 미신고: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-103",
+            "INF-104",
+            "INF-105",
+            "INF-107",
+            "INF-108",
+            "INF-109",
+            "INF-111",
+            "INF-112",
+            "INF-113"
+          ]
+        },
+        {
+          "id": "LINK2-INFREPORT-F03",
+          "subject": "제4급 표본감시",
+          "predicate": "비교",
+          "object": "표본감시기관의 7일 이내 신고. 미신고·거짓 신고·방해: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-047",
+            "INF-048",
+            "INF-049"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "의료기관 소속 의사": "제1~3급 진단 사실을 의료기관장에게 보고. 미보고·거짓 보고 및 법정 보고 방해: 벌금.",
+        "의료기관장·확인기관장 및 비소속 의사": "제1급 즉시, 제2·3급 24시간 이내 신고. 미신고: 벌금.",
+        "제4급 표본감시": "표본감시기관의 7일 이내 신고. 미신고·거짓 신고·방해: 벌금."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "legal_reference": "감염병예방법 · 제79조의4 제1호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의4 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제80조 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제80조 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제11조 제5항 및 제80조 제1호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-INFCONTROL",
+      "title": "감염병 조사·치료·방역 조치",
+      "question_ids": [
+        "INF-009",
+        "INF-010",
+        "INF-011",
+        "INF-030",
+        "INF-031",
+        "INF-032",
+        "INF-033",
+        "INF-034",
+        "INF-035",
+        "INF-036",
+        "INF-037",
+        "INF-080",
+        "INF-087",
+        "INF-088"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-INFCONTROL-F01",
+          "subject": "역학조사",
+          "predicate": "비교",
+          "object": "정당한 사유 없는 거부·거짓 진술·고의 은폐: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-009",
+            "INF-010",
+            "INF-011"
+          ]
+        },
+        {
+          "id": "LINK2-INFCONTROL-F02",
+          "subject": "입원·격리·치료",
+          "predicate": "비교",
+          "object": "법정 입원·자가·시설치료 및 격리조치 거부: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-030",
+            "INF-031",
+            "INF-032",
+            "INF-033",
+            "INF-034",
+            "INF-035",
+            "INF-036",
+            "INF-037"
+          ]
+        },
+        {
+          "id": "LINK2-INFCONTROL-F03",
+          "subject": "전원·마스크",
+          "predicate": "비교",
+          "object": "중증도 변경에 따른 적법한 전원조치 거부, 마스크 착용 명령 위반: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-080",
+            "INF-087",
+            "INF-088"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "역학조사": "정당한 사유 없는 거부·거짓 진술·고의 은폐: 벌금.",
+        "입원·격리·치료": "법정 입원·자가·시설치료 및 격리조치 거부: 벌금.",
+        "전원·마스크": "중증도 변경에 따른 적법한 전원조치 거부, 마스크 착용 명령 위반: 과태료."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "legal_reference": "감염병예방법 · 제79조 제1호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의3 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의3 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의3 제4호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제79조의3 제5호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "legal_reference": "감염병예방법 · 제83조 제3항 제2의2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "legal_reference": "감염병예방법 · 제83조 제4항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "legal_reference": "감염병예방법 · 제83조 제4항 제2호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-EOLFALSE",
+      "title": "연명의료 기록의 고의와 과실",
+      "question_ids": [
+        "EOL-001",
+        "EOL-002",
+        "EOL-003",
+        "EOL-004",
+        "EOL-005",
+        "EOL-006",
+        "EOL-033"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-EOLFALSE-F01",
+          "subject": "고의",
+          "predicate": "비교",
+          "object": "연명의료계획서, 임종과정 판단, 의향서·가족 진술·가족 결정 확인 및 이행 결과의 고의적 허위 기록: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-001",
+            "EOL-002",
+            "EOL-003",
+            "EOL-004",
+            "EOL-005",
+            "EOL-006"
+          ]
+        },
+        {
+          "id": "LINK2-EOLFALSE-F02",
+          "subject": "과실",
+          "predicate": "비교",
+          "object": "임종과정 판단 결과를 과실로 허위 기록: 교육명령.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EOL-033"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "고의": "연명의료계획서, 임종과정 판단, 의향서·가족 진술·가족 결정 확인 및 이행 결과의 고의적 허위 기록: 벌금.",
+        "과실": "임종과정 판단 결과를 과실로 허위 기록: 교육명령."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+        "legal_reference": "연명의료결정법 · 제39조 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "legal_reference": "연명의료결정법 · 제20조의2 제1항"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-BLDUNFIT",
+      "title": "부적격혈액 발견 후 조치",
+      "question_ids": [
+        "BLD-022",
+        "BLD-023",
+        "BLD-024",
+        "BLD-025",
+        "BLD-026",
+        "BLD-027",
+        "BLD-028"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-BLDUNFIT-F01",
+          "subject": "검사·폐기",
+          "predicate": "비교",
+          "object": "적격 검사 및 결과 확인, 부적격혈액 폐기(법정 예외 제외), 폐기 결과 보건복지부장관 보고. 위반: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "BLD-022",
+            "BLD-023",
+            "BLD-024",
+            "BLD-025"
+          ]
+        },
+        {
+          "id": "LINK2-BLDUNFIT-F02",
+          "subject": "출고 후 발견",
+          "predicate": "비교",
+          "object": "헌혈금지약물 복용 확인으로 부적격혈액 발견 시 해당 의료기관에 즉시 통보하고 폐기 조치. 위반: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "BLD-026",
+            "BLD-027"
+          ]
+        },
+        {
+          "id": "LINK2-BLDUNFIT-F03",
+          "subject": "수혈 후 위험 또는 사고",
+          "predicate": "비교",
+          "object": "해당 수혈자에게 알릴 의무. 위반: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "BLD-028"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "검사·폐기": "적격 검사 및 결과 확인, 부적격혈액 폐기(법정 예외 제외), 폐기 결과 보건복지부장관 보고. 위반: 벌금.",
+        "출고 후 발견": "헌혈금지약물 복용 확인으로 부적격혈액 발견 시 해당 의료기관에 즉시 통보하고 폐기 조치. 위반: 벌금.",
+        "수혈 후 위험 또는 사고": "해당 수혈자에게 알릴 의무. 위반: 벌금."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+        "legal_reference": "혈액관리법 · 제19조 제8호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제19조 제9호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제19조 제9호의2"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제19조 제9호의3"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-NHIINSPECT",
+      "title": "보험급여 감독과 가입자 신고",
+      "question_ids": [
+        "NHI-014",
+        "NHI-015",
+        "NHI-016",
+        "NHI-017",
+        "NHI-018",
+        "NHI-019",
+        "NHI-037",
+        "NHI-038",
+        "NHI-039",
+        "NHI-022",
+        "NHI-023"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-NHIINSPECT-F01",
+          "subject": "요양기관 감독",
+          "predicate": "비교",
+          "object": "보험급여 관련 보고·서류 제출 명령 불응, 거짓 보고·제출, 검사 거부: 벌금. 해당 행위 중 업무정지 대상도 있음.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NHI-014",
+            "NHI-015",
+            "NHI-016",
+            "NHI-017",
+            "NHI-018",
+            "NHI-019",
+            "NHI-037",
+            "NHI-038",
+            "NHI-039"
+          ]
+        },
+        {
+          "id": "LINK2-NHIINSPECT-F02",
+          "subject": "직장가입 사업장",
+          "predicate": "비교",
+          "object": "적용대상 사업장이 된 날부터 14일 이내 공단 신고. 미신고·거짓 신고: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NHI-022",
+            "NHI-023"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "요양기관 감독": "보험급여 관련 보고·서류 제출 명령 불응, 거짓 보고·제출, 검사 거부: 벌금. 해당 행위 중 업무정지 대상도 있음.",
+        "직장가입 사업장": "적용대상 사업장이 된 날부터 14일 이내 공단 신고. 미신고·거짓 신고: 과태료."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+        "legal_reference": "국민건강보험법 · 제116조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제98조 제1항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제119조 제3항 제1호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-SMOKE",
+      "title": "금연구역 지정과 흡연",
+      "question_ids": [
+        "PRO-019",
+        "PRO-031",
+        "PRO-028",
+        "PRO-029"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-SMOKE-F01",
+          "subject": "시설 관리자",
+          "predicate": "비교",
+          "object": "병원 시설 전체를 금연구역으로 지정하지 않으면 시정명령. 지정 의무자의 시정명령 불이행: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "PRO-019",
+            "PRO-031"
+          ]
+        },
+        {
+          "id": "LINK2-SMOKE-F02",
+          "subject": "이용자",
+          "predicate": "비교",
+          "object": "금연구역 흡연 및 지정 금주구역 음주: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "PRO-028",
+            "PRO-029"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "시설 관리자": "병원 시설 전체를 금연구역으로 지정하지 않으면 시정명령. 지정 의무자의 시정명령 불이행: 과태료.",
+        "이용자": "금연구역 흡연 및 지정 금주구역 음주: 과태료."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+        "legal_reference": "국민건강증진법 · 제34조 제1항 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "legal_reference": "국민건강증진법 · 제9조 제9항"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "legal_reference": "국민건강증진법 · 제34조 제3항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=285763",
+          "legal_reference": "국민건강증진법 · 제34조 제3항 제2호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK2-LEND",
+      "title": "면허 대여·차용·알선",
+      "question_ids": [
+        "MED-028",
+        "MED-040",
+        "MED-041",
+        "MED-042"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK2-LEND-F01",
+          "subject": "면허 대여",
+          "predicate": "비교",
+          "object": "의료인의 면허 대여: 벌금 및 면허취소, 재교부 3년 제한.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-028",
+            "MED-040"
+          ]
+        },
+        {
+          "id": "LINK2-LEND-F02",
+          "subject": "차용·알선",
+          "predicate": "비교",
+          "object": "타인의 면허 차용 및 대여 중개: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-041",
+            "MED-042"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "면허 대여": "의료인의 면허 대여: 벌금 및 면허취소, 재교부 3년 제한.",
+        "차용·알선": "타인의 면허 차용 및 대여 중개: 벌금."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+        "legal_reference": "의료법 · 제65조 제1항 제4호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "legal_reference": "의료법 · 제87조의2 제2항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031170005",
+          "legal_reference": "의료법 · 제87조의2 제2항 제1호의2"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-INSPECT",
+      "title": "공무원 검사 거부 — 조사 목적에 따른 제재",
+      "question_ids": [
+        "MED-011",
+        "MED-082",
+        "MED-062",
+        "NHI-018",
+        "NHI-039",
+        "EMR-041",
+        "INF-070",
+        "NAR-053",
+        "NAR-071",
+        "NAR-072",
+        "NAR-110",
+        "NAR-115"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-INSPECT-F01",
+          "subject": "의료법 일반 감독",
+          "predicate": "비교",
+          "object": "시설검사 거부: 과태료. 적법한 업무검사 방해는 의료업 정지·개설허가 취소·폐쇄명령 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-011",
+            "MED-082"
+          ]
+        },
+        {
+          "id": "LINK3-INSPECT-F02",
+          "subject": "불법 개설 조사",
+          "predicate": "비교",
+          "object": "불법 의료기관 개설 여부를 확인하는 조사 거부: 벌금 또는 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-062"
+          ]
+        },
+        {
+          "id": "LINK3-INSPECT-F03",
+          "subject": "건강보험",
+          "predicate": "비교",
+          "object": "보험급여 관련 검사 거부: 벌금 및 업무정지.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NHI-018",
+            "NHI-039"
+          ]
+        },
+        {
+          "id": "LINK3-INSPECT-F04",
+          "subject": "응급의료·감염병",
+          "predicate": "비교",
+          "object": "응급의료기관 시설검사 거부: 과태료. 감염병관리기관 시설·장비 검사 방해: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-041",
+            "INF-070"
+          ]
+        },
+        {
+          "id": "LINK3-INSPECT-F05",
+          "subject": "마약류",
+          "predicate": "비교",
+          "object": "적법한 검사 거부: 벌금 또는 징역. 제조업자 최초 위반은 업무·취급정지, 처분 후 2년 이내 같은 검사 거부는 허가·지정·승인 취소.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-053",
+            "NAR-071",
+            "NAR-072",
+            "NAR-110",
+            "NAR-115"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "의료법 일반 감독": "시설검사 거부: 과태료. 적법한 업무검사 방해는 의료업 정지·개설허가 취소·폐쇄명령 대상.",
+        "불법 개설 조사": "불법 의료기관 개설 여부를 확인하는 조사 거부: 벌금 또는 징역.",
+        "건강보험": "보험급여 관련 검사 거부: 벌금 및 업무정지.",
+        "응급의료·감염병": "응급의료기관 시설검사 거부: 과태료. 감염병관리기관 시설·장비 검사 방해: 벌금.",
+        "마약류": "적법한 검사 거부: 벌금 또는 징역. 제조업자 최초 위반은 업무·취급정지, 처분 후 2년 이내 같은 검사 거부는 허가·지정·승인 취소."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+        "legal_reference": "의료법 · 제61조 제1항 및 제92조 제2항 제4호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850655",
+          "legal_reference": "의료법 · 제64조 제1항 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+          "legal_reference": "의료법 · 제89조 제4호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제116조"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제98조 제1항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제62조 제1항 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제81조 제11호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제63조 제1항 제14호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제16호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제17호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제1호 어목"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제2호 다목"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-STOP",
+      "title": "정지처분 중 업무 수행",
+      "question_ids": [
+        "MED-024",
+        "NHI-013",
+        "NAR-054",
+        "NAR-073",
+        "NAR-074",
+        "NAR-122",
+        "INF-102"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-STOP-F01",
+          "subject": "의료인",
+          "predicate": "비교",
+          "object": "면허자격정지 중 의료행위: 면허취소 사유.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-024"
+          ]
+        },
+        {
+          "id": "LINK3-STOP-F02",
+          "subject": "요양기관",
+          "predicate": "비교",
+          "object": "업무정지 중 요양급여 실시: 벌금 또는 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NHI-013"
+          ]
+        },
+        {
+          "id": "LINK3-STOP-F03",
+          "subject": "마약류취급자",
+          "predicate": "비교",
+          "object": "업무정지 중 업무 수행: 허가·지정·승인 취소. 마약·향정신성의약품·대마 취급은 형사처벌도 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "NAR-054",
+            "NAR-073",
+            "NAR-074",
+            "NAR-122"
+          ]
+        },
+        {
+          "id": "LINK3-STOP-F04",
+          "subject": "소독업자",
+          "predicate": "비교",
+          "object": "영업정지 중 소독업 운영: 폐쇄명령.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-102"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "의료인": "면허자격정지 중 의료행위: 면허취소 사유.",
+        "요양기관": "업무정지 중 요양급여 실시: 벌금 또는 징역.",
+        "마약류취급자": "업무정지 중 업무 수행: 허가·지정·승인 취소. 마약·향정신성의약품·대마 취급은 형사처벌도 대상.",
+        "소독업자": "영업정지 중 소독업 운영: 폐쇄명령."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034548877",
+        "legal_reference": "의료법 · 제65조 제1항 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261127&lsiSeq=286213",
+          "legal_reference": "국민건강보험법 · 제115조 제5항 제4호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제63조 제1항 제15호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제18호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1017133903",
+          "legal_reference": "마약류관리법 · 제64조 제19호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1031761731",
+          "legal_reference": "마약류관리법 · 제44조 제1항 제2호 카목"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261008&lsiSeq=285325",
+          "legal_reference": "감염병예방법 · 제59조 제1항 제5호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-NAME",
+      "title": "자격·기관 명칭의 무단 사용",
+      "question_ids": [
+        "MED-091",
+        "MED-020",
+        "REG-018",
+        "BLD-041",
+        "EMR-039",
+        "EMR-040",
+        "EOL-031",
+        "EOL-032",
+        "MED-161"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-NAME-F01",
+          "subject": "의료인 명칭",
+          "predicate": "비교",
+          "object": "비의료인이 의료인 명칭을 사용: 벌금.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-091"
+          ]
+        },
+        {
+          "id": "LINK3-NAME-F02",
+          "subject": "기관 명칭",
+          "predicate": "비교",
+          "object": "의료기관 유사 명칭, 보건소 명칭, 혈액원 명칭, 응급의료기관 관련 명칭, 사전연명의료의향서 등록기관·호스피스전문기관 명칭의 무단 사용: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-020",
+            "REG-018",
+            "BLD-041",
+            "EMR-039",
+            "EMR-040",
+            "EOL-031",
+            "EOL-032"
+          ]
+        },
+        {
+          "id": "LINK3-NAME-F03",
+          "subject": "적법한 의료기관",
+          "predicate": "비교",
+          "object": "종류에 따른 명칭 표시 의무 위반: 시정명령.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-161"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "의료인 명칭": "비의료인이 의료인 명칭을 사용: 벌금.",
+        "기관 명칭": "의료기관 유사 명칭, 보건소 명칭, 혈액원 명칭, 응급의료기관 관련 명칭, 사전연명의료의향서 등록기관·호스피스전문기관 명칭의 무단 사용: 과태료.",
+        "적법한 의료기관": "종류에 따른 명칭 표시 의무 위반: 시정명령."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?ancYnChk=0&lsiSeq=279731",
+        "legal_reference": "의료법 · 제90조"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제3항 제4호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=265479",
+          "legal_reference": "지역보건법 · 제34조 제2항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제23조 제1항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제62조 제1항 제6호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "legal_reference": "연명의료결정법 · 제43조 제3항 제3호"
+        },
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 의료기관 개별기준 14)"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-VAX",
+      "title": "예방접종 — 증명서·접종·보고",
+      "question_ids": [
+        "INF-063",
+        "INF-065",
+        "INF-064",
+        "INF-077",
+        "INF-078",
+        "INF-079"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-VAX-F01",
+          "subject": "벌금",
+          "predicate": "비교",
+          "object": "예방접종증명서 거짓 발급, 부정한 방법으로 예방접종 받기, 예방접종 관련 역학조사 거부.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-063",
+            "INF-065",
+            "INF-064"
+          ]
+        },
+        {
+          "id": "LINK3-VAX-F02",
+          "subject": "과태료",
+          "predicate": "비교",
+          "object": "의료기관의 예방접종 실시 내용 미보고·거짓 보고. 필수예방접종약품 제조업자의 생산 계획·실적 미보고.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "INF-077",
+            "INF-078",
+            "INF-079"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "벌금": "예방접종증명서 거짓 발급, 부정한 방법으로 예방접종 받기, 예방접종 관련 역학조사 거부.",
+        "과태료": "의료기관의 예방접종 실시 내용 미보고·거짓 보고. 필수예방접종약품 제조업자의 생산 계획·실적 미보고."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "실시 내용 보고 대상은 관할 지방자치단체장, 약품 생산 계획·실적 보고 대상은 질병관리청장.",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+        "legal_reference": "감염병예방법 · 제81조 제7호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제81조 제8의2호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제81조 제8호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "legal_reference": "감염병예방법 · 제83조 제3항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033048159",
+          "legal_reference": "감염병예방법 · 제83조 제3항 제2호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-REFUSAL",
+      "title": "진료 거부·업무개시명령·응급의료",
+      "question_ids": [
+        "MED-056",
+        "MED-152",
+        "MED-063",
+        "MED-100",
+        "MED-083",
+        "EMR-008",
+        "EMR-045",
+        "EMR-046",
+        "EMR-021"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-REFUSAL-F01",
+          "subject": "일반 진료 거부",
+          "predicate": "비교",
+          "object": "의료인: 벌금 또는 징역, 자격정지 1개월. 의료기관: 시정명령 등.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-056",
+            "MED-152",
+            "MED-063"
+          ]
+        },
+        {
+          "id": "LINK3-REFUSAL-F02",
+          "subject": "업무개시명령 불응",
+          "predicate": "비교",
+          "object": "의료인: 벌금 또는 징역. 의료기관 개설자: 의료업 정지·개설허가 취소·폐쇄명령 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-100",
+            "MED-083"
+          ]
+        },
+        {
+          "id": "LINK3-REFUSAL-F03",
+          "subject": "응급의료 거부",
+          "predicate": "비교",
+          "object": "응급의료종사자: 벌금 또는 징역, 면허·자격 취소 또는 정지(6개월 이내). 응급환자 우선진료 위반도 면허·자격 취소 또는 정지 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-008",
+            "EMR-045",
+            "EMR-046"
+          ]
+        },
+        {
+          "id": "LINK3-REFUSAL-F04",
+          "subject": "당직전문의",
+          "predicate": "비교",
+          "object": "응급실 의사의 요청에도 직접 진료하게 하지 않은 기관장: 과태료.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-021"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "일반 진료 거부": "의료인: 벌금 또는 징역, 자격정지 1개월. 의료기관: 시정명령 등.",
+        "업무개시명령 불응": "의료인: 벌금 또는 징역. 의료기관 개설자: 의료업 정지·개설허가 취소·폐쇄명령 대상.",
+        "응급의료 거부": "응급의료종사자: 벌금 또는 징역, 면허·자격 취소 또는 정지(6개월 이내). 응급환자 우선진료 위반도 면허·자격 취소 또는 정지 대상.",
+        "당직전문의": "응급실 의사의 요청에도 직접 진료하게 하지 않은 기관장: 과태료."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849597",
+        "legal_reference": "의료법 · 제89조 제1호"
+      },
+      "sources": [
+        {
+          "url": "https://law.go.kr/LSW/flDownload.do?flSeq=162949085",
+          "legal_reference": "의료법 · 의료관계 행정처분 규칙 별표 제2호 가목 3)"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "legal_reference": "의료법 · 제63조 제1항"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+          "legal_reference": "의료법 · 제88조 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032850655",
+          "legal_reference": "의료법 · 제64조 제1항 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제60조 제3항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제55조 제1항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제62조 제1항 제2호"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-PRIVACY",
+      "title": "비밀누설과 진료정보 보호",
+      "question_ids": [
+        "MED-049",
+        "HIV-004",
+        "QUA-010",
+        "BLD-021",
+        "BLD-031",
+        "INF-007",
+        "INF-008",
+        "EOL-007",
+        "EOL-008",
+        "EMR-013",
+        "EMR-047",
+        "MED-002",
+        "MED-065"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-PRIVACY-F01",
+          "subject": "비밀누설",
+          "predicate": "비교",
+          "object": "의료인, HIV 감염인 진료 의사, 검역·채혈·감염병 업무 종사자, 연명의료·호스피스 업무 종사자의 위법한 비밀누설(감염병 업무상 비밀의 목적 외 사용 포함): 형사처벌. 퇴직 후 누설도 해당하는 규정이 있다.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-049",
+            "HIV-004",
+            "QUA-010",
+            "BLD-021",
+            "BLD-031",
+            "INF-007",
+            "INF-008",
+            "EOL-007",
+            "EOL-008"
+          ]
+        },
+        {
+          "id": "LINK3-PRIVACY-F02",
+          "subject": "응급구조사",
+          "predicate": "비교",
+          "object": "환자 비밀누설: 형사처벌(고소 요건) 및 면허·자격 취소 또는 정지.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-013",
+            "EMR-047"
+          ]
+        },
+        {
+          "id": "LINK3-PRIVACY-F03",
+          "subject": "전자의무기록",
+          "predicate": "비교",
+          "object": "전자적 침해로 진료정보가 유출된 사실을 보건복지부장관에게 즉시 통지하지 않으면 과태료. 안전관리 시설·장비 미확보는 시정명령 등.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "MED-002",
+            "MED-065"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "비밀누설": "의료인, HIV 감염인 진료 의사, 검역·채혈·감염병 업무 종사자, 연명의료·호스피스 업무 종사자의 위법한 비밀누설(감염병 업무상 비밀의 목적 외 사용 포함): 형사처벌. 퇴직 후 누설도 해당하는 규정이 있다.",
+        "응급구조사": "환자 비밀누설: 형사처벌(고소 요건) 및 면허·자격 취소 또는 정지.",
+        "전자의무기록": "전자적 침해로 진료정보가 유출된 사실을 보건복지부장관에게 즉시 통지하지 않으면 과태료. 안전관리 시설·장비 미확보는 시정명령 등."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032849355",
+        "legal_reference": "의료법 · 제88조 제1호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20200912&lsiSeq=220905",
+          "legal_reference": "에이즈예방법 · 제26조 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281917",
+          "legal_reference": "검역법 · 제39조 제1항 제5호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제19조 제7호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=238113",
+          "legal_reference": "혈액관리법 · 제19조 제11호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029392629",
+          "legal_reference": "감염병예방법 · 제78조 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=279765",
+          "legal_reference": "연명의료결정법 · 제39조 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제60조 제3항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제55조 제1항 제1호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064677",
+          "legal_reference": "의료법 · 제92조 제1항 제1호의2"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032064541",
+          "legal_reference": "의료법 · 제63조 제1항"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-FEES",
+      "title": "응급의료 이송처치료와 미수금 대지급",
+      "question_ids": [
+        "EMR-049",
+        "EMR-050",
+        "EMR-070",
+        "EMR-071",
+        "EMR-069",
+        "EMR-068"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-FEES-F01",
+          "subject": "이송처치료",
+          "predicate": "비교",
+          "object": "과다 징수 또는 별도 비용 징수: 응급의료종사자는 면허·자격 취소 또는 정지, 이송업자는 허가취소·폐쇄 또는 업무정지 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-049",
+            "EMR-050",
+            "EMR-070",
+            "EMR-071"
+          ]
+        },
+        {
+          "id": "LINK3-FEES-F02",
+          "subject": "미수금 대지급",
+          "predicate": "비교",
+          "object": "의료기관의 부정한 대지급 청구: 허가취소·폐쇄 또는 업무정지 대상.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-069"
+          ]
+        },
+        {
+          "id": "LINK3-FEES-F03",
+          "subject": "과징금",
+          "predicate": "비교",
+          "object": "이송업자 업무정지가 국민보건의료에 큰 위해를 초래할 우려가 있으면 과징금으로 대체 가능.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "EMR-068"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "이송처치료": "과다 징수 또는 별도 비용 징수: 응급의료종사자는 면허·자격 취소 또는 정지, 이송업자는 허가취소·폐쇄 또는 업무정지 대상.",
+        "미수금 대지급": "의료기관의 부정한 대지급 청구: 허가취소·폐쇄 또는 업무정지 대상.",
+        "과징금": "이송업자 업무정지가 국민보건의료에 큰 위해를 초래할 우려가 있으면 과징금으로 대체 가능."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+        "legal_reference": "응급의료법 · 제55조 제1항 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsSc.do?menuId=1&query=응급의료에+관한+법률",
+          "legal_reference": "응급의료법 · 제55조 제3항 제3호"
+        },
+        {
+          "url": "https://www.law.go.kr/lsSc.do?menuId=1&query=응급의료에+관한+법률",
+          "legal_reference": "응급의료법 · 제55조 제3항 제2호"
+        },
+        {
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260624&lsiSeq=280429",
+          "legal_reference": "응급의료법 · 제57조 제1항"
+        }
+      ],
+      "display_layout": "prose"
+    },
+    {
+      "id": "LINK3-HIVBLOOD",
+      "title": "HIV 검사 의무와 감염 혈액·장기 사용",
+      "question_ids": [
+        "HIV-005",
+        "HIV-006",
+        "HIV-007",
+        "HIV-001",
+        "HIV-002"
+      ],
+      "mini_question_ids": [],
+      "facts": [
+        {
+          "id": "LINK3-HIVBLOOD-F01",
+          "subject": "검사 미실시",
+          "predicate": "비교",
+          "object": "채혈 혈액, 검사 면제 대상이 아닌 수입 혈액제제, 사용하려는 장기·조직의 법정 HIV 검사 미실시: 벌금 또는 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "HIV-005",
+            "HIV-006",
+            "HIV-007"
+          ]
+        },
+        {
+          "id": "LINK3-HIVBLOOD-F02",
+          "subject": "감염 확인 후",
+          "predicate": "비교",
+          "object": "사용이 금지된 HIV 감염 혈액 유통 또는 장기 사용: 징역.",
+          "conditions": "",
+          "display_condition": "",
+          "verification": "derived_existing_data_not_reverified",
+          "quiz_eligible": false,
+          "source_question_ids": [
+            "HIV-001",
+            "HIV-002"
+          ]
+        }
+      ],
+      "display_summaries": {
+        "검사 미실시": "채혈 혈액, 검사 면제 대상이 아닌 수입 혈액제제, 사용하려는 장기·조직의 법정 HIV 검사 미실시: 벌금 또는 징역.",
+        "감염 확인 후": "사용이 금지된 HIV 감염 혈액 유통 또는 장기 사용: 징역."
+      },
+      "status": "derived_existing_data_not_reverified",
+      "publish": true,
+      "extra": "",
+      "exam_refs": [],
+      "source": {
+        "url": "https://www.law.go.kr/lsInfoP.do?efYd=20200912&lsiSeq=220905",
+        "legal_reference": "에이즈예방법 · 제26조 제2호"
+      },
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/lsInfoP.do?efYd=20200912&lsiSeq=220905",
+          "legal_reference": "에이즈예방법 · 제25조 제1호"
+        }
+      ],
+      "display_layout": "prose"
     }
   ]
 }
